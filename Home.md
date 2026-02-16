@@ -1,6 +1,6 @@
 Welcome to the Project-Tech-team-5 wiki!
 
-## Fase 2:
+## Fase 2: Conceptualiseren
 ### 1. Cinematch, app voor een passende movie of serie te matchen 
 Doelgroep: Filmliefhebbers, liefst met IMDB account 
 Interactie: Gegevens van IMDB account worden geconnect met account, je kiest genre die je wilt kijken, App laat lijst met films zien die bij je passen. 
