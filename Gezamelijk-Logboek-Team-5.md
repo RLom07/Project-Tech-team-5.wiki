@@ -15,3 +15,6 @@ Welcome to the Project-Tech-team-5 wiki!
 **Doelgroep:** Alle leeftijden, mensen die nieuwe hobby te zoeken 
 **Interactie:** Vult korte lijst met je hobbies in, en welke je nu het leukst vind. App geeft lijst met hobbies die passen bij jouw hobbies 
 **Look and feel:** licht, inspirerend, toegankelijk
+
+## Gekozen idee:
+Cinematch
