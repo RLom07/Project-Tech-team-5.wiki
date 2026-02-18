@@ -34,7 +34,7 @@ Cinematch is een website bedoeld voor film/serieliefhebbers die even niet weten 
 * **Wanneer ik** al een account heb op Cinematch en wil overstappen naar een andere website, **wil ik** mijn account kunnen verwijderen **zodat ik** opnieuw kan beginnen bij een andere website.
 * **Wanneer ik** een nieuwe mobiele nummer of email heb, **wil ik** het kunnen wijzigen in mijn account **zodat ik** zeker weet dat mijn accountgegevens up to date is.
 * **Wanneer ik** iets wilt weten over een specifieke film/serie, **wil ik** het kunnen opzoeken **zodat ik** snel en gemakkelijk informatie kan zien over die film/serie.
-* **Wanneer ik** een film/serie wil bekijken op bepaalde criteria, **wil ik** een lijst aan zoekresultaten kunnen filteren **zodat ik** mijn zoektocht kan naar een film/serie kan verkleinen.
+* **Wanneer ik** een film/serie wil bekijken op basis van bepaalde criterias, **wil ik** een lijst aan zoekresultaten kunnen filteren **zodat ik** mijn zoektocht naar een film/serie kan verkleinen.
 * **Wanneer ik** niet weet wat ik wil bekijken, **wil ik** door middel van een vragenlijst een film/serie kunnen uitkiezen **zodat ik** de juiste match met een film/serie kan vinden die op dat moment bij mij past.
 
 ## Wireframes (schetsmatig)
