@@ -37,6 +37,8 @@ Cinematch is een website bedoeld voor film/serieliefhebbers die even niet weten 
 * **Wanneer ik** een film/serie wil bekijken op basis van bepaalde criterias, **wil ik** een lijst aan zoekresultaten kunnen filteren **zodat ik** mijn zoektocht naar een film/serie kan verkleinen.
 * **Wanneer ik** niet weet wat ik wil bekijken, **wil ik** door middel van een vragenlijst een film/serie kunnen uitkiezen **zodat ik** de juiste match met een film/serie kan vinden die op dat moment bij mij past.
 
+### Requirements
+
 ## Wireframes (schetsmatig)
 Voor ons concept horen natuurlijk wat (schetsmatige) wireframes bij om het beter te visualiseren:
 
