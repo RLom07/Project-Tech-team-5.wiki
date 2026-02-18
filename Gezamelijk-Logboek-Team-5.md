@@ -27,6 +27,21 @@ Cinematch is een website bedoeld voor film/serieliefhebbers die even niet weten 
 <img width="1879" height="auto" alt="image" src="https://github.com/user-attachments/assets/4a715bec-1df7-476c-91a4-ec8e62228bc5" />
 
 ## Doelgroep & Gebruikersbelangen:
+### Doelgroep
+De doelgroep van Cinematch bestaat uit jongvolwassenen tussen de 18 en 30 jaar die vaak films en series kijken via streamingdiensten zoals Netflix, Disney+ of Amazon Prime. Dit zijn mensen die regelmatig voor hun scherm zitten en dan denken: “Wat zullen we eens kijken?” Door het enorme aanbod vinden ze het lastig om een keuze te maken.
+
+Daarnaast kijken zij vaak samen met vrienden of hun partner, waardoor het kiezen van een film soms langer duurt dan de film zelf. Cinematch helpt hen om sneller een film of serie te vinden waar iedereen blij van wordt.
+
+### Gebruikersbelangen
+1. Het snel vinden van een passende film of serie
+
+2. Verminderen van keuzestress
+
+3. Personalisatie op basis van stemming en voorkeuren
+
+4. Een gezamenlijke match kunnen vinden bij groepskijken
+
+5. Veilig en eenvoudig accountbeheer
 
 ## Job stories & Requirements:
 ### Job stories
