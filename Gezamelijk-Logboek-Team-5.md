@@ -26,6 +26,10 @@ Cinematch is een website bedoeld voor film/serieliefhebbers die even niet weten 
 
 <img width="1879" height="auto" alt="image" src="https://github.com/user-attachments/assets/4a715bec-1df7-476c-91a4-ec8e62228bc5" />
 
+## Doelgroep & Gebruikersbelangen:
+
+## Job stories & Requirements:
+
 ## Wireframes (schetsmatig)
 Voor ons concept horen natuurlijk wat (schetsmatige) wireframes bij om het beter te visualiseren:
 
