@@ -29,6 +29,10 @@ Cinematch is een website bedoeld voor film/serieliefhebbers die even niet weten 
 ## Doelgroep & Gebruikersbelangen:
 
 ## Job stories & Requirements:
+### Job stories
+* **Wanneer ik** op de Cinematch website terecht kom, **wil ik** een account kunnen aanmaken **zodat ik** de website op mijn eigen voorkeur kan laten weergeven.
+* **Wanneer ik** iets wilt weten over een specifieke film/serie, **wil ik** het kunnen opzoeken **zodat ik** snel en gemakkelijk informatie kan zien over die film/serie.
+* **Wanneer ik** op de Cinematch website terecht kom, **wil ik** een account kunnen aanmaken **zodat ik** de website op mijn eigen voorkeur kan laten weergeven.
 
 ## Wireframes (schetsmatig)
 Voor ons concept horen natuurlijk wat (schetsmatige) wireframes bij om het beter te visualiseren:
