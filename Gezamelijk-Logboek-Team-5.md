@@ -1,6 +1,6 @@
 Welcome to the Project-Tech-team-5 wiki!
 
-## Brainstormen
+## Brainstormen ideeën
 ### 1. Cinematch, Film/Serie matching
 **Doelgroep:** Filmliefhebbers, liefst met IMDB account 
 **Interactie:** Gegevens van IMDB account worden geconnect met account, je kiest genre die je wilt kijken, App laat lijst met films zien die bij je passen. 
@@ -16,11 +16,17 @@ Welcome to the Project-Tech-team-5 wiki!
 **Interactie:** Vult korte lijst met je hobbies in, en welke je nu het leukst vind. App geeft lijst met hobbies die passen bij jouw hobbies 
 **Look and feel:** licht, inspirerend, toegankelijk
 
-## Gekozen idee:
-Cinematch
+## Gekozen concept:
+**Cinematch**
 
-Cinematch is een website bedoeld voor film/serieliefhebbers die even niet weten wat ze op het moment willen bekijken. Met Cinematch kunnen gebruikers een account aanmaken op de website en met behulp van een vragenlijst kunnen ze een match vinden met een film/serie die ze op dat moment willen bekijken. Sterker nog, naast een match vinden met een film alleen voor hunzelf kunnen ze ook een film/seriematch vinden voor hun en meerdere gebruikers wanneer ze gezamenlijk iets willen kijken. Hieronder is een simpele uitwerking over hoe ons concept werkt.
+Cinematch is een website bedoeld voor film/serieliefhebbers die even niet weten wat ze op het moment willen bekijken. Met Cinematch kunnen gebruikers een account aanmaken op de website en met behulp van een vragenlijst kunnen ze een match vinden met een film/serie die ze op dat moment willen bekijken. Sterker nog, naast een match vinden met een film alleen voor hunzelf kunnen ze ook een film/seriematch vinden voor hun en meerdere gebruikers wanneer ze gezamenlijk iets willen kijken. Ons concept is een uitbreiding van veel websites over films/series die je tegenwoordig vaak voorbij ziet komen zoals IMDB. We zullen ook een API van IMDB gebruiken voor de database gegevens van films/series. Wat ons concept uniek maakt van de websites die je al kent is de vragenlijst om een match te vinden. Naast films direct te kunnen zoeken op naam of categorie kan je je zoektocht meer specifieker en gepersonaliseerd maken. Hieronder is een simpele uitwerking over hoe ons concept werkt.
 
-<img width="1879" height="auto" alt="image" src="https://github.com/user-attachments/assets/4a715bec-1df7-476c-91a4-ec8e62228bc5" />)
+<img width="1879" height="auto" alt="image" src="https://github.com/user-attachments/assets/4a715bec-1df7-476c-91a4-ec8e62228bc5" />
+
+## Wireframes (schetsmatig)
+
+
+
+
 
 
