@@ -19,6 +19,9 @@ Welcome to the Project-Tech-team-5 wiki!
 ## Gekozen concept:
 **Cinematch**
 
+<img width="300" height="auto" alt="Cinematch logo" src="https://github.com/user-attachments/assets/d3b8b47a-e8d6-48e9-a229-464973683859" />
+
+
 Cinematch is een website bedoeld voor film/serieliefhebbers die even niet weten wat ze op het moment willen bekijken. Met Cinematch kunnen gebruikers een account aanmaken op de website en met behulp van een vragenlijst kunnen ze een match vinden met een film/serie die ze op dat moment willen bekijken. Sterker nog, naast een match vinden met een film alleen voor hunzelf kunnen ze ook een film/seriematch vinden voor hun en meerdere gebruikers wanneer ze gezamenlijk iets willen kijken. Ons concept is een uitbreiding van veel websites over films/series die je tegenwoordig vaak voorbij ziet komen zoals IMDB. We zullen ook een API van IMDB gebruiken voor de database gegevens van films/series. Wat ons concept uniek maakt van de websites die je al kent is de vragenlijst om een match te vinden. Naast films direct te kunnen zoeken op naam of categorie kan je je zoektocht meer specifieker en gepersonaliseerd maken. Hieronder is een simpele uitwerking over hoe ons concept werkt.
 
 <img width="1879" height="auto" alt="image" src="https://github.com/user-attachments/assets/4a715bec-1df7-476c-91a4-ec8e62228bc5" />
