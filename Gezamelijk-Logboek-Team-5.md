@@ -78,4 +78,9 @@ detail-scherm:
 profiel-scherm:
 <img width="1200" height="auto" alt="project-tech-profiel" src="https://github.com/user-attachments/assets/5870f711-5ef0-4b55-8ee3-774bdf599cbf" />
 
+## Feedback 19 feb
+- Uitleggen hoe op gebruikersdoelen zijn gekomen
+- Uitleg over gekozen license
+- Goede verdeling maken tussen wie wat doet (front-end, back-end)
+- 1 iemand boilerplate maken, rest Git clone > npm install
 
