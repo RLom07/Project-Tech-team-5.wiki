@@ -83,4 +83,6 @@ profiel-scherm:
 - Uitleg over gekozen license
 - Goede verdeling maken tussen wie wat doet (front-end, back-end)
 - 1 iemand boilerplate maken, rest Git clone > npm install
+- Uitleg over handelen van mogelijke routes
+- Uitleg data modeling (welke gegevens worden verzameld en gehouden)
 
