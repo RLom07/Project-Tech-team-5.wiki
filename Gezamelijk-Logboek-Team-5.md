@@ -81,6 +81,7 @@ profiel-scherm:
 ## Feedback 19 feb
 - Uitleggen hoe op gebruikersdoelen zijn gekomen
 - Uitleg over gekozen license
+- Uitleg over hoe we op onze doelgroep zijn gekomen (mensen die we kennen? Interviews?)
 - Goede verdeling maken tussen wie wat doet (front-end, back-end)
 - 1 iemand boilerplate maken, rest Git clone > npm install
 - Uitleg over handelen van mogelijke routes
