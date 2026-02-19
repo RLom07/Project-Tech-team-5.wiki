@@ -87,3 +87,5 @@ profiel-scherm:
 - Uitleg over handelen van mogelijke routes
 - Uitleg data modeling (welke gegevens worden verzameld en gehouden)
 
+## coding standard
+
