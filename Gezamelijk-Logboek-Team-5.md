@@ -60,7 +60,16 @@ Daarnaast kijken zij vaak samen met vrienden of hun partner, waardoor het kiezen
 ## Wireframes (schetsmatig)
 Voor ons concept horen natuurlijk wat (schetsmatige) wireframes bij om het beter te visualiseren:
 
+<img width="1512" height="982" alt="project-tech-home" src="https://github.com/user-attachments/assets/f590ef22-cba2-4dcc-9f56-aac8ac283c44" />
 
+<img width="1512" height="982" alt="project-tech-vragenlijst1" src="https://github.com/user-attachments/assets/ffe0c6a5-a105-49b3-9f72-2e4f58626069" />
 
+<img width="1512" height="982" alt="project-tech-vragenlijst2" src="https://github.com/user-attachments/assets/cefd05f8-a185-4486-aa43-24987390a8d6" />
+
+<img width="1512" height="982" alt="project-tech-vragenlijst3" src="https://github.com/user-attachments/assets/7adbba02-99a7-4a8e-a9bf-89ceed4abfdc" />
+
+<img width="1512" height="982" alt="project-tech-detail" src="https://github.com/user-attachments/assets/a489e2e9-d047-4f60-a6e2-a4a72760655d" />
+
+<img width="1512" height="982" alt="project-tech-profiel" src="https://github.com/user-attachments/assets/5870f711-5ef0-4b55-8ee3-774bdf599cbf" />
 
 
