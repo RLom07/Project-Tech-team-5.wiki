@@ -62,7 +62,7 @@ Voor ons concept horen natuurlijk wat (schetsmatige) wireframes bij om het beter
 
 <img width="1512" height="982" alt="project-tech-home" src="https://github.com/user-attachments/assets/f590ef22-cba2-4dcc-9f56-aac8ac283c44" />
 
-<img width="1512" height="982" alt="project-tech-vragenlijst1" src="https://github.com/user-attachments/assets/ffe0c6a5-a105-49b3-9f72-2e4f58626069" />
+<img width="1200" height="auto" alt="project-tech-vragenlijst1" src="https://github.com/user-attachments/assets/ffe0c6a5-a105-49b3-9f72-2e4f58626069" />
 
 <img width="1512" height="982" alt="project-tech-vragenlijst2" src="https://github.com/user-attachments/assets/cefd05f8-a185-4486-aa43-24987390a8d6" />
 
