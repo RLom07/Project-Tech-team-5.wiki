@@ -87,7 +87,7 @@ profiel-scherm:
 - Uitleg over handelen van mogelijke routes
 - Uitleg data modeling (welke gegevens worden verzameld en gehouden)
 
-## coding standard
+## Coding standard
 Voor de coding standard zullen we de statische code-analysetool ESLint gebruiken om syntaxfouten en consistentie checken.
 De "Rules" die we toepassen in onze configuratiebestanden zijn:
 - semicolon wel/niet
