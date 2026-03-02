@@ -88,4 +88,8 @@ profiel-scherm:
 - Uitleg data modeling (welke gegevens worden verzameld en gehouden)
 
 ## coding standard
-
+Voor de coding standard zullen we de statische code-analysetool ESLint gebruiken om syntaxfouten en consistentie checken.
+De "Rules" die we toepassen in onze configuratiebestanden zijn:
+- semicolon wel/niet
+- quotes double/single
+- ongebruikte variabelen waarchuwen/niet waarschuwen
