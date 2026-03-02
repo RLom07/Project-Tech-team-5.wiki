@@ -90,6 +90,6 @@ profiel-scherm:
 ## Coding standard
 Voor de coding standard zullen we de statische code-analysetool ESLint gebruiken om syntaxfouten en consistentie checken.
 De "Rules" die we toepassen in onze configuratiebestanden zijn:
-- semicolon wel/niet
-- quotes double/single
-- ongebruikte variabelen waarchuwen/niet waarschuwen
+- semicolon: niet
+- quotes: double
+- ongebruikte variabelen: wel waarchuwen
