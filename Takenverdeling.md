@@ -11,10 +11,10 @@
 - Ronald
 
 # Zoekfunctie
-- undefined
+- Kevin
 
 # Zoekresultaten filteren/sorteren
-- undefined
+- Kevin
 
 # Vragenlijst
 - undefined
