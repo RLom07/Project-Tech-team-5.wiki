@@ -1,10 +1,7 @@
 # Home pagina
 - undefined
 
-# Inloggen/Registreren
-- undefined
-
-# Gebruiker wijzigen/verwijderen
+# CRUD
 - undefined
 
 # Zoekfunctie
