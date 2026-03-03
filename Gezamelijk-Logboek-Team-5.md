@@ -70,11 +70,10 @@ Daarnaast kijken zij vaak samen met vrienden of hun partner, waardoor het kiezen
 
 #### Could haves:
 * Twee of meer gebruikers moeten samen een vragenlijst kunnen invullen om tot een gezamenlijke aanbeveling te komen.
-* Gebruikers moeten recensies kunnen schrijven en publiceren bij films en series.
 
 #### Nice to haves:
 * Het systeem kan gemiddelde scores tonen op basis van gebruikersbeoordelingen.
-* Bezoekers kunnen recensies van andere gebruikers lezen zonder zelf ingelogd te zijn.
+* Bezoekers kunnen recensies van andere gebruikers (met de IMDB API) lezen zonder zelf ingelogd te zijn.
 
 
 ## Wireframes (schetsmatig)
