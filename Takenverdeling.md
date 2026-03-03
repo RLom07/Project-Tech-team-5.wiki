@@ -1,8 +1,14 @@
 # Home pagina
-- undefined
+- Elisa
 
-# CRUD
-- undefined
+# Home pagina (Ingelogd)
+- Elisa
+
+# CRUD (Profiel)
+- Ronald
+
+# Login / Registreren
+- Ronald
 
 # Zoekfunctie
 - undefined
