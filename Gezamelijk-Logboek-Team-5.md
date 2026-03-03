@@ -56,6 +56,26 @@ Daarnaast kijken zij vaak samen met vrienden of hun partner, waardoor het kiezen
 * **Wanneer ik** een film heel goed vond **wil ik** het kunnen scoren op de website van Cinematch **zodat ik** andere potentiele kijkers kan overtuigen om het te bekijken.
 
 ### Requirements
+#### Must haves:
+* Gebruikers moeten een account kunnen aanmaken om persoonlijke voorkeuren op te slaan en de website gepersonaliseerd te gebruiken.
+* Gebruikers moeten hun account permanent kunnen verwijderen.
+* Gebruikers moeten hun persoonlijke gegevens (zoals e-mailadres en mobiel nummer) kunnen aanpassen.
+* Gebruikers moeten films en series kunnen opzoeken via een zoekbalk.
+* Elke film/serie moet een overzichtspagina bevatten met relevante informatie (bijv. beschrijving, genre, beoordeling).
+* Gebruikers moeten via een vragenlijst gepersonaliseerde film- of serie-aanbevelingen kunnen ontvangen.
+
+#### Should haves:
+* Gebruikers moeten zoekresultaten kunnen filteren op basis van criteria (bijv. genre, jaar, beoordeling).
+* Gebruikers moeten films en series een score kunnen geven.
+
+#### Could haves:
+* Twee of meer gebruikers moeten samen een vragenlijst kunnen invullen om tot een gezamenlijke aanbeveling te komen.
+* Gebruikers moeten recensies kunnen schrijven en publiceren bij films en series.
+
+#### Nice to haves:
+* Het systeem kan gemiddelde scores tonen op basis van gebruikersbeoordelingen.
+* Bezoekers kunnen recensies van andere gebruikers lezen zonder zelf ingelogd te zijn.
+
 
 ## Wireframes (schetsmatig)
 Voor ons concept horen natuurlijk wat (schetsmatige) wireframes bij om het beter te visualiseren:
