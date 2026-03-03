@@ -1,9 +1,6 @@
 # Home pagina
 - Elisa
 
-# Home pagina (Ingelogd)
-- Elisa
-
 # CRUD (Profiel)
 - Ronald
 
