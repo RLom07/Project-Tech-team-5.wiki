@@ -60,13 +60,13 @@ Daarnaast kijken zij vaak samen met vrienden of hun partner, waardoor het kiezen
 * Gebruikers moeten een account kunnen aanmaken om persoonlijke voorkeuren op te slaan en de website gepersonaliseerd te gebruiken.
 * Gebruikers moeten hun account permanent kunnen verwijderen.
 * Gebruikers moeten hun persoonlijke gegevens (zoals e-mailadres en mobiel nummer) kunnen aanpassen.
-* Gebruikers moeten films en series kunnen opzoeken via een zoekbalk.
 * Elke film/serie moet een overzichtspagina bevatten met relevante informatie (bijv. beschrijving, genre, beoordeling).
-* Gebruikers moeten via een vragenlijst gepersonaliseerde film- of serie-aanbevelingen kunnen ontvangen.
+* Gebruikers moeten via een vragenlijst gepersonaliseerde film- of serie-aanbevelingen kunnen ontvangen als match.
 
 #### Should haves:
 * Gebruikers moeten zoekresultaten kunnen filteren op basis van criteria (bijv. genre, jaar, beoordeling).
 * Gebruikers moeten films en series een score kunnen geven.
+* Gebruikers moeten films en series kunnen opzoeken via een zoekbalk.
 
 #### Could haves:
 * Twee of meer gebruikers moeten samen een vragenlijst kunnen invullen om tot een gezamenlijke aanbeveling te komen.
