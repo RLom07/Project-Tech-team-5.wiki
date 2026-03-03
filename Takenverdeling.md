@@ -1,21 +1,24 @@
-#Home pagina
+# Home pagina
 - undefined
 
-#Inloggen/Registreren
+# Inloggen/Registreren
 - undefined
 
-#Gebruiker wijzigen/verwijderen
+# Gebruiker wijzigen/verwijderen
 - undefined
 
-#Zoekfunctie
+# Zoekfunctie
 - undefined
 
-#Zoekresultaten filteren/sorteren
+# Zoekresultaten filteren/sorteren
 - undefined
 
-#Vragenlijst
+# Vragenlijst
 - undefined
 
-#Matching
+# Matching
+- undefined
+
+# Styling
 - undefined
 
