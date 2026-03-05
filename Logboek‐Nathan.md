@@ -8,5 +8,3 @@ Vandaag zijn wij als team aan de slag met het visualiseren van de vormgeving van
 <img width="50%" height="50%" alt="MacBook Pro 14_ - Home screen" src="https://github.com/user-attachments/assets/e722c919-1e7d-472e-857b-9dd3fdd132e8" />
 
 <img width="50%" height="50%" alt="MacBook Pro 14" src="https://github.com/user-attachments/assets/b6cccf06-78cd-49c8-92f1-3d312df32a61" />
-<img width="50%" height="50" alt="MacBook Pro 14" src="https://github.com/user-attachments/assets/b6cccf06-78cd-49c8-92f1-3d312df32a61" />
-
