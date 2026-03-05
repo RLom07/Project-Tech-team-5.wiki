@@ -20,5 +20,8 @@
 - Nathan
 
 # Styling
-- undefined
+- Elisa
+- Ronald
+- Kevin
+- Nathan
 
