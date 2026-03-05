@@ -17,4 +17,9 @@ Vandaag zijn wij als team aan de slag met het visualiseren van de vormgeving van
 
 <img width="50%" height="auto" alt="project-tech-profiel" src="https://github.com/user-attachments/assets/5870f711-5ef0-4b55-8ee3-774bdf599cbf" />
 
+# 03-02-2026
+
+Deze week hebben wij de focus legt op het vastleggen van de Voortgang / stand van zaken, Samenwerking,Taakverdeling, Feedback en
+Competentie ontwikkeling. 
+
 
