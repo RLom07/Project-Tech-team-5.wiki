@@ -19,6 +19,8 @@ Vandaag zijn wij verder gegaan met het vormgeven van de website. Hierbij hebben 
 De indeling van wie welke component gaat doen staat nu officieel vast. Ik zal de Homepagina coderen als front-end onderdeel en zal voor de back-end data uit onze API halen welke films die week of maand populair zijn en die tonen op de homepagina. Nu kunnen we echt aan de slag gaan!
  
 Verder heb ik vandaag het stijlblad gemaakt voor het team. Dit is een goede houvast voor ons allemaal om de juiste stijl aan te houdem. Maar vooral belangrijk voor dat we allemaal de juiste spacing, grootte van lettertype, border-radius van knoppen etc. gebruiken. Het is namelijk lastig om als team precies dezelfde stijl aan te houden omdat iedereen zijn eigen manier van werken heeft. Hopelijk is het stijlblad hiervoor een goede ondersteuning zodat we later niet veel hoeven te veranderen.
+<img width="300" height="auto" alt="Stijlblad compressed" src="https://github.com/user-attachments/assets/179bd03c-28cd-4520-a79f-e9fbfde47464" />
+
 
 
 
