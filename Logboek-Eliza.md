@@ -1,6 +1,6 @@
 # Het logboek van Eliza
 
-## 03-03-2026
+## 02-03-2026
 Vandaag hebben wij als team een begin gemaakt aan de vorgeving van onze website. Om hiermee te beginnen hebben Kevin en ik een moodboard gemaakt om dan met het team te kunnen kijken wat wij allemaal mooi vinden en hoe we alles willen uitwerken. 
 
 ### Sitemap
