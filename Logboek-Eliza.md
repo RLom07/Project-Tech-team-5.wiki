@@ -12,3 +12,13 @@ Daarnaast heb ik een paar snelle schetsen gemaakt van een paar schermen met wat 
 
 <img width="300" height="auto" alt="lofi" src="https://github.com/user-attachments/assets/0833bd5f-b861-4ebe-a8c6-ca598d044bda" />
 
+## 03-03-2026
+Vandaag zijn wij verder gegaan met het vormgeven van de website. Hierbij hebben we met zijn alle een beginnetje gemaakt, met hoe we de hero sectie van de home pagina willen opstellen. Toen we eenmaal tevreden waren met de stijl hiervan hebben Kevin en ik de homepagina volledig uitgewerkt. We hebben daarna weer met ons team gekeken of iedereen eens was met de styling en indeling en aanpassingen gemaakt waar nodig.
+
+## 05-03-2026
+De indeling van wie welke component gaat doen staat nu officieel vast. Ik zal de Homepagina coderen als front-end onderdeel en zal voor de back-end data uit onze API halen welke films die week of maand populair zijn en die tonen op de homepagina. Nu kunnen we echt aan de slag gaan!
+ 
+Verder heb ik vandaag het stijlblad gemaakt voor het team. Dit is een goede houvast voor ons allemaal om de juiste stijl aan te houdem. Maar vooral belangrijk voor dat we allemaal de juiste spacing, grootte van lettertype, border-radius van knoppen etc. gebruiken. Het is namelijk lastig om als team precies dezelfde stijl aan te houden omdat iedereen zijn eigen manier van werken heeft. Hopelijk is het stijlblad hiervoor een goede ondersteuning zodat we later niet veel hoeven te veranderen.
+
+
+
