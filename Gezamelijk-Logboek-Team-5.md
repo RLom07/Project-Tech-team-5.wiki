@@ -116,6 +116,6 @@ De "Rules" die we toepassen in onze configuratiebestanden zijn:
 ## Vormgeving
 ### Sitemap
 <img width="400" height="auto" alt="Sitemap" src="https://github.com/user-attachments/assets/b149637b-182a-40ad-8180-13a573c97ed9" />
-### Stijlblad
 
-<img width="4168" height="2840" alt="Stijlblad compressed" src="https://github.com/user-attachments/assets/86195595-1586-4f14-bb97-69d30a9d299a" />
+### Stijlblad
+<img width="400" height="auto" alt="Stijlblad compressed" src="https://github.com/user-attachments/assets/86195595-1586-4f14-bb97-69d30a9d299a" />
