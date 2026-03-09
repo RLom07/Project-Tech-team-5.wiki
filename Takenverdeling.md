@@ -1,5 +1,5 @@
 # Home pagina
-- Elisa
+- Eliza
 
 # CRUD (Profiel)
 - Ronald
@@ -7,10 +7,13 @@
 # Login / Registreren
 - Ronald
 
+# Profielpagina
+- Kevin
+
 # Zoekfunctie
 - Kevin
 
-# Zoekresultaten filteren/sorteren
+# filteren/sorteren
 - Kevin
 
 # Vragenlijst
