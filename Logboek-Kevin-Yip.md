@@ -35,7 +35,22 @@ IMDbOT is een lichte onofficiele API die compleet gratis en simpel is en keert i
 TMDB API is een alternatief die niet hetzelfde is als IMDB maar soms wel beter is als het alleen om film/serie data gaat.
 <img width="2864" height="auto" alt="image" src="https://github.com/user-attachments/assets/2c019658-6824-4c54-8163-6f9673bef1c3" />
 
-Sinds wij alleen maar ongeveer 4 weken hebben om onze applicatie te bouwen is het voor ons van belang om dit zo simpel mogelijk te houden. De keuze voor de API is tussen 2 van de lijst: OMDb API en IMDbOT. Het grote verschil is dat we een free plan moeten gebruiken voor de OMDb API maar het is wel de meest gebruikte API voor zulke projecten.
+Sinds wij alleen maar ongeveer 4 weken hebben om onze applicatie te bouwen is het voor ons van belang om dit zo simpel mogelijk te houden. De keuze voor de API is tussen 2 van de lijst: OMDb API en IMDbOT. Het grote verschil is dat we een free plan moeten gebruiken voor de OMDb API maar het is wel de meest gebruikte API voor zulke projecten. Maar dit zou niet zo'n grote taak zijn.
+
+Om de API te gebruiken heb ik een gratis key nodig, die vraag ik aan met behulp van een formulier. Als het wordt goedgekeurd zal ik een key terugkrijgen.
+<img width="2837" height="auto" alt="image" src="https://github.com/user-attachments/assets/296bff8e-0b09-4b98-96f5-4d60348c9945" />
+
+<img width="2846" height="auto" alt="image" src="https://github.com/user-attachments/assets/8280aa34-1a7e-4f4f-a617-cd5aa921d9bd" />
+
+<img width="2845" height="auto" alt="image" src="https://github.com/user-attachments/assets/6ad98fde-c7bd-479a-bc1f-8bf936a5c7dd" />
+
+<img width="2874" height="auto" alt="image" src="https://github.com/user-attachments/assets/97856976-f326-48dc-bf4a-d117f404a256" />
+Zo te zien werkt de API key activatie niet, ik heb het ook al geprobeert met een andere emailadres. 
+
+<img width="2867" height="auto" alt="image" src="https://github.com/user-attachments/assets/58cf6a03-8a98-41d6-a9b2-c750f8dd9d96" />
+En met de IMDbOT API heb je geen key nodig en kan je gewoon de API link gebruiken, maar dat werkt dus ook niet.
+
+
 
 # Bijdrage aan het project
 
