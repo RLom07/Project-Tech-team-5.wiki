@@ -35,7 +35,7 @@ IMDbOT is een lichte onofficiele API die compleet gratis en simpel is en keert i
 TMDB API is een alternatief die niet hetzelfde is als IMDB maar soms wel beter is als het alleen om film/serie data gaat.
 <img width="2864" height="auto" alt="image" src="https://github.com/user-attachments/assets/2c019658-6824-4c54-8163-6f9673bef1c3" />
 
-Sinds het 
+Sinds wij alleen maar ongeveer 4 weken hebben om onze applicatie te bouwen is het voor ons van belang om dit zo simpel mogelijk te houden. De keuze voor de API is tussen 2 van de lijst: OMDb API en IMDbOT. Het grote verschil is dat we een free plan moeten gebruiken voor de OMDb API maar het is wel de meest gebruikte API voor zulke projecten.
 
 # Bijdrage aan het project
 
