@@ -1,5 +1,42 @@
 # Eigen ontwikkeling
 
+## Technische Analyse (API)
+Voor de API moest ik eerst kijken welke API het meest gecshikt is. Eerst moet ik vaststellen wat we nodig hebben voor ozne matchingwebsite:
+
+* Filmtitels
+* Serietitels
+* Afbeeldingen
+* Beschrijving
+* Jaartal
+* Duur van de film
+* Rating
+* Metascore
+* Populariteit
+
+IMDB heeft zelf geen gratis API die gebruikt kan worden mits alleen voor downloads. Wel zijn er andere API's die erg op IMD lijkt, hier is een lijstje aan API's die het meest gebruikt worden:
+
+* OMDB API
+* IMDB API via Apify
+* IMDbOT 
+* TMDDB API
+
+OMD API is de beste gratis IMD gebaseerde API die gebruikt wordt. Het gebruikt gratis API keys, gebruikt IMDB ID's, en is heel populair voor film applicaties. het heeft een gratis tuier die je kunt gebruiken en het kan 1000 requests max per dag handelen. voor dit project zal dit meer dan genoeg zijn. Het heeft wel een API key nodig die je kunt aanvragen met een formulier.
+<img width="2841" height="auto" alt="image" src="https://github.com/user-attachments/assets/c473447c-143c-4d9b-91ee-08f0e00e9e41" />
+
+
+Met IMDN API via Apify kan je bij de IMDb terecht doormiddel van een API service, je krijgt dan wel alleen maandelijkse kosten van $5 aan credits.
+<img width="2868" height="auto" alt="image" src="https://github.com/user-attachments/assets/ccdee932-db8b-4f94-b621-af307b2ad88e" />
+
+
+IMDbOT is een lichte onofficiele API die compleet gratis en simpel is en keert informatie terug in de vorm van JSON.
+<img width="2847" height="auto" alt="image" src="https://github.com/user-attachments/assets/5fec7927-a469-4620-b9d8-a1ea27074962" />
+
+
+TMDB API is een alternatief die niet hetzelfde is als IMDB maar soms wel beter is als het alleen om film/serie data gaat.
+<img width="2864" height="auto" alt="image" src="https://github.com/user-attachments/assets/2c019658-6824-4c54-8163-6f9673bef1c3" />
+
+Sinds het 
+
 # Bijdrage aan het project
 
 ## Afspraken samenwerking opgesteld
