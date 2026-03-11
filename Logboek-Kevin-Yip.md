@@ -50,6 +50,24 @@ Zo te zien werkt de API key activatie niet, ik heb het ook al geprobeert met een
 <img width="2867" height="auto" alt="image" src="https://github.com/user-attachments/assets/58cf6a03-8a98-41d6-a9b2-c750f8dd9d96" />
 En met de IMDbOT API heb je geen key nodig en kan je gewoon de API link gebruiken, maar dat werkt dus ook niet.
 
+Mijn laatste hoop voor nu is de TMDB API, ik maak een account op de website aan en vraag een key aan.
+<img width="2879" height="auto" alt="image" src="https://github.com/user-attachments/assets/ba478bee-4127-49cb-91a1-ded5dd2b5b45" />
+
+<img width="2865" height="auto" alt="image" src="https://github.com/user-attachments/assets/269c540f-900a-41a6-88cb-e3bb22cf074f" />
+
+<img width="2868" height="auto" alt="image" src="https://github.com/user-attachments/assets/702dd5b3-9950-4cac-a6ac-f8fd015872e1" />
+
+<img width="2878" height="auto" alt="image" src="https://github.com/user-attachments/assets/1a7bda6b-18cf-4eec-84b7-b7a108cd6741" />
+
+<img width="2877" height="auto" alt="image" src="https://github.com/user-attachments/assets/533aca36-84f0-4661-b899-a35ba213b1e3" />
+
+<img width="2871" height="auto" alt="image" src="https://github.com/user-attachments/assets/51a20828-4386-4231-87ac-bd04a56af43e" />
+
+Na het aanpassen van de .env bestand met de huidige API key, heb ik in de browser gecheckt of het wel werkt.
+<img width="2878" height="auto" alt="image" src="https://github.com/user-attachments/assets/24f6ef3a-7717-4a68-9f37-4c9fa90e6310" />
+
+<img width="2876" height="auto" alt="image" src="https://github.com/user-attachments/assets/bf9bf7d6-ef90-4f4c-82de-5acf72897d38" />
+
 
 
 # Bijdrage aan het project
