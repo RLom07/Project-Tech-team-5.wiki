@@ -1,7 +1,7 @@
 # Eigen ontwikkeling
 
 ## Technische Analyse (API)
-Voor de API moest ik eerst kijken welke API het meest gecshikt is. Eerst moet ik vaststellen wat we nodig hebben voor ozne matchingwebsite:
+Voor de API moest ik eerst kijken welke API het meest geschikt is. Eerst moet ik vaststellen wat we nodig hebben voor ozne matchingwebsite:
 
 * Filmtitels
 * Serietitels
