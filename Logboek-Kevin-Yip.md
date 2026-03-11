@@ -25,19 +25,23 @@ OMD API is de beste gratis IMD gebaseerde API die gebruikt wordt. Het gebruikt g
 
 
 Met IMDN API via Apify kan je bij de IMDb terecht doormiddel van een API service, je krijgt dan wel alleen maandelijkse kosten van $5 aan credits.
+
 <img width="2868" height="auto" alt="image" src="https://github.com/user-attachments/assets/ccdee932-db8b-4f94-b621-af307b2ad88e" />
 
 
 IMDbOT is een lichte onofficiele API die compleet gratis en simpel is en keert informatie terug in de vorm van JSON.
+
 <img width="2847" height="auto" alt="image" src="https://github.com/user-attachments/assets/5fec7927-a469-4620-b9d8-a1ea27074962" />
 
 
 TMDB API is een alternatief die niet hetzelfde is als IMDB maar soms wel beter is als het alleen om film/serie data gaat.
+
 <img width="2864" height="auto" alt="image" src="https://github.com/user-attachments/assets/2c019658-6824-4c54-8163-6f9673bef1c3" />
 
 Sinds wij alleen maar ongeveer 4 weken hebben om onze applicatie te bouwen is het voor ons van belang om dit zo simpel mogelijk te houden. De keuze voor de API is tussen 2 van de lijst: OMDb API en IMDbOT. Het grote verschil is dat we een free plan moeten gebruiken voor de OMDb API maar het is wel de meest gebruikte API voor zulke projecten. Maar dit zou niet zo'n grote taak zijn.
 
 Om de API te gebruiken heb ik een gratis key nodig, die vraag ik aan met behulp van een formulier. Als het wordt goedgekeurd zal ik een key terugkrijgen.
+
 <img width="2837" height="auto" alt="image" src="https://github.com/user-attachments/assets/296bff8e-0b09-4b98-96f5-4d60348c9945" />
 
 <img width="2846" height="auto" alt="image" src="https://github.com/user-attachments/assets/8280aa34-1a7e-4f4f-a617-cd5aa921d9bd" />
@@ -45,12 +49,15 @@ Om de API te gebruiken heb ik een gratis key nodig, die vraag ik aan met behulp 
 <img width="2845" height="auto" alt="image" src="https://github.com/user-attachments/assets/6ad98fde-c7bd-479a-bc1f-8bf936a5c7dd" />
 
 <img width="2874" height="auto" alt="image" src="https://github.com/user-attachments/assets/97856976-f326-48dc-bf4a-d117f404a256" />
+
 Zo te zien werkt de API key activatie niet, ik heb het ook al geprobeert met een andere emailadres. 
 
 <img width="2867" height="auto" alt="image" src="https://github.com/user-attachments/assets/58cf6a03-8a98-41d6-a9b2-c750f8dd9d96" />
+
 En met de IMDbOT API heb je geen key nodig en kan je gewoon de API link gebruiken, maar dat werkt dus ook niet.
 
 Mijn laatste hoop voor nu is de TMDB API, ik maak een account op de website aan en vraag een key aan.
+
 <img width="2879" height="auto" alt="image" src="https://github.com/user-attachments/assets/ba478bee-4127-49cb-91a1-ded5dd2b5b45" />
 
 <img width="2865" height="auto" alt="image" src="https://github.com/user-attachments/assets/269c540f-900a-41a6-88cb-e3bb22cf074f" />
@@ -63,11 +70,13 @@ Mijn laatste hoop voor nu is de TMDB API, ik maak een account op de website aan 
 
 <img width="2871" height="auto" alt="image" src="https://github.com/user-attachments/assets/51a20828-4386-4231-87ac-bd04a56af43e" />
 
-Na het aanpassen van de .env bestand met de huidige API key, heb ik in de browser gecheckt of het wel werkt.
+Deze API werkt gelukkig en er is niks mis met het activeren van de API Key. Na het aanpassen van de .env bestand met de huidige API key, heb ik in de browser gecheckt of het wel werkt.
+
 <img width="2878" height="auto" alt="image" src="https://github.com/user-attachments/assets/24f6ef3a-7717-4a68-9f37-4c9fa90e6310" />
 
 <img width="2876" height="auto" alt="image" src="https://github.com/user-attachments/assets/bf9bf7d6-ef90-4f4c-82de-5acf72897d38" />
 
+Het werkt? Alleen moet ik met de endpoints experimenteren om te kijken wat ik kan opvragen.
 
 
 # Bijdrage aan het project
