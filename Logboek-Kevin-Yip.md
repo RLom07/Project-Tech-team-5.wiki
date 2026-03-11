@@ -21,6 +21,7 @@ IMDB heeft zelf geen gratis API die gebruikt kan worden mits alleen voor downloa
 * TMDDB API
 
 OMD API is de beste gratis IMD gebaseerde API die gebruikt wordt. Het gebruikt gratis API keys, gebruikt IMDB ID's, en is heel populair voor film applicaties. het heeft een gratis tuier die je kunt gebruiken en het kan 1000 requests max per dag handelen. voor dit project zal dit meer dan genoeg zijn. Het heeft wel een API key nodig die je kunt aanvragen met een formulier.
+
 <img width="2841" height="auto" alt="image" src="https://github.com/user-attachments/assets/c473447c-143c-4d9b-91ee-08f0e00e9e41" />
 
 
