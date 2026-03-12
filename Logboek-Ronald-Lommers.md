@@ -14,4 +14,16 @@ Vandaag heb ik verder gewerkt aan de Front End van het registreer formulier, het
 <img width="2006" height="939" alt="Screenshot 2026-03-12 144510" src="https://github.com/user-attachments/assets/0a92a514-9070-4ca5-9426-43cc811f5d21" />
 <img width="2004" height="938" alt="Screenshot 2026-03-12 144546" src="https://github.com/user-attachments/assets/a335c0d2-5e68-47d2-94b3-d7e9ccc6b273" />
 
-## 
+## 12 - 03 - 2026
+Vandaag ben ik verder gegaan met de Front End van de registreer pagina, nadat ik deze afgemaakt had ben ik verder gegaan met de login pagina. Dit ging heel veel sneller omdat ik de code kon hergebruiken. 
+
+<img width="1722" height="954" alt="Screenshot 2026-03-12 150022" src="https://github.com/user-attachments/assets/4522910e-00e8-4140-a1ef-902a10af3aa9" />
+<img width="2556" height="1233" alt="Screenshot 2026-03-12 151229" src="https://github.com/user-attachments/assets/4985ef88-0a4b-464f-ae28-6e1130eb5172" />
+<img width="613" height="1013" alt="Screenshot 2026-03-12 151105" src="https://github.com/user-attachments/assets/c4adc0a8-d2d3-43c9-b778-02d39b2291ad" />
+<img width="772" height="972" alt="Screenshot 2026-03-12 151118" src="https://github.com/user-attachments/assets/cc8c788d-dcd0-4a11-9c78-38aa4c330563" />
+<img width="554" height="957" alt="Screenshot 2026-03-12 151129" src="https://github.com/user-attachments/assets/dee8a541-dca5-4fcb-9184-878632703100" />
+<img width="628" height="954" alt="Screenshot 2026-03-12 151139" src="https://github.com/user-attachments/assets/ee3fde24-cb3f-4684-89ce-6625b5a77675" />
+<img width="765" height="871" alt="Screenshot 2026-03-12 151151" src="https://github.com/user-attachments/assets/2297de27-3191-4759-8d85-39190cc2120e" />
+<img width="307" height="865" alt="Screenshot 2026-03-12 151203" src="https://github.com/user-attachments/assets/c5d406a5-c416-43ab-9afc-a764db82dfb6" />
+<img width="592" height="850" alt="Screenshot 2026-03-12 151212" src="https://github.com/user-attachments/assets/d3224527-034a-48e1-a260-812c690e728d" />
+<img width="2557" height="1229" alt="Screenshot 2026-03-12 151222" src="https://github.com/user-attachments/assets/de96674e-2388-4c02-b655-921ce539bcde" />
