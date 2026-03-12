@@ -91,5 +91,11 @@ Sinds het maken van de stijlblad had ik al een algemene idee welke functionalite
 ## Stijlblad
 Voordat we aan de slag gingen vonden wij het belangrijk om een stijlblad te maken. Styling is natuurlijk voor dit project niet de prioriteit maar het zorgt wel voor een houvast en richting over hoe onze applicatie eruit gaat zien. Sinds we allemaal met branches werken en consistent willen blijven is het noodzakelijk om ons aan een vaste stijl te houden zoals kleurenpalette, typografie, iconen en knoppen. Hiermee kunnen we ook variabelen opstellen zodat we later die kunnen aanroepen.
 
+## Homepagina ontwerp
+Voor de ontwerp van de homepagina had ik geholpen met het ontwerpen van de secties voor uitgelichte/populaire films, social proof en Tripadvisor reviews.
+
+<img width="auto" height="1279" alt="image" src="https://github.com/user-attachments/assets/2c28b5af-3ab9-4e00-978a-c3cdbe4d64bd" />
+
+
 ## Routes
 Voor alle features heb ik de mogelijke routes opgesteld (zie "Routes")
