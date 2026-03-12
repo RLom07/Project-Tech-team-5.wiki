@@ -96,6 +96,12 @@ Voor de ontwerp van de homepagina had ik geholpen met het ontwerpen van de secti
 
 <img width="auto" height="1279" alt="image" src="https://github.com/user-attachments/assets/2c28b5af-3ab9-4e00-978a-c3cdbe4d64bd" />
 
+## Coding standards
+Ik heb voor de coding standards een korte lijst aan rules opgezet die we zullen volgen:
+
+* semicolon: niet
+* quotes: double
+* ongebruikte variabelen: wel waarchuwen
 
 ## Routes
 Voor alle features heb ik de mogelijke routes opgesteld (zie "Routes")
