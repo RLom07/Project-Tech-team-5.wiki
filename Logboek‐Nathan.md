@@ -17,9 +17,23 @@ Vandaag zijn wij als team aan de slag met het visualiseren van de vormgeving van
 
 <img width="50%" height="auto" alt="project-tech-profiel" src="https://github.com/user-attachments/assets/5870f711-5ef0-4b55-8ee3-774bdf599cbf" />
 
-# 03-02-2026
+# 03-02-2026:
 
-Deze week hebben wij de focus legt op het vastleggen van de Voortgang / stand van zaken, Samenwerking,Taakverdeling, Feedback en
+Deze week hebben wij de focus gelegd op het vastleggen van de Voortgang / stand van zaken, Samenwerking,Taakverdeling, Feedback en
 Competentie ontwikkeling. 
+
+# 03-04-2026: Vandaag zijn we aan de slag gegaan met de lo-fi schermen om te zetten naar hi-fi schermen. Ik heb hierbij mijn eigen functie ontworpen: De matching. Het hele team heeft meegedacht aan de juiste vragen. En Eliza heeft meegeholpen met het ontwerp van de vragenlijst. Ik heb hieronder de ontworpen schermen geplaatst. 
+
+<img width="50%" height="1963" alt="vragenlijst" src="https://github.com/user-attachments/assets/2811e3ac-cdac-410e-9891-4e6d711d6cbf" />
+
+<img width="50%" height="1963" alt="vragenlijst1" src="https://github.com/user-attachments/assets/47a4989d-abdb-4048-90cc-aacd17a74810" />
+
+<img width="50%" height="1963" alt="vragenlijst2" src="https://github.com/user-attachments/assets/1f040d94-5f6c-4537-9fda-964d51da699b" />
+
+<img width="50%" height="1963" alt="vragenlijst3" src="https://github.com/user-attachments/assets/524d0511-0810-4082-9d66-c4f5944699e2" />
+
+<img width="50%" height="1963" alt="vragenlijst4" src="https://github.com/user-attachments/assets/bde4fe80-b113-42ea-9c9c-649d6c52bd5f" />
+
+<img width="50%" height="1963" alt="vragenlijst5" src="https://github.com/user-attachments/assets/a3a7ba83-04ef-48dc-b92e-49d694cc237d" />
 
 
