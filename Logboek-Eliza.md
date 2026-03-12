@@ -22,8 +22,9 @@ Verder heb ik vandaag het stijlblad gemaakt voor het team. Dit is een goede houv
 <img width="300" height="auto" alt="Stijlblad compressed" src="https://github.com/user-attachments/assets/179bd03c-28cd-4520-a79f-e9fbfde47464" />
 
 ## week van 08-03-2026
-Deze week heb ik veel gewerkt aan de front-end van de index pagina. Dit ging heel goed, ik kan namelijk heel goed opweg met css. Ik liep hier ook tegen geen problemen. Verder werd het steeds duidelijker en makkelijker hoe we onze branch moeten committen, pushen en pullen. Hier was ik eerst een beetje zenuwachtig over omdat ik bang was dat ik iets verkeerds ging doen, maar omdat we het nu elke keer op hetzelfde moment doen met de groep voel ik me er steeds meer zelfverzekerd over. 
+Deze week heb ik vooral gewerkt aan de front-end van de homepagina. Ik heb verschillende onderdelen van de pagina opgebouwd met HTML en CSS, zoals de hero-sectie, filmkaarten en het reviewgedeelte. Dit ging vrij soepel omdat ik me comfortabel voel met CSS en het opmaken van layouts.
 
+Daarnaast werd het werken met Git en branches steeds duidelijker. In het begin vond ik het nog spannend om te committen, pushen en pullen omdat ik bang was iets verkeerd te doen. Doordat we dit nu elke keer samen doen als team, begin ik er steeds meer vertrouwen in te krijgen en gaat het samenwerken in Git steeds makkelijker.
 
 
 
