@@ -22,7 +22,9 @@ Vandaag zijn wij als team aan de slag met het visualiseren van de vormgeving van
 Deze week hebben wij de focus gelegd op het vastleggen van de Voortgang / stand van zaken, Samenwerking,Taakverdeling, Feedback en
 Competentie ontwikkeling. 
 
-# 03-04-2026: Vandaag zijn we aan de slag gegaan met de lo-fi schermen om te zetten naar hi-fi schermen. Ik heb hierbij mijn eigen functie ontworpen: De matching. Het hele team heeft meegedacht aan de juiste vragen. En Eliza heeft meegeholpen met het ontwerp van de vragenlijst. Ik heb hieronder de ontworpen schermen geplaatst. 
+# 03-04-2026: 
+
+Vandaag zijn we aan de slag gegaan met de lo-fi schermen om te zetten naar hi-fi schermen. Ik heb hierbij mijn eigen functie ontworpen: De matching. Het hele team heeft meegedacht aan de juiste vragen. En Eliza heeft meegeholpen met het ontwerp van de vragenlijst. Ik heb hieronder de ontworpen schermen geplaatst. 
 
 <img width="50%" height="auto" alt="vragenlijst" src="https://github.com/user-attachments/assets/2811e3ac-cdac-410e-9891-4e6d711d6cbf" />
 
