@@ -90,3 +90,6 @@ Sinds het maken van de stijlblad had ik al een algemene idee welke functionalite
 
 ## Stijlblad
 Voordat we aan de slag gingen vonden wij het belangrijk om een stijlblad te maken. Styling is natuurlijk voor dit project niet de prioriteit maar het zorgt wel voor een houvast en richting over hoe onze applicatie eruit gaat zien. Sinds we allemaal met branches werken en consistent willen blijven is het noodzakelijk om ons aan een vaste stijl te houden zoals kleurenpalette, typografie, iconen en knoppen. Hiermee kunnen we ook variabelen opstellen zodat we later die kunnen aanroepen.
+
+## Routes
+Voor alle features heb ik de mogelijke routes opgesteld (zie "Routes")
