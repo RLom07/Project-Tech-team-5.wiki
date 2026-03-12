@@ -3,7 +3,7 @@
 2. Achternaam
 3. email
 4. wachtwoord (encrypted)
-5. object (watchlist)
+5. array (watchlist)
 
 ## Hoe gaan we films opslaan in een watchlist
 Als de films worden opgehaald door middel van een API zullen we van de bepaalde film de ID pakken en deze opslaan in de Object van de gebruiker in de database.
