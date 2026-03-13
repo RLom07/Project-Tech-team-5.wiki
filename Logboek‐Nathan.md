@@ -38,4 +38,7 @@ Vandaag zijn we aan de slag gegaan met de lo-fi schermen om te zetten naar hi-fi
 
 <img width="50%" height="auto" alt="vragenlijst5" src="https://github.com/user-attachments/assets/a3a7ba83-04ef-48dc-b92e-49d694cc237d" />
 
+<img width="50%" height="auto" alt="matching" src="https://github.com/user-attachments/assets/43501656-379d-4049-936c-0b03e265285f" />
+
+<img width="50%" height="auto" alt="matching2" src="https://github.com/user-attachments/assets/9573b7c1-45d4-4ab0-b553-41bfc68ba79a" />
 
