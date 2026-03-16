@@ -17,7 +17,7 @@ Ons project staat openbaar maar natuurlijk willen we ook ervoor zorgen dat ons w
 * Unlicense gebruiken we niet sinds we geen copyright hebben
 
 
-Maar sinds Github niet de Proprietary licensie heeft heb ik besloten de MIT licensie te gaan kiezen.
+Maar sinds Github niet de Proprietary licensie heeft heb ik besloten de MIT licensie te gaan kiezen. Op lange termijn is het natuurlijk niet zo gebruikelijk maar voor dit project zal het niet veel uitmaken.
 
 
 
