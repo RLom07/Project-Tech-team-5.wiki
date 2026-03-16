@@ -1,5 +1,28 @@
 # Eigen ontwikkeling
 
+## Technische Analyse (License)
+Voor de License keek ik welke wij kunnen gebruiken voor ons project en wat ook relevant is. Non-software licensies sluit ik meteen buiten.
+
+<img width="2840" height="auto" alt="image" src="https://github.com/user-attachments/assets/2b3b7a10-b5d4-4b9a-95b4-e5f9a3e313a1" />
+<img width="2842" height="auto" alt="image" src="https://github.com/user-attachments/assets/5fc7c4a1-6900-4118-af33-3a7f0f368d35" />
+<img width="2839" height="auto" alt="image" src="https://github.com/user-attachments/assets/315e475d-af37-4f56-8790-0f4382ca65fa" />
+
+Ons project staat openbaar maar natuurlijk willen we ook ervoor zorgen dat ons werk niet 1 op 1 wordt overgenomen. De proprietary licensie komt eigenlijk het meest overeen met onze richtlijnen, het is een project waar alleen wij en de docenten bij kunnen. Dus het delen hiervan is gelimiteerd. Aan de andere kant is de MIT licensie de meest gebruikte licensie voor studenten maar zoals het erbij staat, het is voor "widespread" use. Voor de andere licensies:
+
+* Apache 2.0 wordt alleen gebruikt voor grootschalige projecten, wat wij dus niet gebruiken
+* GPL kunnen we niet gebruiken sinds we plagiaat willen voorkomen met ons project
+* LGPL gaan we niet gebruiken sinds we met meer dan libraries werken
+* BSD is meer voor academische projecten die licht zijn, maar sinds we met een API werken kan het zijn dat het niet zo licht is dan verwacht
+* Mozilla Public License gaan we niet egbruiken sinds Chrome de beste browser is en iedereen gebruikt chrome
+* Unlicense gebruiken we niet sinds we geen copyright hebben
+
+
+Maar sinds Github niet de Proprietary licensie heeft heb ik besloten de MIT licensie te gaan kiezen.
+
+
+
+
+
 ## Technische Analyse (API)
 Voor de API moest ik eerst kijken welke API het meest geschikt is. Eerst moet ik vaststellen wat we nodig hebben voor ozne matchingwebsite:
 
