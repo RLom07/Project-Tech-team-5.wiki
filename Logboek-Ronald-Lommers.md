@@ -27,3 +27,13 @@ Vandaag ben ik verder gegaan met de Front End van de registreer pagina, nadat ik
 <img width="307" height="865" alt="Screenshot 2026-03-12 151203" src="https://github.com/user-attachments/assets/c5d406a5-c416-43ab-9afc-a764db82dfb6" />
 <img width="592" height="850" alt="Screenshot 2026-03-12 151212" src="https://github.com/user-attachments/assets/d3224527-034a-48e1-a260-812c690e728d" />
 <img width="2557" height="1229" alt="Screenshot 2026-03-12 151222" src="https://github.com/user-attachments/assets/de96674e-2388-4c02-b655-921ce539bcde" />
+
+## 16 - 03 - 2026
+Vandaag begon met het debuggen van een probleem in de code, na een half uurtje onderzoek doen naar het probleem kwam ik erachter dat in de style.css er een } niet was afgesloten. Terrible i know. Daarna begon ik met het implementeren van de login en registratie. Dit ging bijzonder goed omdat ik de code kon hergebruiken die ik bij eerdere opdrachten al had geschreven. Hier hoefte ik alleen wat dingen bij toe te voegen zoals Watchlist en Recently watched.
+
+<img width="1165" height="776" alt="Screenshot 2026-03-16 105124" src="https://github.com/user-attachments/assets/0bf8d70f-9251-4a41-a5e6-3968bb937f53" />
+
+Bij de login kon ik ook hergebruiken en deze was daarom ik snel geimplementeerd. 
+
+<img width="1153" height="747" alt="Screenshot 2026-03-16 105614" src="https://github.com/user-attachments/assets/d51ccb69-cfce-4ec9-9fa2-f023f8292b79" />
+
