@@ -33,5 +33,9 @@ De populariteit van de film berekend de API zelf. Ik gebruik hiervoor in de serv
 
 Omdat ik nu al klaar ben heb ik een nieuwe taak op mij genomen. Ik zal nu ook de detailpagina van de film maken, in ieder geval de front-end. De back-end is een stuk meer werk, dus daar moeten wij nog even kijken of we dat kunnen verdelen of dat ik dit zelf af kan maken.
 
+Voor de film detail pagina moet de data van de geklikte film opgehaald worden, deze data bestaat uit de filmposter, titel, releasedate,duur van de film, genre en beschrijving van de film
+Daarnaast laat de detail pagina de rating en populariteit, en de cast zien.
+Verder wil ik nog proberen om de trailer van de film erin te laden zodat de gebruiker een beter idee krijgt van de film. 
+
 
 
