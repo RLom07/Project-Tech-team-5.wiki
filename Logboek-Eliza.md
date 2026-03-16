@@ -26,5 +26,8 @@ Deze week heb ik vooral gewerkt aan de front-end van de homepagina. Ik heb versc
 
 Daarnaast werd het werken met Git en branches steeds duidelijker. In het begin vond ik het nog spannend om te committen, pushen en pullen omdat ik bang was iets verkeerd te doen. Doordat we dit nu elke keer samen doen als team, begin ik er steeds meer vertrouwen in te krijgen en gaat het samenwerken in Git steeds makkelijker.
 
+## week van 16-03-2026
+De thuispagina is volledig af, ik heb ook de back-end voor elkaar gekregen. Dit was veel makkelijker dan verwacht. De API die wij gebruiken heeft al een popularity scale voor welke film die week populair zijn. Ik had hiervoor niet veel code nodig. Dus dat ging allemaal top! Omdat ik nu al klaar ben heb ik een nieuwe taak op mij genomen. Ik zal nu ook de detailpagina van de film maken, in ieder geval de front-end. De back-end is een stuk meer werk, dus daar moeten wij nog even kijken of we dat kunnen verdelen of dat ik dit zelf af kan maken.
+
 
 
