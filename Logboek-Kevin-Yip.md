@@ -4,12 +4,14 @@
 Ik heb aan deze competentie kunnen werken en verder ontwikkelen door zelfstandig technische analyses uitvoeren. Ik heb gekeken naar welke licenties wij als team kunnen gebruiken voor het project en goed vergeleken met andere mogelijkheden. Voor de API was ik zeer diep ingegaan met wat wij kunnen gebruiken. Hier had ik verschillende API's gevonden en ook echt geexperimenteerd welke daadwerkelijk werkten. Het was een proces van "trial & error" maar ik ben blij dat ik het zelfstandig kon uitvoeren, al was het een heel belangrijk en groot onderdeel sinds het bepalend is wat wij kunnen maken ermee. Bij het ontwerp keek ik ook kritisch naar wat gebruikers van onze applicatie kunnen verwachten, dit en ook vergelijken met andere (mogelijke) concurrenties die bijna dezelfde service bieden. Hier had ik de Job Stories uitgewerkt en het e vrtaald in concrete User requirements gerangschikt op prioriteit (MSCW).
 
 ## Verbeelden & Conceptualiseren
-Met deze competentie had ik met meer plezier mezelf in ontwikkeld. Ik was vooral meer bezig met doen dan denken. Ik werkte gezamenlijk met de team aan de opzet/opmaak/layout van de homepage. Hier paste ik creatieve design principes toe doormiddel van het gebruik van moderne layout stijlen en elementen die ik vaker voorbij zag komen op soortgelijke websites zoals de assymetrische window stijl voor populaire films:
+Met deze competentie had ik met meer plezier mezelf in ontwikkeld. Ik was vooral meer bezig met doen dan denken. Ik werkte gezamenlijk met de team aan de opzet/opmaak/layout van de homepage en stijlblad. Ik wilde voor dit project een ontwerp hebben die niet zo zeer snel overeenkomt met andere concurrenties maar iets wat net anders is, dit heb ik toegepast bij het meebedenken van mogelijke kleur combinaties. Bij het ontwerp van de homepage paste ik creatieve design principes toe doormiddel van het gebruik van moderne layout stijlen en elementen die ik vaker voorbij zag komen op soortgelijke websites zoals de assymetrische window stijl voor populaire films:
 
 <img width="1240" height="auto" alt="image" src="https://github.com/user-attachments/assets/c56f11e3-4191-4941-af79-3ecf5a904db8" />
 
-Ook keek ik meer naar de marketing kant van onze applicatie zodat het met meer detail en een "echte" gevoel tot leven kan worden gebracht zoals 
+Ook keek ik meer naar de marketing kant van onze applicatie zodat het met meer detail en een "echte" gevoel tot leven kan worden gebracht zoals de social proof en gebruikers reviews. Ik zorgde voor details die meestal over het hoofd wordt gezien maar wel vaak een ontwerp "maakt" of "breekt".
+
 ## Prototype en Uitwerken
+Voordat wij aan de slag gingen aan het project, hield ik mij vooral zelfstandig bezig met de basis aanleggen voor iedereen. Ik deed dit door het uitwerken van alle mogelijke routes die wij als team kunnen gebruiken (teamverband of individueel) en het maken van de partial templates die iedereen in zijn feature nodig hebben zoals de head, header en footer. Verder deed ik mijn best om correct te werken volgens onze github standaarden en afspraken zoals alle veranderingen/aanpassingen onmiddelijk pushen naar mijn eigen branch voordat de dag eindigd, andere teamleden (zonodig) herinneren om het te doen, en ervoor zorgen dat mijn code altijd netjes en goed genest zijn.
 
 ## Evalueren
 
