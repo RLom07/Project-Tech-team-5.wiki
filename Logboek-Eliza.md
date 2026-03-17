@@ -44,4 +44,8 @@ Verder wil ik nog proberen om de trailer van de film erin te laden zodat de gebr
 ### Klein conflict
 We hadden na het mergen en pullen van onze branches een conflict waarbij een deel van onze groep niet meer de pagina op de browser kon openen. We wisten niet zo goed wat het probleem was. We dachten een probleem met het ophalen van de CSS. Ronald is gelijk in actie gekomen om het probleem op te zoeken, ondertussen konden we niet aan de slag totdat het opgelost was. Uiteindelijk bleek het een heel klein simpel foutje te zijn in de CSS, namelijk een open bracket. Makkelijk opgelost!
 
+## ## 17-03-26
+Op dit moment ben ik bezig met de back-end code te maken voor de providers die de film beheert. Dit is een veel grotere taak dan ik dacht. Er zitten namelijk providers tussen die niet zo boeiend zijn zoals de provider meJane. Die wil ik eigenlijk wegfilteren uit de lijst. Daarnaast worden providers dubbel getoont als ze zowel als huur al koop de film aanbieden, deze wil ik ook samenvoegen tot 1. Verder wil ik eigenlijk ook dat sommige platforms prioriteit krijgen zoals Netflix, dat de meeste gebruikers hebben. Dit is een flink stuk code dat ik niet zelf kan schrijven dus voor dit schakel ik de hukp van Chatgpt in om het werkend te krijgen zoals ik wil.
+
+
 
