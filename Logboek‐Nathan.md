@@ -2,7 +2,7 @@
 
 ## Eigen ontwikkeling
 
-Tijdens de week van 9 maart heeft Kevin een API gevonden die passend is voor ons project. Het probleem met deze API is dat we misschien niet alle vragen kunnen meenemen in de matching wegens data die ontbreekt in de API. Wij hebben bijvoorbeeld de vraag "Zijn er onderwerpen die je wilt vermijden?" terwijl de API geen data heeft over de onderwerpen van de film.
+Tijdens de week van 9 maart heeft Kevin een API gevonden die passend is voor ons project. Het probleem met deze API is dat we misschien niet alle vragen kunnen meenemen in de matching wegens data die ontbreekt in de API. Wij hebben bijvoorbeeld de vraag "Zijn er onderwerpen die je wilt vermijden?" terwijl de API geen data heeft over de onderwerpen van de film. Mijn plan is nu om de vragen nu aan te passen op de data van de API. Ik heb aan Sonja gevraagd of het belangrijker is dat de matching correct werkt of dat we de beste vragen stellen om een goede match te vinden, het antwoord was dat de matching correct moest werken met de data.
 
 <img width="50%" height="auto" alt="Scherm­afbeelding 2026-03-17 om 11 21 01" src="https://github.com/user-attachments/assets/5b62a12a-8f04-4c2b-9e82-ca9bffd61688" />
 
