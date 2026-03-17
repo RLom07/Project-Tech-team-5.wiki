@@ -53,7 +53,9 @@ Vandaag zijn we aan de slag gegaan met de lo-fi schermen om te zetten naar hi-fi
 
 # 03-09-2026:
 
-Deze week stond voor mij eigenlijk vooral in het teken van het volledig programmeren van de frontend van de pagina. Ik ben begonnen met de vragenlijst en heb daarna de matching resultaten pagina gemaakt.  
+Deze week stond voor mij eigenlijk vooral in het teken van het volledig programmeren van de frontend van de pagina. Ik ben begonnen met de vragenlijst en heb daarna de matching resultaten pagina gemaakt. 
 
+# 03-16-2026: 
 
+Vandaag ben ik aan de slag gegaan met de breadcrumbs voor de vragenlijst. Het is namelijk belangrijk dat de gebruiker een goed overzicht krijgt van hoe ver hij is in de vragenlijst. Bron voor de breadcrumbs: https://www.youtube.com/watch?v=xzaJGUtaWa0.
 
