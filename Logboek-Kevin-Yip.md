@@ -1,9 +1,14 @@
 # Eigen ontwikkeling
 
 ## Orienteren & Begrijpen
+Ik heb aan deze competentie kunnen werken en verder ontwikkelen door zelfstandig technische analyses uitvoeren. Ik heb gekeken naar welke licenties wij als team kunnen gebruiken voor het project en goed vergeleken met andere mogelijkheden. Voor de API was ik zeer diep ingegaan met wat wij kunnen gebruiken. Hier had ik verschillende API's gevonden en ook echt geexperimenteerd welke daadwerkelijk werkten. Het was een proces van "trial & error" maar ik ben blij dat ik het zelfstandig kon uitvoeren, al was het een heel belangrijk en groot onderdeel sinds het bepalend is wat wij kunnen maken ermee. Bij het ontwerp keek ik ook kritisch naar wat gebruikers van onze applicatie kunnen verwachten, dit en ook vergelijken met andere (mogelijke) concurrenties die bijna dezelfde service bieden. Hier had ik de Job Stories uitgewerkt en het e vrtaald in concrete User requirements gerangschikt op prioriteit (MSCW).
 
 ## Verbeelden & Conceptualiseren
+Met deze competentie had ik met meer plezier mezelf in ontwikkeld. Ik was vooral meer bezig met doen dan denken. Ik werkte gezamenlijk met de team aan de opzet/opmaak/layout van de homepage. Hier paste ik creatieve design principes toe doormiddel van het gebruik van moderne layout stijlen en elementen die ik vaker voorbij zag komen op soortgelijke websites zoals de assymetrische window stijl voor populaire films:
 
+<img width="1240" height="auto" alt="image" src="https://github.com/user-attachments/assets/c56f11e3-4191-4941-af79-3ecf5a904db8" />
+
+Ook keek ik meer naar de marketing kant van onze applicatie zodat het met meer detail en een "echte" gevoel tot leven kan worden gebracht zoals 
 ## Prototype en Uitwerken
 
 ## Evalueren
