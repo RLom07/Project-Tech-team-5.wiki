@@ -30,12 +30,15 @@ Daarnaast werd het werken met Git en branches steeds duidelijker. In het begin v
 De thuispagina is volledig af, ik heb ook de back-end voor elkaar gekregen. Ik begin nu ook steeds beter de back-end te snappen hoe het werkt en wat ik moet doen, dit klikte eerst niet zo goed namelijk maar door het zelf te doen word het steeds makkelijker. De API die wij gebruiken heeft al een popularity scale voor welke film die week populair zijn. Ik had hiervoor niet veel code nodig. Dus dat ging allemaal top! 
 
 De populariteit van de film berekend de API zelf. Ik gebruik hiervoor in de server.js de endpoint "/trending/movie/week", met een return data.results.slice(0,5). Zo pakt die de eerste 5 films die in die week het meest populair zijn.
+### API code in server.js
+<img width="683" height="211" alt="Screenshot 2026-03-17 at 12 27 29" src="https://github.com/user-attachments/assets/8f5c2d2f-a207-4e8f-9d77-5b42d366ac66" />
 
 Omdat ik nu al klaar ben heb ik een nieuwe taak op mij genomen. Ik zal nu ook de detailpagina van de film maken, in ieder geval de front-end. De back-end is een stuk meer werk, dus daar moeten wij nog even kijken of we dat kunnen verdelen of dat ik dit zelf af kan maken.
 
 Voor de film detail pagina moet de data van de geklikte film opgehaald worden, deze data bestaat uit de filmposter, titel, releasedate,duur van de film, genre en beschrijving van de film
 Daarnaast laat de detail pagina de rating en populariteit, en de cast zien.
-Verder wil ik nog proberen om de trailer van de film erin te laden zodat de gebruiker een beter idee krijgt van de film. 
-
+Verder wil ik nog proberen om de trailer van de film erin te laden zodat de gebruiker een beter idee krijgt van de film en om te laten zien op welke platforms je de film kan bekijken. Voor de platforms moet ik een extra API op te roepen dus hier heb ik een nieuw stukje code voor nodig 
+### API code in server.js
+<img width="783" height="454" alt="Screenshot 2026-03-17 at 12 27 36" src="https://github.com/user-attachments/assets/4e61a522-b8f5-4f18-93d0-34e36b63e234" />
 
 
