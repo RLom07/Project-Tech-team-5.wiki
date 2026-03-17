@@ -37,3 +37,4 @@ Bij de login kon ik ook hergebruiken en deze was daarom ik snel geimplementeerd.
 
 <img width="1153" height="747" alt="Screenshot 2026-03-16 105614" src="https://github.com/user-attachments/assets/d51ccb69-cfce-4ec9-9fa2-f023f8292b79" />
 
+Uiteindelijk heb ik aan het login en registreren veiliger gemaakt door de inputs van de users te 'sanitizen', de wachtwoorden te versleutelen met bcrypt (dit had ik al gedaan maar wilde ik toch nog benoemen), en heb ik een lijst gemaakt met gelidige email providers zoals Proton en Gmail. Dit zodat gebruikers geen onzin emails kunnen gebruiken zoals hallo@hoimail.com.
