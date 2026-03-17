@@ -1,5 +1,12 @@
 # Het logboek van Nathan
 
+#Eigen ontwikkeling
+
+Tijdens de week van 9 maart heeft Kevin een API gevonden die passend is voor ons project. Het probleem met deze API is dat we misschien niet alle vragen kunnen meenemen in de matching wegens data die ontbreekt in de API. Wij hebben bijvoorbeeld de vraag "Zijn er onderwerpen die je wilt vermijden?" terwijl de API geen data heeft over de onderwerpen van de film.
+
+<img width="50%" height="auto" alt="Scherm­afbeelding 2026-03-17 om 11 21 01" src="https://github.com/user-attachments/assets/5b62a12a-8f04-4c2b-9e82-ca9bffd61688" />
+
+
 # Mijn bijdrage aan het project
 
 # 02-25-2026:
@@ -43,5 +50,10 @@ Vandaag zijn we aan de slag gegaan met de lo-fi schermen om te zetten naar hi-fi
 <img width="50%" height="auto" alt="matching2" src="https://github.com/user-attachments/assets/9573b7c1-45d4-4ab0-b553-41bfc68ba79a" />
 
 <img width="50%" height="auto" alt="matchingfinal" src="https://github.com/user-attachments/assets/bd1462df-61f2-42ed-ae7a-990cd4fa18d6" />
+
+# 03-09-2026:
+
+Deze week stond voor mij eigenlijk vooral in het teken van het volledig programmeren van de frontend van de pagina. Ik ben begonnen met de vragenlijst en heb daarna de matching resultaten pagina gemaakt.  
+
 
 
