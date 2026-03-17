@@ -1,5 +1,25 @@
 # Eigen ontwikkeling
 
+## Orienteren & Begrijpen
+
+## Verbeelden & Conceptualiseren
+
+## Prototype en Uitwerken
+
+## Evalueren
+
+## Samen ontwerpen
+
+## Georganiseerd & Geengageerd ontwerpen
+
+## Vakkundig & Onderzoekend ontwerpen
+
+## laatste competentie
+
+
+
+# Bijdrage aan het project
+
 ## Technische Analyse (License)
 Voor de License keek ik welke wij kunnen gebruiken voor ons project en wat ook relevant is. Non-software licensies sluit ik meteen buiten.
 
@@ -18,9 +38,6 @@ Ons project staat openbaar maar natuurlijk willen we ook ervoor zorgen dat ons w
 
 
 Maar sinds Github niet de Proprietary licensie heeft heb ik besloten de MIT licensie te gaan kiezen. Op lange termijn is het natuurlijk niet zo gebruikelijk maar voor dit project zal het niet veel uitmaken.
-
-
-
 
 
 ## Technische Analyse (API)
@@ -102,8 +119,18 @@ Deze API werkt gelukkig en er is niks mis met het activeren van de API Key. Na h
 
 Het werkt? Alleen moet ik met de endpoints experimenteren om te kijken wat ik kan opvragen.
 
+<img width="1793" height="auto" alt="image" src="https://github.com/user-attachments/assets/e64c39f6-f840-46db-ac37-9055ac31198f" />
 
-# Bijdrage aan het project
+Ik heb de key in de .env bestaand opgeslagen in een variabel. Die ga ik dan weer met de URL samenzetten. De base urkl (begin van de url) ga ik ook in een variabel opslaan en gebruiken.
+
+Met behulp van de async function heb ik een fetchData functie aangemaakt en een error message gemaakt mocht het fetchen niet werken. Onderaan heb ik mogelijke endpoints geschreven die achter de link geplakt kan worden. Ten slotte console.log ik de url van de API om te checeken of het werkt.
+
+<img width="1848" height="auto" alt="image" src="https://github.com/user-attachments/assets/8e29e89a-af7f-4243-8979-75bbecd8ef27" />
+
+Na de console.log zie ik een hele lijst aan populaire movies met daarin alle data die meeegegeven wordt bij elke film. De API werkt!
+
+<img width="1924" height="auto" alt="image" src="https://github.com/user-attachments/assets/2dec1c9b-b48d-4c19-b6dc-43ee0970a66e" />
+
 
 ## Afspraken samenwerking opgesteld
 Voor de afspraken van de samenwerking had ik globale maar ook fundamentele afspraken opgesteld voor een goede en vlotte samenwerking zoals communicatie binnen de team, werkhouding en openheid.
@@ -128,3 +155,6 @@ Ik heb voor de coding standards een korte lijst aan rules opgezet die we zullen 
 
 ## Routes
 Voor alle features heb ik de mogelijke routes opgesteld (zie "Routes")
+
+## Profielpagina
+Als ontwerp voor de profielpagina had ik gedacht aan een simpele en overzichtelijke opmaak met grote cards van de films/series. gebruikers moeten in 1 oogopslag 
