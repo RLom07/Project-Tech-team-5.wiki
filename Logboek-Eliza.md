@@ -27,7 +27,7 @@ Deze week heb ik vooral gewerkt aan de front-end van de homepagina. Ik heb versc
 Daarnaast werd het werken met Git en branches steeds duidelijker. In het begin vond ik het nog spannend om te committen, pushen en pullen omdat ik bang was iets verkeerd te doen. Doordat we dit nu elke keer samen doen als team, begin ik er steeds meer vertrouwen in te krijgen en gaat het samenwerken in Git steeds makkelijker.
 
 ## week van 16-03-2026
-De thuispagina is volledig af, ik heb ook de back-end voor elkaar gekregen. Dit was veel makkelijker dan verwacht. De API die wij gebruiken heeft al een popularity scale voor welke film die week populair zijn. Ik had hiervoor niet veel code nodig. Dus dat ging allemaal top! 
+De thuispagina is volledig af, ik heb ook de back-end voor elkaar gekregen. Ik begin nu ook steeds beter de back-end te snappen hoe het werkt en wat ik moet doen, dit klikte eerst niet zo goed namelijk maar door het zelf te doen word het steeds makkelijker. De API die wij gebruiken heeft al een popularity scale voor welke film die week populair zijn. Ik had hiervoor niet veel code nodig. Dus dat ging allemaal top! 
 
 De populariteit van de film berekend de API zelf. Ik gebruik hiervoor in de server.js de endpoint "/trending/movie/week", met een return data.results.slice(0,5). Zo pakt die de eerste 5 films die in die week het meest populair zijn.
 
