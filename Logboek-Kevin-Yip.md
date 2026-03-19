@@ -153,7 +153,7 @@ Ik heb voor de coding standards een korte lijst aan rules opgezet die we zullen 
 ## Routes
 Voor alle features heb ik de mogelijke routes opgesteld (zie "Routes")
 
-##Custom properties
+## Custom properties
 Voor de styling is het meer gebruikelijk als we variabelen kunnen hergebruiken, dit heb ik in de root van de stylesheet bovenaan gedeclareerd:
 
 <img width="1035" height="auto" alt="image" src="https://github.com/user-attachments/assets/9d0d3a11-3e61-41ed-8c0a-7f0d5777f1a9" />
@@ -162,11 +162,6 @@ Voor de styling is het meer gebruikelijk als we variabelen kunnen hergebruiken, 
 Om individueel goed van start te gaan heb ik ook de partial templates aangemaakt en gestijld die vervolgens in elke pagina mee gerendered wordt zoals de head, header en footer.
 
 <img width="585" height="auto" alt="image" src="https://github.com/user-attachments/assets/cbb34525-7d0b-48d7-aa8f-4a0d737845f6" />
-
-
-
-
-
 
 ## Profielpagina
 Als ontwerp voor de profielpagina had ik gedacht aan een simpele en overzichtelijke opmaak met grote cards van de films/series. Gebruikers moeten in 1 oogopslag alle films kunnen bekijken die hij/zij aan de recently watched en watchlist heeft toegevoegd. Voor de Recently Watched sectie ga ik het in een carousel verwerken. De Recently watched sectie is een array van elke gebruiker, de array is gevuld met de ID van de film vanuit de API, en in de API staat de titel en afbeelding van de film/serie.
