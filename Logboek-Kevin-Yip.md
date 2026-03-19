@@ -40,7 +40,7 @@ Maar sinds Github niet de Proprietary licensie heeft heb ik besloten de MIT lice
 
 
 ## Technische Analyse (API)
-Voor de API moest ik eerst kijken welke API het meest geschikt is. Eerst moet ik vaststellen wat we nodig hebben voor ozne matchingwebsite:
+Voor de API moest ik eerst kijken welke API het meest geschikt is. Eerst moet ik vaststellen wat we nodig hebben voor onze matchingwebsite:
 
 * Filmtitels
 * Serietitels
@@ -52,27 +52,25 @@ Voor de API moest ik eerst kijken welke API het meest geschikt is. Eerst moet ik
 * Metascore
 * Populariteit
 
-IMDB heeft zelf geen gratis API die gebruikt kan worden mits alleen voor downloads. Wel zijn er andere API's die erg op IMD lijkt, hier is een lijstje aan API's die het meest gebruikt worden:
+IMDB heeft zelf geen gratis API die gebruikt kan worden mits alleen voor downloads. Wel zijn er andere API's die erg op IMDB lijkt, hier is een lijstje aan API's die het meest gebruikt worden:
 
 * OMDB API
 * IMDB API via Apify
 * IMDbOT 
 * TMDDB API
 
-OMD API is de beste gratis IMD gebaseerde API die gebruikt wordt. Het gebruikt gratis API keys, gebruikt IMDB ID's, en is heel populair voor film applicaties. het heeft een gratis tuier die je kunt gebruiken en het kan 1000 requests max per dag handelen. voor dit project zal dit meer dan genoeg zijn. Het heeft wel een API key nodig die je kunt aanvragen met een formulier.
+OMD API is de beste gratis IMD gebaseerde API die gebruikt wordt. Het gebruikt gratis API keys, gebruikt IMDB ID's, en is heel populair voor film applicaties. het heeft een gratis tier die je kunt gebruiken en het kan 1000 requests max per dag handelen. voor dit project zal dit meer dan genoeg zijn. Het heeft wel een API key nodig die je kunt aanvragen met een formulier.
 
 <img width="2841" height="auto" alt="image" src="https://github.com/user-attachments/assets/c473447c-143c-4d9b-91ee-08f0e00e9e41" />
 
 
-Met IMDN API via Apify kan je bij de IMDb terecht doormiddel van een API service, je krijgt dan wel alleen maandelijkse kosten van $5 aan credits.
+Met IMDN API via Apify kan je bij de IMDB terecht doormiddel van een API service, je krijgt dan wel alleen maandelijkse kosten van $5 aan credits.
 
 <img width="2868" height="auto" alt="image" src="https://github.com/user-attachments/assets/ccdee932-db8b-4f94-b621-af307b2ad88e" />
-
 
 IMDbOT is een lichte onofficiele API die compleet gratis en simpel is en keert informatie terug in de vorm van JSON.
 
 <img width="2847" height="auto" alt="image" src="https://github.com/user-attachments/assets/5fec7927-a469-4620-b9d8-a1ea27074962" />
-
 
 TMDB API is een alternatief die niet hetzelfde is als IMDB maar soms wel beter is als het alleen om film/serie data gaat.
 
@@ -166,7 +164,7 @@ Voor de watchlist ga ik het iets anders aanpakken, doormiddel van de template Li
 
 ## Session/Cookie
 Voor de session feauture was ik even in de documentatie gedoken, ook had ik wat youtube filmpjes bekeken hierover.
-Na het inloggen heb ik ervoor gezorgd dat een sessie en een cookie wordt aangemaakt en krijgt de gebruiker een unieke cookie ID samen met zijn ID van de database. de cookie ID wordt opgehaald doormiddel van "req.session.userId" en dat wordt opgeslagen samen met de ID van de gebruiker. Voor nu heb ik de cookie object zo gemaakt, de secret-key is voor nu geen probleem, later moet ik het wel een betere key gebruiken. Voor de maxAge zet ik het op een uur. Ik had hiervoor een extra attribuut toegevoegd genaamd: Secure: true, maar dit brak de applicatie sinds ik de applicatie in een lokale server (HTTP) draait en niet live (HTTPS). Met dank aan Sonja had ik dit probleem op kunnen sporen en oplossen. 
+Na het inloggen heb ik ervoor gezorgd dat een sessie en een cookie wordt aangemaakt en krijgt de gebruiker een unieke cookie ID samen met zijn ID van de database. de cookie ID wordt opgehaald doormiddel van "req.session.userId" en dat wordt opgeslagen samen met de ID van de gebruiker. Voor nu heb ik de cookie object zo gemaakt, de secret-key is voor nu geen probleem, later moet ik wel een betere key gebruiken en het in de .env bestand verwerken. Voor de maxAge zet ik het op een uur. Ik had hiervoor een extra attribuut toegevoegd genaamd: Secure: true, maar dit brak de applicatie sinds ik de applicatie in een lokale server (HTTP) draait en niet live (HTTPS). Met dank aan Sonja had ik dit probleem op kunnen sporen en oplossen. 
 
 <img width="868" height="auto" alt="image" src="https://github.com/user-attachments/assets/235639bd-244b-4db5-8df8-b51d6a4cc1a0" />
 
