@@ -10,7 +10,8 @@ Tijdens de week van 9 maart heeft Kevin een API gevonden die passend is voor ons
 
 ![IMG_8932](https://github.com/user-attachments/assets/6c4060a7-0892-4604-82f2-872c85f6b822)
 
-
+# feedback 19 maart
+Ik heb vandaag met Sonja gesproken over mijn functie binnen ons team. Ook heb ik laten zien waar ik op dit moment mee bezig ben. IK heb nu de volledige frontend van de pagina's af en ga vandaag beginnen aan de back-end. Sonja gaf als tip om gebruik te maken van de local storage met gebruik van frontend javascript om vervolgens de opgespaarde data te posten. 
 
 # Mijn bijdrage aan het project
 
