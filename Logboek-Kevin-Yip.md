@@ -218,10 +218,6 @@ Natuurlijk kunnen bezoekers op elk moment de website bezoeken, de begroeting daa
 
 <img width="1755" height="auto" alt="image" src="https://github.com/user-attachments/assets/97fa13e6-4fa1-4fa0-a3ff-0719b7fde56e" />
 
-### Dit zorgt helaas dat de applicatie weer crasht dus ik hou het op de eerste manier.
-
-<img width="2872" height="auto" alt="image" src="https://github.com/user-attachments/assets/72da3f72-7629-47e3-ba4d-015278a0534a" />
-
 ## Uitlog functie
 Voor het uitloggen ga ik de session.destroy functie gebruiken om de sessie te "vernietigen" en de cookie ID weghalen met clearCookie. Vervolgens wordt de gebruikeer weer doorverwijst naar de homepagina.
 
