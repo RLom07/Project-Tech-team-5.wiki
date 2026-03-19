@@ -222,5 +222,17 @@ Natuurlijk kunnen bezoekers op elk moment de website bezoeken, de begroeting daa
 
 <img width="2872" height="auto" alt="image" src="https://github.com/user-attachments/assets/72da3f72-7629-47e3-ba4d-015278a0534a" />
 
+## Uitlog functie
+Voor het uitloggen ga ik de session.destroy functie gebruiken om de sessie te "vernietigen" en de cookie ID weghalen met clearCookie. Vervolgens wordt de gebruikeer weer doorverwijst naar de homepagina.
+
+### Profileheader Partial
+
+<img width="1929" height="auto" alt="image" src="https://github.com/user-attachments/assets/e0120c1e-2f7d-4348-b8cb-a349fba5549f" />
+
+### Uitlog functie
+
+<img width="1679" height="auto" alt="image" src="https://github.com/user-attachments/assets/bad370f2-1a17-4aad-8022-6e23389ddde8" />
+
+ 
 
 
