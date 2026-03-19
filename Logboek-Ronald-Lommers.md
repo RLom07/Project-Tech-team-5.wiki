@@ -38,3 +38,32 @@ Bij de login kon ik ook hergebruiken en deze was daarom ik snel geimplementeerd.
 <img width="1153" height="747" alt="Screenshot 2026-03-16 105614" src="https://github.com/user-attachments/assets/d51ccb69-cfce-4ec9-9fa2-f023f8292b79" />
 
 Uiteindelijk heb ik aan het login en registreren veiliger gemaakt door de inputs van de users te 'sanitizen', de wachtwoorden te versleutelen met bcrypt (dit had ik al gedaan maar wilde ik toch nog benoemen), en heb ik een lijst gemaakt met gelidige email providers zoals Proton en Gmail. Dit zodat gebruikers geen onzin emails kunnen gebruiken zoals hallo@hoimail.com.
+
+
+
+
+# Mijn bijdrage
+
+## Mijn onderdelen
+De componenten die ik ga realiseren zijn het login & registreren, profiel aanpassen en account verwijderen. Daarnaast heb ik al deze onderdelen visueel vornmgegeven voordat het programmeren begon. 
+
+## Andere taken
+
+### Gezamelijk stijlblad maken
+Naast mijn onderdelen heb ik gezamelijk met mijn teamgenoten gewerkt aan het stijlblad om zo de applicatie een consistente styling te geven.
+
+### Github management
+Ik heb de taak op mij mogen nemen van het managen van de github repository en het uitvoeren van pull requests van de individuele branches naar de main branch en visa versa. Dit is voor mij een enorm waardevolle vaardigheid. Ik heb al eens eerder in een team gewerkt in Github, dit deden we toen allemaal in de main branch met alle moeilijkheden van dien. Dankzei het uitvoeren van de pull requests ben ik ook comfortabeler met het oplossen van merge conflicten, ik dacht altijd dat dit hele applicaties kon breken, iets wat na het een paar keer gedaan te hebben enorm meevalt.
+
+
+# Eigen ontwikkeling
+
+## Orienteren & Begrijpen
+Orienteren begrijpen ben ik in gegroeid door middel van het doen van een technische analyse naar security voor het registreren en inloggen.
+
+## Verbeelden & Conceptualiseren
+
+
+## Prototype en Uitwerken
+
+## Evalueren
