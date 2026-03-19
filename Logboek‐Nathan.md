@@ -6,6 +6,11 @@ Tijdens de week van 9 maart heeft Kevin een API gevonden die passend is voor ons
 
 <img width="50%" height="auto" alt="Scherm­afbeelding 2026-03-17 om 11 21 01" src="https://github.com/user-attachments/assets/5b62a12a-8f04-4c2b-9e82-ca9bffd61688" />
 
+[IMG_8931.pdf](https://github.com/user-attachments/files/26116001/IMG_8931.pdf)
+
+[IMG_8932.pdf](https://github.com/user-attachments/files/26116012/IMG_8932.pdf)
+
+
 
 # Mijn bijdrage aan het project
 
