@@ -161,9 +161,14 @@ Voor de styling is het meer gebruikelijk als we variabelen kunnen hergebruiken, 
 ## Templates
 Om individueel goed van start te gaan heb ik ook de partial templates aangemaakt en gestijld die vervolgens in elke pagina mee gerendered wordt zoals de head, header en footer.
 
+### Templates in de folder
 <img width="585" height="auto" alt="image" src="https://github.com/user-attachments/assets/cbb34525-7d0b-48d7-aa8f-4a0d737845f6" />
 
+### Navigatie
+
 <img width="2879" height="auto" alt="image" src="https://github.com/user-attachments/assets/3acf0680-db0c-470e-a2f4-04a931b18b82" />
+
+### Footer
 
 <img width="2879" height="auto" alt="image" src="https://github.com/user-attachments/assets/168397b6-d303-4fba-aa94-00e24718a178" />
 
