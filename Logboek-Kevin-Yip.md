@@ -164,4 +164,12 @@ Ik heb voor de coding standards een korte lijst aan rules opgezet die we zullen 
 Voor alle features heb ik de mogelijke routes opgesteld (zie "Routes")
 
 ## Profielpagina
-Als ontwerp voor de profielpagina had ik gedacht aan een simpele en overzichtelijke opmaak met grote cards van de films/series. gebruikers moeten in 1 oogopslag 
+Als ontwerp voor de profielpagina had ik gedacht aan een simpele en overzichtelijke opmaak met grote cards van de films/series. Gebruikers moeten in 1 oogopslag alle films kunnen bekijken die hij/zij aan de recently watched en watchlist heeft toegevoegd. Voor de Recently Watched sectie ga ik het in een carousel verwerken. De Recently watched sectie is een array van elke gebruiker, de array is gevuld met de ID van de film vanuit de API, en in de API staat de titel en afbeelding van de film/serie.
+
+<img width="1695" height="auto" alt="image" src="https://github.com/user-attachments/assets/086cf733-a19f-4257-8f2e-e48521e50c22" />
+
+Voor de watchlist ga ik het iets anders aanpakken, doormiddel van de template ListJS. Deze sectie lijkt erg op de carousel alleen is het te weergeven in een lijst of rasterweergave met een zoek en sorteerfunctie. Hierin kan ik dan de frontend ook meegeven. De lijstweergave weergeeft de afbeelding, titel en bescrhijving, en rasterweergave alleen de afbeelding en titel.
+
+<img width="1726" height="auto" alt="image" src="https://github.com/user-attachments/assets/15757347-db4f-4d28-9e7f-76fec430efa4" />
+
+
