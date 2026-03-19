@@ -10,10 +10,13 @@
 # Profielpagina
 - Kevin
 
+# Carousel
+- Kevin
+
 # Zoekfunctie
 - Kevin
 
-# filteren/sorteren
+# Sorteren/Lijstweergave
 - Kevin
 
 # Vragenlijst
