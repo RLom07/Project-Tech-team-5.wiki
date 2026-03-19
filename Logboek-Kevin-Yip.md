@@ -165,6 +165,7 @@ Voor de watchlist ga ik het iets anders aanpakken, doormiddel van de template Li
 <img width="1726" height="auto" alt="image" src="https://github.com/user-attachments/assets/15757347-db4f-4d28-9e7f-76fec430efa4" />
 
 ## Session/Cookie
+Voor de session feauture was ik even in de documentatie gedoken, ook had ik wat youtube filmpjes bekeken hierover.
 Na het inloggen heb ik ervoor gezorgd dat een sessie en een cookie wordt aangemaakt en krijgt de gebruiker een unieke cookie ID samen met zijn ID van de database. de cookie ID wordt opgehaald doormiddel van "req.session.userId" en dat wordt opgeslagen samen met de ID van de gebruiker. Voor nu heb ik de cookie object zo gemaakt, de secret-key is voor nu geen probleem, later moet ik het wel een betere key gebruiken. Voor de maxAge zet ik het op een uur. Ik had hiervoor een extra attribuut toegevoegd genaamd: Secure: true, maar dit brak de applicatie sinds ik de applicatie in een lokale server (HTTP) draait en niet live (HTTPS). Met dank aan Sonja had ik dit probleem op kunnen sporen en oplossen. 
 
 <img width="868" height="auto" alt="image" src="https://github.com/user-attachments/assets/235639bd-244b-4db5-8df8-b51d6a4cc1a0" />
