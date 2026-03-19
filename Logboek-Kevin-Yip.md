@@ -188,18 +188,18 @@ Voor de Watchlist ga ik het iets anders aanpakken, doormiddel van de template Li
 <img width="1726" height="auto" alt="image" src="https://github.com/user-attachments/assets/15757347-db4f-4d28-9e7f-76fec430efa4" />
 
 ## Session/Cookie
-Voor de session feauture was ik even in de documentatie gedoken, ook had ik wat youtube filmpjes bekeken hierover.
-Na het inloggen heb ik ervoor gezorgd dat een sessie en een cookie wordt aangemaakt en krijgt de gebruiker een unieke cookie ID samen met zijn ID van de database. de cookie ID wordt opgehaald doormiddel van "req.session.userId" en dat wordt opgeslagen samen met de ID van de gebruiker. Voor nu heb ik de cookie object zo gemaakt, de secret-key is voor nu geen probleem, later moet ik wel een betere key gebruiken en het in de .env bestand verwerken. Voor de maxAge zet ik het op een uur. Ik had hiervoor een extra attribuut toegevoegd genaamd: Secure: true, maar dit brak de applicatie sinds ik de applicatie in een lokale server (HTTP) draait en niet live (HTTPS). Met dank aan Sonja had ik dit probleem op kunnen sporen en oplossen. 
+Voor de session feature was ik even in de documentatie gedoken, ook had ik wat youtube filmpjes bekeken hierover.
+Na het inloggen heb ik ervoor gezorgd dat een sessie en een cookie wordt aangemaakt en krijgt de gebruiker een unieke cookie ID samen met zijn ID van de database. De cookie ID wordt opgehaald doormiddel van "req.session.userId" en dat wordt opgeslagen samen met de ID (met findOne) van de gebruiker. Voor nu heb ik de cookie object zo opgesteld, de secret-key is voor nu geen probleem, later moet ik wel een betere key gebruiken en het in de .env bestand verwerken. Voor de maxAge zet ik het op een uur (6000ms keer 60). Ik had hiervoor een extra attribuut toegevoegd genaamd: Secure: true, maar dit brak de applicatie sinds ik de applicatie in een lokale server (HTTP) draai en niet live (HTTPS). Met dank aan Sonja had ik dit probleem op kunnen sporen en oplossen. 
 
 <img width="868" height="auto" alt="image" src="https://github.com/user-attachments/assets/235639bd-244b-4db5-8df8-b51d6a4cc1a0" />
 
 <img width="2877" height="auto" alt="image" src="https://github.com/user-attachments/assets/66b10dd3-9974-41e3-952c-60d01fe8a347" />
 
-Maar moet ik dan niet het via de cookie.httpOnly instellen? Dat kan met true, alleen is het volgens de documentatie niet zo slim i.v.m. veiligheids redenen. bezoekers kunnen doormiddel van front-end javascript de cookie zien met docuemnt.cookie.
+Maar moet ik dan niet het via de cookie.httpOnly instellen? Dat kan met true, alleen is het volgens de documentatie niet zo slim i.v.m. veiligheids redenen. Bezoekers kunnen namelijk doormiddel van front-end javascript de cookie bekijkenmet "document.cookie".
 
 <img width="1943" height="auto" alt="image" src="https://github.com/user-attachments/assets/6b596ee9-1812-46ef-88f7-5833fb0f5b8c" />
 
-Na succesvol inloggen word ook alle data opgehaald van de gebruiker, dit kan ik eventueel met de template meegeven zoals de (gebruikers)naam van de gebruiker:
+Na succesvol inloggen wordt ook alle data opgehaald van de gebruiker vanuit de database, dit kan ik eventueel met de template(s) meegeven zoals de (gebruikers)naam van de gebruiker:
 
 <img width="648" height="auto" alt="image" src="https://github.com/user-attachments/assets/7b6de2e0-229e-4037-ad7f-0da0a96a271b" />
 
