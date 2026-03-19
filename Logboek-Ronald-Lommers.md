@@ -45,7 +45,12 @@ Uiteindelijk heb ik aan het login en registreren veiliger gemaakt door de inputs
 # Mijn bijdrage
 
 ## Mijn onderdelen
-De componenten die ik ga realiseren zijn het login & registreren, profiel aanpassen en account verwijderen. Daarnaast heb ik al deze onderdelen visueel vornmgegeven voordat het programmeren begon. 
+
+### Registreren
+
+### Login
+
+### Profiel aanpassen / verwijderen
 
 ## Andere taken
 
