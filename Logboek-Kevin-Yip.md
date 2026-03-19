@@ -163,6 +163,10 @@ Om individueel goed van start te gaan heb ik ook de partial templates aangemaakt
 
 <img width="585" height="auto" alt="image" src="https://github.com/user-attachments/assets/cbb34525-7d0b-48d7-aa8f-4a0d737845f6" />
 
+<img width="2879" height="auto" alt="image" src="https://github.com/user-attachments/assets/3acf0680-db0c-470e-a2f4-04a931b18b82" />
+
+<img width="2879" height="auto" alt="image" src="https://github.com/user-attachments/assets/168397b6-d303-4fba-aa94-00e24718a178" />
+
 ## Profielpagina
 Als ontwerp voor de profielpagina had ik gedacht aan een simpele en overzichtelijke opmaak met grote cards van de films/series. Gebruikers moeten in 1 oogopslag alle films kunnen bekijken die hij/zij aan de recently watched en watchlist heeft toegevoegd. Voor de Recently Watched sectie ga ik het in een carousel verwerken. De Recently watched sectie is een array van elke gebruiker, de array is gevuld met de ID van de film vanuit de API, en in de API staat de titel en afbeelding van de film/serie.
 
