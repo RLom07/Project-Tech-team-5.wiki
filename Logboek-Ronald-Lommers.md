@@ -55,7 +55,7 @@ Uiteindelijk heb ik aan het login en registreren veiliger gemaakt door de inputs
 ## Andere taken
 
 ### Gezamelijk stijlblad maken
-Naast mijn onderdelen heb ik gezamelijk met mijn teamgenoten gewerkt aan het stijlblad om zo de applicatie een consistente styling te geven.
+Naast mijn onderdelen heb ik gezamelijk met mijn teamgenoten gewerkt aan het stijlblad om zo de applicatie een consistente styling te geven. Iets wat ik interessant vond was dat een ontwerp keuze die het beste achterliggende verhaal heeft niet altijd de beste keuze is. Voor de kleuren van de kloppen zat ik namelijk te denken aan bioscoop stoel rood, omdat onze applicatie Cinematch heet. Toch zijn we uiteindelijk gegaan voor orange van de flam van een lucifer stokje (match in het engels)
 
 ### Github management
 Ik heb de taak op mij mogen nemen van het managen van de github repository en het uitvoeren van pull requests van de individuele branches naar de main branch en visa versa. Dit is voor mij een enorm waardevolle vaardigheid. Ik heb al eens eerder in een team gewerkt in Github, dit deden we toen allemaal in de main branch met alle moeilijkheden van dien. Dankzei het uitvoeren van de pull requests ben ik ook comfortabeler met het oplossen van merge conflicten, ik dacht altijd dat dit hele applicaties kon breken, iets wat na het een paar keer gedaan te hebben enorm meevalt.
