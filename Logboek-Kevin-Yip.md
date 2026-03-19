@@ -15,14 +15,6 @@ Voordat wij aan de slag gingen aan het project, hield ik mij vooral zelfstandig 
 
 ## Evalueren
 
-## Samen ontwerpen
-
-## Georganiseerd & Geengageerd ontwerpen
-
-## Vakkundig & Onderzoekend ontwerpen
-
-## laatste competentie
-
 
 
 # Bijdrage aan het project
