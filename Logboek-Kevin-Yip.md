@@ -229,6 +229,6 @@ Voor het uitloggen ga ik de session.destroy functie gebruiken om de sessie te "v
 
 <img width="1679" height="auto" alt="image" src="https://github.com/user-attachments/assets/bad370f2-1a17-4aad-8022-6e23389ddde8" />
 
- 
-
+## Feedback 19-3-2026
+Ik ben redelijk goed op weg, wellicht bij sommige teamonderdelen het individueel maken. Eigen ontwikkeling van de competenties wordt nog meer aangevuld, de eigen features meer documenteren, ben ik gelijk bij de hi-fi gekomen? Heb ik meerfdere iteraties gedaan? Bepaalde verichtte beroepstaken niet onderschatten zoals het toepassen van performance in de feature, schrijf het op!
 
