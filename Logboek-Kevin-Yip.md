@@ -208,10 +208,10 @@ Na succesvol inloggen wordt ook alle data opgehaald van de gebruiker vanuit de d
 ##Dynamische begroeting
 Natuurlijk kunnen bezoekers op elk moment de website bezoeken, de begroeting daarvan kan niet aan 1 vaste tijdstip zijn. Met behulp van een simpele Javascript code heb ik ervoor gezorgd dat de begroeting dynamisch werkt en de gebruiker verwelkomd afhankelijk van welk tijdstip het op dat moment is. Dit doe ik in de frontend template:
 
-### Html
+### De HTML
 <img width="1553" height="auto" alt="image" src="https://github.com/user-attachments/assets/a7667e58-a467-4b84-adcf-c5bdd46fdb80" />
 
-## View
+### De view
 <img width="2879" height="auto" alt="image" src="https://github.com/user-attachments/assets/5b5362a8-6d33-4217-91a5-21f883a780a7" />
 
 
