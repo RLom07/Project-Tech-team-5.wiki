@@ -47,6 +47,7 @@ Uiteindelijk heb ik aan het login en registreren veiliger gemaakt door de inputs
 ## Mijn onderdelen
 
 ### Registreren
+Het registreren opzich was niet een heel inspannende taak voor mij, dit had ik immers in de eerste week al gedaan en het was mij gelukt om een registratie te maken met Bycrypt. Ik wilde dit wel zo veilig mogenlijk maken en had in de les van Meneer Ivo gehoord dat het mogelijk was om de gegevens die worden ingevoerd bij het registreren te 'Sanitizen' zodat er geen schadelijk code kan worden ingevoerd. Na het doen van een technische analyse kwam ik erachter dat ik dit kon doen door middel van de XSS package, na deze te hebben geimplementeerd en de sanitizeTextImput te hebben gekregen van Codex paste ik het registreren aan door de input te door de sanitize functie te halen en daarna op te slaan in een variabelen en die uiteindelijk te gebruiken. 
 
 ### Login
 
@@ -64,10 +65,8 @@ Ik heb de taak op mij mogen nemen van het managen van de github repository en he
 # Eigen ontwikkeling
 
 ## Orienteren & Begrijpen
-Orienteren begrijpen ben ik in gegroeid door middel van het doen van een technische analyse naar security voor het registreren en inloggen.
 
 ## Verbeelden & Conceptualiseren
-
 
 ## Prototype en Uitwerken
 
