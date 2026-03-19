@@ -214,5 +214,10 @@ Natuurlijk kunnen bezoekers op elk moment de website bezoeken, de begroeting daa
 ### De view
 <img width="2879" height="auto" alt="image" src="https://github.com/user-attachments/assets/5b5362a8-6d33-4217-91a5-21f883a780a7" />
 
+### Om het iets meer netter aan te pakken heb ik de javascript functie in de server.js verplaatst
+
+<img width="1755" height="auto" alt="image" src="https://github.com/user-attachments/assets/97fa13e6-4fa1-4fa0-a3ff-0719b7fde56e" />
+
+
 
 
