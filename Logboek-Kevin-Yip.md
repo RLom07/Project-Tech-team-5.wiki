@@ -168,7 +168,7 @@ Als ontwerp voor de profielpagina had ik gedacht aan een simpele en overzichteli
 
 <img width="1695" height="auto" alt="image" src="https://github.com/user-attachments/assets/086cf733-a19f-4257-8f2e-e48521e50c22" />
 
-Voor de watchlist ga ik het iets anders aanpakken, doormiddel van de template ListJS. Deze sectie lijkt erg op de carousel alleen is het te weergeven in een lijst of rasterweergave met een zoek en sorteerfunctie. Hierin kan ik dan de frontend ook meegeven. De lijstweergave weergeeft de afbeelding, titel en bescrhijving, en rasterweergave alleen de afbeelding en titel.
+Voor de watchlist ga ik het iets anders aanpakken, doormiddel van de template ListJS. Deze sectie lijkt erg op de carousel alleen is het te weergeven in een lijst of rasterweergave met een zoek en sorteerfunctie. Hierin kan ik dan de frontend ook meegeven. De lijstweergave weergeeft de afbeelding, titel en beschrijving, en rasterweergave alleen de afbeelding en titel.
 
 <img width="1726" height="auto" alt="image" src="https://github.com/user-attachments/assets/15757347-db4f-4d28-9e7f-76fec430efa4" />
 
