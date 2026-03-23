@@ -85,6 +85,9 @@ De eerste manier is het sanitizen van invoer die binnenkomt op de website. Dit b
 2. Content Security Policy (CSP)
 De tweede manier is het gebruiken van een Content Security Policy, ook wel CSP genoemd. Dit is een extra beveiligingsmaatregel die aangeeft welke scripts en bronnen een website wel en niet mag uitvoeren of laden. Hierdoor wordt het voor een aanvaller moeilijker om kwaadaardige code uit te voeren, zelfs als er ergens toch een fout in de website zit. CSP werkt dus als een soort back-up beveiliging boven op de normale bescherming.
 
+Bron:
+https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/XSS
+
 ## Verbeelden & Conceptualiseren
 
 ## Prototype en Uitwerken
