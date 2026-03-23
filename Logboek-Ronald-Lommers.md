@@ -67,10 +67,23 @@ Ik heb de taak op mij mogen nemen van het managen van de github repository en he
 ## Orienteren & Begrijpen
 
 ### Technische analyse XSS attacks
-Ik heb een technische analyse / onderzoek gedaan naar XSS of Cross-site scripting aanvallen, dit zijn mijn bevindingen: 
-Cross site scripting is een aanval waarin de aanvaller zijn eigen code op de webserver van het slachtoffer laat draaien alsof het eigen code is. Dit is een enorm risico, want zo is het voor de aanvaller mogelijk om te doen wat een developer van een server ook kan doen, met alle gevolgen van dien. Voorbeelding zijn Cross site scripting zijn code injecties in de browers of code injecties in de server. 
+Ik heb een technische analyse / onderzoek gedaan naar XSS, oftewel Cross-Site Scripting-aanvallen. Dit zijn mijn bevindingen:
+
+Cross-Site Scripting is een aanval waarbij een aanvaller kwaadaardige code in een website probeert te laten uitvoeren. Die code draait dan in de browser van het slachtoffer alsof het onderdeel is van de echte website. Dat is erg gevaarlijk, omdat de browser die code vertrouwt alsof die van de website zelf komt. Hierdoor kan een aanvaller bijvoorbeeld gegevens stelen, de inhoud van een pagina aanpassen of acties uitvoeren namens een gebruiker.
+
+Een voorbeeld van XSS is wanneer een website invoer van een gebruiker niet goed controleert. Denk bijvoorbeeld aan een zoekbalk, reactieveld of formulier. Als een aanvaller daar schadelijke code in stopt en de website zet die code zonder beveiliging op de pagina, dan kan die code uitgevoerd worden in de browser van andere gebruikers.
+
 Waarom is dit gevaarlijk?
-Zoals eerder gezegd kan een website dat geen goedde beveiliging 
+Zoals eerder gezegd kan een website zonder goede beveiliging onbedoeld kwaadaardige code uitvoeren. Daardoor kan een aanvaller bijvoorbeeld cookies of sessiegegevens stelen, waardoor hij mogelijk toegang krijgt tot accounts van gebruikers. Ook kan de aanvaller de inhoud van een website aanpassen, neppe invoervelden tonen of gebruikers misleiden om gevoelige informatie in te vullen. Hierdoor vormt XSS een groot risico voor zowel gebruikers als de website zelf.
+
+Hoe kunnen wij onze website beschermen tegen XSS aanvallen?:
+Het beschermen van onze website tegen XSS aanvallen kan op meerdere manieren. Twee belangrijke manieren zijn het Sanitizen van wat er binnenkomt en het gebruiken van een Content Security Policy (CSP). De eerste manier is de belangrijkste bescherming, de CSP is een backup voor als de eerste beveiliging faalt.
+
+1. Sanitize wat er binnenkomt
+De eerste manier is het sanitizen van invoer die binnenkomt op de website. Dit betekent dat gegevens die gebruikers invoeren eerst gecontroleerd en opgeschoond worden voordat ze op de pagina worden weergegeven. Schadelijke code, zoals scripts of kwaadaardige HTML, kan dan verwijderd of onschadelijk gemaakt worden. Op die manier wordt voorkomen dat de browser deze code uitvoert.
+
+2. Content Security Policy (CSP)
+De tweede manier is het gebruiken van een Content Security Policy, ook wel CSP genoemd. Dit is een extra beveiligingsmaatregel die aangeeft welke scripts en bronnen een website wel en niet mag uitvoeren of laden. Hierdoor wordt het voor een aanvaller moeilijker om kwaadaardige code uit te voeren, zelfs als er ergens toch een fout in de website zit. CSP werkt dus als een soort back-up beveiliging boven op de normale bescherming.
 
 ## Verbeelden & Conceptualiseren
 
