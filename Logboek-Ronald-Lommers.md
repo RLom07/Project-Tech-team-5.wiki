@@ -66,6 +66,12 @@ Ik heb de taak op mij mogen nemen van het managen van de github repository en he
 
 ## Orienteren & Begrijpen
 
+### Technische analyse XSS attacks
+Ik heb een technische analyse / onderzoek gedaan naar XSS of Cross-site scripting aanvallen, dit zijn mijn bevindingen: 
+Cross site scripting is een aanval waarin de aanvaller zijn eigen code op de webserver van het slachtoffer laat draaien alsof het eigen code is. Dit is een enorm risico, want zo is het voor de aanvaller mogelijk om te doen wat een developer van een server ook kan doen, met alle gevolgen van dien. Voorbeelding zijn Cross site scripting zijn code injecties in de browers of code injecties in de server. 
+Waarom is dit gevaarlijk?
+Zoals eerder gezegd kan een website dat geen goedde beveiliging 
+
 ## Verbeelden & Conceptualiseren
 
 ## Prototype en Uitwerken
