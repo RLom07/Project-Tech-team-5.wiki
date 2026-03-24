@@ -155,7 +155,8 @@ We hebben eerst alle schermen als hi-fi in Figma uitgewerkt zodat we allemaal pr
 ## verdeling schermen
 ### Eliza- homepagina en detailpagina
 > features:
-* popu
+* dynamische 'most populair' sectie
+* dynamische detailpagina met filmgegevens, ratings, cast, streamingdiensten en trailers.
 
 ### Ronald- inlog,registratie en profielwijziging
 ### Nathan- vragenlijst en resultaat
