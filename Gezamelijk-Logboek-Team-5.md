@@ -131,9 +131,7 @@ Om ervoor te zorgen dat de website overal dezelfde uitstraling heeft, hebben we 
 We hebben eerst alle schermen als hi-fi in Figma uitgewerkt zodat we allemaal precies weten hoe we alles moeten coderen. Hierdoor voorkomen we ook dat teamleden afwijken van het design.
 
 ### Home
-<img width="300" height="auto" alt="MacBook Pro 14_ - Home screen" src="https://github.com/user-attachments/assets/2abebfc0-e857-4451-87c7-b449e35113e5" />
-
-### login en registratie
+<img width="300" height="auto" alt="MacBook Pro 14_ - Home screen" src="https://github.com/user-attachments/assets/2abebfc0-e857-4451-87c7-b449e35113e5" /> ### login en registratie
 <img width="300" height="auto" alt="MacBook Pro 14_ - Login" src="https://github.com/user-attachments/assets/0c40fdce-fbdf-44fe-838e-ccd6eddc7935" />
 <img width="300" height="auto" alt="MacBook Pro 14_ - Registreer" src="https://github.com/user-attachments/assets/82aa0934-f36b-4a94-9eb0-35a6d6edb957" />
 
