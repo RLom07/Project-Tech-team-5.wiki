@@ -37,11 +37,13 @@ Daarnaast kijken zij vaak samen met vrienden of hun partner, waardoor het kiezen
 
 ### Gebruikersbelangen
 1. Het snel vinden van een passende film of serie
+> Gebruikers willen niet lang hoeven zoeken voordat ze iets kunnen kijken. Door het grote aanbod op streamingdiensten besteden mensen vaak meer tijd aan zoeken dan aan kijken. Cinematch helpt dit proces te versnellen door direct relevante suggesties te tonen, zodat gebruikers sneller een keuze kunnen maken.
 
 2. Verminderen van keuzestress
+> Door het enorme aanbod aan films en series ervaren gebruikers vaak keuzestress. Dit kan ervoor zorgen dat ze uiteindelijk niets kiezen of terugvallen op bekende opties. Cinematch vermindert deze keuzestress door het aanbod te filteren en te beperken tot een aantal passende keuzes, waardoor het kiezen eenvoudiger wordt.
 
 3. Personalisatie op basis van stemming en voorkeuren
-
+> Gebruikers willen content zien die aansluit bij hun huidige stemming of persoonlijke smaak. Iemand die zich bijvoorbeeld moe voelt, zoekt iets anders dan iemand die zin heeft in spanning. Door middel van een vragenlijst kan Cinematch gepersonaliseerde aanbevelingen doen, waardoor de kans groter is dat de gebruiker tevreden is met de gekozen film of serie.
 4. Een gezamenlijke match kunnen vinden bij groepskijken
 
 5. Veilig en eenvoudig accountbeheer
