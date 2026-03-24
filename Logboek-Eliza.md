@@ -18,15 +18,15 @@ Ook heb ik meegedacht over hoe bepaalde onderdelen eruit moesten komen te zien, 
 Door deze stappen heb ik bestaande ideeën concreter gemaakt en geholpen om deze te vertalen naar een duidelijke structuur en uitwerking.
 
 ## Prototype & uitwerken
-Voor deze competentie heb ik verschillende onderdelen van het ontwerp uitgewerkt. Ik ben begonnen met het maken van schetsen op papier voor de homepage, de vragenlijst en de profielpagina. Dit hielp om snel ideeën uit te proberen en na te denken over de indeling van de pagina’s.
+Voor deze competentie heb ik verschillende onderdelen van het ontwerp uitgewerkt. Ik ben begonnen met het maken van schetsen op papier voor de homepage, de vragenlijst en de profielpagina. Dit hielp mij om sneller ideeën te visualiseren en na te denken over de indeling van de pagina’s voordat ik iets digitaal ging maken.
 
-Daarna heb ik een stijlblad gemaakt waarin de visuele stijl van de website is vastgelegd, zoals kleuren, typografie en knoppen. Dit zorgde ervoor dat de website er consistent uitziet.
+Daarna heb ik een stijlblad gemaakt waarin de visuele stijl van de website is vastgelegd, zoals kleuren, typografie en knoppen. Hierdoor heb ik geleerd hoe belangrijk consistentie is binnen een ontwerp en hoe een stijlblad helpt om dit te behouden.
 
-Vervolgens heb ik een hi-fi prototype gemaakt van een deel van de homepage en de volledige detailpagina. Hierbij heb ik de ontwerpen verder uitgewerkt tot een concreet en realistisch beeld van hoe de website eruit moet komen te zien.
+Vervolgens heb ik een hi-fi prototype gemaakt van een deel van de homepage en de volledige detailpagina. Hierbij heb ik geleerd om mijn ideeën verder uit te werken naar een realistisch ontwerp en beter na te denken over hoe een gebruiker door de pagina navigeert en informatie leest. Daarnaast moest ik ook in gedachte houden dat dit uiteindelijk ook gecodeerd moet worden, dus het moest niet te ingewikkeld worden om het ons niet te moeilijk te maken.
 
-Daarnaast heb ik Nathan geholpen met het maken van de schermen voor de vragenlijst, zodat deze beter aansloten bij de rest van het ontwerp.
+Daarnaast heb ik Nathan geholpen met het maken van de schermen voor de vragenlijst. Door samen te werken en mee te kijken naar zijn werk, heb ik geleerd hoe je ontwerpen beter op elkaar kunt laten aansluiten en hoe belangrijk het is om als team één duidelijke stijl en structuur aan te houden.
 
-Door deze stappen heb ik concepten uitgewerkt tot concrete ontwerpen en bijgedragen aan een samenhangend geheel van de website.
+Door deze stappen heb ik geleerd om van snelle schetsen naar een uitgewerkt ontwerp te werken en bewuster keuzes te maken in zowel layout als design.
 
 ## Evalueren
 
