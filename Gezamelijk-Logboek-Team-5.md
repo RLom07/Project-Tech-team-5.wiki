@@ -91,19 +91,26 @@ _* **Wanneer ik** een film heel goed vond **wil ik** het kunnen scoren op de web
 * Gebruikers moeten een account kunnen aanmaken om persoonlijke voorkeuren op te slaan en de website gepersonaliseerd te gebruiken.
 * Gebruikers moeten hun account permanent kunnen verwijderen.
 * Gebruikers moeten hun persoonlijke gegevens (zoals e-mailadres en mobiel nummer) kunnen aanpassen.
-* Elke film/serie moet een overzichtspagina bevatten met relevante informatie (bijv. beschrijving, genre, beoordeling).
 * Gebruikers moeten via een vragenlijst gepersonaliseerde film- of serie-aanbevelingen kunnen ontvangen als match.
+* Elke film moet een detailpagina bevatten met relevante informatie zoals beschrijving, genre, rating, cast en speelduur.
+
 
 #### Should haves:
+* Gebruikers moeten kunnen zien waar een film of serie beschikbaar is (bijv. Netflix, Prime Video) zodat zij direct weten waar ze deze kunnen bekijken.
+* Gebruikers moeten film kunnen opslaan als favoriet of om later te bekijken.
+* Het systeem kan de gemiddelde score en populariteit van een film via de IMDB API tonen op de detailpagina.
+* Gebruikers moeten hun opgeslagen films kunnen terugzien op hun profielpagina.
 * Gebruikers moeten zoekresultaten kunnen filteren op basis van criteria (bijv. genre, jaar, beoordeling).
-* Gebruikers moeten films en series een score kunnen geven.
 * Gebruikers moeten films en series kunnen opzoeken via een zoekbalk.
 
 #### Could haves:
 * Twee of meer gebruikers moeten samen een vragenlijst kunnen invullen om tot een gezamenlijke aanbeveling te komen.
+* Het systeem kan gemiddelde scores tonen op basis van gebruikersbeoordelingen.
+
 
 #### Nice to haves:
-* Het systeem kan gemiddelde scores tonen op basis van gebruikersbeoordelingen.
+* Gebruikers kunnen een trailer van een film of serie bekijken op de detailpagina.
+* Gebruikers kunnen films en series een score geven.
 * Bezoekers kunnen recensies van andere gebruikers (met de IMDB API) lezen zonder zelf ingelogd te zijn.
 
 
