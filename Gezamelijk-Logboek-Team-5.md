@@ -113,7 +113,7 @@ De "Rules" die we toepassen in onze configuratiebestanden zijn:
 - quotes: double
 - ongebruikte variabelen: wel waarchuwen
 
-## Vormgeving
+## Vormgeving en conceptualisering
 ### Sitemap
 Omdat ons concept voor Cinematch meerdere pagina’s en functies bevat, hebben we aan het begin van het ontwerpproces een sitemap opgesteld. In deze sitemap hebben we alle benodigde schermen en pagina’s in kaart gebracht. Dit hielp ons om een duidelijk overzicht te krijgen van de structuur van de website en om ervoor te zorgen dat de navigatie logisch en overzichtelijk blijft. De sitemap helpt als basis voor het verdere ontwerp- en ontwikkelproces.
 
@@ -123,3 +123,5 @@ Omdat ons concept voor Cinematch meerdere pagina’s en functies bevat, hebben w
 Om ervoor te zorgen dat de website overal dezelfde uitstraling heeft, hebben we een stijlblad gemaakt voor het team. Hierin staan afspraken over bijvoorbeeld kleuren, typografie, spacing en de vormgeving van knoppen. Zo kan iedereen tijdens het ontwerpen en coderen dezelfde stijl aanhouden en blijft de website consistent. Het helpt ook om later minder aanpassingen te hoeven doen.
 
 <img width="400" height="auto" alt="Stijlblad compressed" src="https://github.com/user-attachments/assets/86195595-1586-4f14-bb97-69d30a9d299a" />
+
+
