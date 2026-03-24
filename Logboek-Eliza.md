@@ -34,7 +34,7 @@ Door deze stappen heb ik geleerd om van snelle schetsen naar een uitgewerkt ontw
 ## Moodboard
 Vandaag hebben wij als team een begin gemaakt aan de vorgeving van onze website. Om hiermee te beginnen hebben Kevin en ik een moodboard gemaakt om dan met het team te kunnen kijken wat wij allemaal mooi vinden en hoe we alles willen uitwerken. 
 
-<img width="300" height="auto" alt="Moodboard" src="https://github.com/user-attachments/assets/6d8eafc4-53f6-4a5d-83f2-41ee5da1b498" />
+<img width="500" height="auto" alt="Moodboard" src="https://github.com/user-attachments/assets/6d8eafc4-53f6-4a5d-83f2-41ee5da1b498" />
 
 
 ### Sitemap
