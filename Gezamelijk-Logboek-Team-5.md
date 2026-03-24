@@ -60,15 +60,17 @@ Daarnaast kijken zij vaak samen met vrienden of hun partner, waardoor het kiezen
 * **Wanneer ik** op de detailpagina ben, **wil ik** de trailer kunnen bekijken **zodat ik** een beter beeld krijg van de film.
 * **Wanneer ik** op de detailpagina ben, **wil ik** een film kunnen toevoegen aan mijn favorieten of later bekijken lijst **zodat ik** deze makkelijk terug kan vinden.
 ***
-* **Wanneer ik** al een account heb op Cinematch en wil overstappen naar een andere website, **wil ik** mijn account kunnen verwijderen **zodat ik** opnieuw kan beginnen bij een andere website.
+_* **Wanneer ik** al een account heb op Cinematch en wil overstappen naar een andere website, **wil ik** mijn account kunnen verwijderen **zodat ik** opnieuw kan beginnen bij een andere website._
 * **Wanneer ik** een nieuwe mobiele nummer of email heb, **wil ik** het kunnen wijzigen in mijn account **zodat ik** zeker weet dat mijn accountgegevens up to date is.
+***
 * **Wanneer ik** iets wilt weten over een specifieke film/serie, **wil ik** het kunnen opzoeken **zodat ik** snel en gemakkelijk informatie kan zien over die film/serie.
 * **Wanneer ik** een film/serie wil bekijken op basis van bepaalde criterias, **wil ik** een lijst aan zoekresultaten kunnen filteren **zodat ik** mijn zoektocht naar een film/serie kan verkleinen.
+***
 * **Wanneer ik** niet weet wat ik wil bekijken, **wil ik** door middel van een vragenlijst een film/serie kunnen uitkiezen **zodat ik** de juiste match met een film/serie kan vinden die op dat moment bij mij past.
 * **Wanneer ik** met een vriend niet weet wat we willen bekijken, **wil ik** gezamenlijk de vragenlijst kunnen invullen **zodat ik** samen met de andere persoon een match met de film/serie kunnen vinden die voor ons allebei bedoeld is.
 
-* **Wanneer ik** een recensie over een film wil schrijven, **wil ik** dat kunnen doen op de website van Cinematch **zodat ik** mijn mening/ervarinag kan delen met andere gebruikers of bezoekers van de website.
-* **Wanneer ik** een film heel goed vond **wil ik** het kunnen scoren op de website van Cinematch **zodat ik** andere potentiele kijkers kan overtuigen om het te bekijken.
+_* **Wanneer ik** een recensie over een film wil schrijven, **wil ik** dat kunnen doen op de website van Cinematch **zodat ik** mijn mening/ervaring kan delen met andere gebruikers of bezoekers van de website._
+_* **Wanneer ik** een film heel goed vond **wil ik** het kunnen scoren op de website van Cinematch **zodat ik** andere potentiele kijkers kan overtuigen om het te bekijken._
 
 ### Requirements
 #### Must haves:
