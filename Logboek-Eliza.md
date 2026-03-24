@@ -31,6 +31,7 @@ Door deze stappen heb ik geleerd om van snelle schetsen naar een uitgewerkt ontw
 ## Evalueren
 
 # Bijdrage aan het project
+
 ## Moodboard
 Vandaag hebben wij als team een begin gemaakt aan de vorgeving van onze website. Om hiermee te beginnen hebben Kevin en ik een moodboard gemaakt om dan met het team te kunnen kijken wat wij allemaal mooi vinden en hoe we alles willen uitwerken. 
 
