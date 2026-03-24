@@ -31,8 +31,11 @@ Door deze stappen heb ik geleerd om van snelle schetsen naar een uitgewerkt ontw
 ## Evalueren
 
 # Bijdrage aan het project
-## 02-03-2026
+## Moodboard
 Vandaag hebben wij als team een begin gemaakt aan de vorgeving van onze website. Om hiermee te beginnen hebben Kevin en ik een moodboard gemaakt om dan met het team te kunnen kijken wat wij allemaal mooi vinden en hoe we alles willen uitwerken. 
+
+<img width="300" height="auto" alt="Moodboard" src="https://github.com/user-attachments/assets/6d8eafc4-53f6-4a5d-83f2-41ee5da1b498" />
+
 
 ### Sitemap
 Omdat wij een vrij uitgebreid idee hebben dacht ik dat het een slim idee was om een sitemap te maken waar alle schermen die we nodig hebben instaan om een logisch opgebouwde website te kunnen maken.
@@ -40,11 +43,14 @@ Omdat wij een vrij uitgebreid idee hebben dacht ik dat het een slim idee was om 
 
 ### lofi schetsen
 Daarnaast heb ik een paar snelle schetsen gemaakt van een paar schermen met wat voor informatie er op kan gaan staan en hoe de lay-out eruit kan komen te zien
-
 <img width="300" height="auto" alt="lofi" src="https://github.com/user-attachments/assets/0833bd5f-b861-4ebe-a8c6-ca598d044bda" />
 
-## 03-03-2026
+## Prototype
 Vandaag zijn wij verder gegaan met het vormgeven van de website. Hierbij hebben we met zijn alle een beginnetje gemaakt, met hoe we de hero sectie van de home pagina willen opstellen. Toen we eenmaal tevreden waren met de stijl hiervan hebben Kevin en ik de homepagina volledig uitgewerkt. We hebben daarna weer met ons team gekeken of iedereen eens was met de styling en indeling en aanpassingen gemaakt waar nodig.
+<img width="auto" height="100" alt="hero1" src="https://github.com/user-attachments/assets/74e2d5de-f9f1-49f0-9bad-d8c5eab4822d" />
+<img width="auto" height="100" alt="hero2" src="https://github.com/user-attachments/assets/ea3e0711-319e-4558-a55e-7ddea171bb09" />
+<img width="auto" height="100" alt="hero3" src="https://github.com/user-attachments/assets/0a5cb237-898f-409d-bc2b-4a5e701e9d0d" />
+
 
 ## 05-03-2026
 De indeling van wie welke component gaat doen staat nu officieel vast. Ik zal de Homepagina coderen als front-end onderdeel en zal voor de back-end data uit onze API halen welke films die week of maand populair zijn en die tonen op de homepagina. Nu kunnen we echt aan de slag gaan!
