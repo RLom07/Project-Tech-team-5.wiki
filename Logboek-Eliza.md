@@ -18,6 +18,8 @@ Ook heb ik meegedacht over hoe bepaalde onderdelen eruit moesten komen te zien, 
 Door deze stappen heb ik bestaande ideeën concreter gemaakt en geholpen om deze te vertalen naar een duidelijke structuur en uitwerking.
 
 ## Prototype & uitwerken
+
+
 ## Evalueren
 
 # Bijdrage aan het project
