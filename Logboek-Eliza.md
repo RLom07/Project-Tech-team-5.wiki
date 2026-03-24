@@ -48,9 +48,9 @@ Daarnaast heb ik een paar snelle schetsen gemaakt van een paar schermen met wat 
 ## Prototype
 Vandaag zijn wij verder gegaan met het vormgeven van de website. Hierbij hebben we met zijn alle een beginnetje gemaakt, met hoe we de hero sectie van de home pagina willen opstellen. Toen we eenmaal tevreden waren met de stijl hiervan hebben Kevin en ik de homepagina volledig uitgewerkt. We hebben daarna weer met ons team gekeken of iedereen eens was met de styling en indeling en aanpassingen gemaakt waar nodig.
 
-<img width="auto" height="100" alt="hero1" src="https://github.com/user-attachments/assets/74e2d5de-f9f1-49f0-9bad-d8c5eab4822d" />
-<img width="auto" height="100" alt="hero2" src="https://github.com/user-attachments/assets/ea3e0711-319e-4558-a55e-7ddea171bb09" />
-<img width="auto" height="100" alt="hero3" src="https://github.com/user-attachments/assets/0a5cb237-898f-409d-bc2b-4a5e701e9d0d" />
+<img width="auto" height="150" alt="hero1" src="https://github.com/user-attachments/assets/74e2d5de-f9f1-49f0-9bad-d8c5eab4822d" />
+<img width="auto" height="150" alt="hero2" src="https://github.com/user-attachments/assets/ea3e0711-319e-4558-a55e-7ddea171bb09" />
+<img width="auto" height="150" alt="hero3" src="https://github.com/user-attachments/assets/0a5cb237-898f-409d-bc2b-4a5e701e9d0d" />
 
 
 ## 05-03-2026
