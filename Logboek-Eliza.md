@@ -18,7 +18,15 @@ Ook heb ik meegedacht over hoe bepaalde onderdelen eruit moesten komen te zien, 
 Door deze stappen heb ik bestaande ideeën concreter gemaakt en geholpen om deze te vertalen naar een duidelijke structuur en uitwerking.
 
 ## Prototype & uitwerken
+Voor deze competentie heb ik verschillende onderdelen van het ontwerp uitgewerkt. Ik ben begonnen met het maken van schetsen op papier voor de homepage, de vragenlijst en de profielpagina. Dit hielp om snel ideeën uit te proberen en na te denken over de indeling van de pagina’s.
 
+Daarna heb ik een stijlblad gemaakt waarin de visuele stijl van de website is vastgelegd, zoals kleuren, typografie en knoppen. Dit zorgde ervoor dat de website er consistent uitziet.
+
+Vervolgens heb ik een hi-fi prototype gemaakt van een deel van de homepage en de volledige detailpagina. Hierbij heb ik de ontwerpen verder uitgewerkt tot een concreet en realistisch beeld van hoe de website eruit moet komen te zien.
+
+Daarnaast heb ik Nathan geholpen met het maken van de schermen voor de vragenlijst, zodat deze beter aansloten bij de rest van het ontwerp.
+
+Door deze stappen heb ik concepten uitgewerkt tot concrete ontwerpen en bijgedragen aan een samenhangend geheel van de website.
 
 ## Evalueren
 
