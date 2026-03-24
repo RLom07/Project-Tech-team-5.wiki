@@ -116,7 +116,7 @@ De "Rules" die we toepassen in onze configuratiebestanden zijn:
 - quotes: double
 - ongebruikte variabelen: wel waarchuwen
 
-## Vormgeving en conceptualisering
+## Vormgeving
 ### Sitemap
 Omdat ons concept voor Cinematch meerdere pagina’s en functies bevat, hebben we aan het begin van het ontwerpproces een sitemap opgesteld. In deze sitemap hebben we alle benodigde schermen en pagina’s in kaart gebracht. Dit hielp ons om een duidelijk overzicht te krijgen van de structuur van de website en om ervoor te zorgen dat de navigatie logisch en overzichtelijk blijft. De sitemap helpt als basis voor het verdere ontwerp- en ontwikkelproces.
 
@@ -127,4 +127,27 @@ Om ervoor te zorgen dat de website overal dezelfde uitstraling heeft, hebben we 
 
 <img width="400" height="auto" alt="Stijlblad compressed" src="https://github.com/user-attachments/assets/86195595-1586-4f14-bb97-69d30a9d299a" />
 
+## Prototype & uitwerking
+We hebben eerst alle schermen als hi-fi in Figma uitgewerkt zodat we allemaal precies weten hoe we alles moeten coderen. Hierdoor voorkomen we ook dat teamleden afwijken van het design.
 
+### Home
+<img width="300" height="auto" alt="MacBook Pro 14_ - Home screen" src="https://github.com/user-attachments/assets/2abebfc0-e857-4451-87c7-b449e35113e5" />
+
+### login en registratie
+<img width="300" height="auto" alt="MacBook Pro 14_ - Login" src="https://github.com/user-attachments/assets/0c40fdce-fbdf-44fe-838e-ccd6eddc7935" />
+<img width="300" height="auto" alt="MacBook Pro 14_ - Registreer" src="https://github.com/user-attachments/assets/82aa0934-f36b-4a94-9eb0-35a6d6edb957" />
+
+### profielpagina
+<img width="300" height="auto" alt="MacBook Pro 14_ - Profielpagina" src="https://github.com/user-attachments/assets/d9fb8108-95a9-476f-8484-bb9f55dce6fd" />
+
+### profielwijziging
+<img width="300" height="auto" alt="MacBook Pro 14_ - Profiel aanpassen" src="https://github.com/user-attachments/assets/bfcccdf0-d769-4214-8f48-a5857e09948a" />
+
+### vragenlijst en resultatenlijst
+<img width="300" height="auto" alt="MacBook Pro 14_ - intro vragenlijst" src="https://github.com/user-attachments/assets/beaf42a0-ffa1-4400-9ae7-5ef271b0b7ba" />
+<img width="300" height="auto" alt="MacBook Pro 14_ -  vragenlijst 3" src="https://github.com/user-attachments/assets/4b73ca48-7ae9-409f-bfc3-2cc58bc23906" />
+
+<img width="300" height="auto" alt="MacBook Pro 14_ - resultatenlijst" src="https://github.com/user-attachments/assets/a69f4de9-d660-4fa6-b922-304e06a24ba4" />
+
+### film detail
+<img width="300" height="auto" alt="MacBook Pro 14_ - Detailpagina" src="https://github.com/user-attachments/assets/fa5b286c-2f44-4b15-8d74-4d902d6f1d08" />
