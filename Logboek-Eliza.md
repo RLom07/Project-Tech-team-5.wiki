@@ -111,6 +111,9 @@ Ik heb hier wel gelijk veel van geleerd, vooral dat het dus super handig is als 
 - logo klikbaar gemaakt om naar snel naar home te kunnen
 - background videos loop gemaakt bij hero sectie
 
+## Responsiveness
+Voor de laatste competentie heb ik de taak performance op me genomen. Ik zal hierbij voor de hele website ervoor zorgen dat de pagina optimaal prestreerd. Ik gebruik hiervoor Lighthouse in de browser om de performance te controleren en waar de performance omlaag word gehaald. Ik zal sowiezo voor elke img die niet gelijk te zien is een loading lazy geven.
+
 ## Feedback competenties
 Om mijn proces en individuele gedeelte te verbeteren heb ik de volgende feedback ontvangen
 * Gebruikersbelangen onderbouwen
