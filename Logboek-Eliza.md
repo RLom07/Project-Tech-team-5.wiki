@@ -100,6 +100,9 @@ Maar ik kwam erachter dat ik eigenlijk helemaal niks snap van deze code begrijp 
 In plaats van providers te combineren en uitgebreid te filteren, haal ik nu simpelweg alle providers op, geef ik prioriteit aan een aantal belangrijke streamingdiensten en toon ik de eerste drie resultaten.
 ChatGPT heeft mij zeker ook geholpen met deze code, maar ik snap nu wel hoe het werkt en wat er gedaan word. 
 
+## Grote merge conflict
+Er was wat misgegaan tijdens het mergen, waardoor mijn code verdwenen was en ook andere delen van de code miste. Dit was even schrikken, maar gelukkig had ik een screenshot van mijn code in mijn wiki staan waardoor ik die weer makkelijk terug in de server.js kon zetten. Helaas miste er nogsteeds kleine stukjes code zoals "const session = require('express-session');" die allemaal wel heel belangrijk zijn om alles geod te laten werken. Dit maakte het weer lastig om dat allemaal terug te zetten. Uiteindelijk heb ik mijn code en Kevin's code in ChatGPT gegooit en gevraagd wat ik allemaal miste wat hij wel had. Dit werkte uiteindelijk goed waardoor de code weer hersteld was.
+
 ## Kleine bijdrages
 - Algemene button gemaakt met hover voor iedereen
 - favicon toegevoegd
