@@ -104,6 +104,7 @@ ChatGPT heeft mij zeker ook geholpen met deze code, maar ik snap nu wel hoe het 
 - Algemene button gemaakt met hover voor iedereen
 - favicon toegevoegd
 - logo klikbaar gemaakt om naar snel naar home te kunnen
+- background videos loop gemaakt bij hero sectie
 
 ## Feedback competenties
 Om mijn proces en individuele gedeelte te verbeteren heb ik de volgende feedback ontvangen
