@@ -94,6 +94,7 @@ Dankzij ChatGPT had ik een werkende code die precies deed wat ik wou:
 <img width="auto" height="350" alt="Screenshot 2026-03-26 at 11 09 11" src="https://github.com/user-attachments/assets/42cbc11b-2b34-4ced-8298-c19ac30dbfd2" />
 
 Maar ik kwam erachter dat ik eigenlijk helemaal niks snap van deze code omdat het ontzettend complex is. Ik heb toen toch maar besloten om het simpeler te doen dat dan maar ten koste gaat van wat ik wil. Dit is de code die ik uiteindelijk heb gebruikt:
+
 <img width="auto" height="350" alt="Screenshot 2026-03-26 at 11 12 44" src="https://github.com/user-attachments/assets/866663e7-a888-48b2-a0ea-5dcc067bda2b" />
 
 ChatGPT heeft mij zeker ook geholpen met deze code, maar ik snap nu wel hoe het werkt en wat er gedaan word
