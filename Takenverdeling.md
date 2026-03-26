@@ -1,5 +1,6 @@
 # Home pagina
 - Eliza
+> features: dynamische 'most populair' sectie bij homepagina
 
 # CRUD (Profiel)
 - Ronald
@@ -27,6 +28,7 @@
 
 # Film detailpagina
 - Eliza
+> feautures: Uit API opgehaalde filmgegevens, ratings, credits, streamingdiensten en trailers.
 
 # Styling
 - Eliza
