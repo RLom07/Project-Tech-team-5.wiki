@@ -93,12 +93,17 @@ Dankzij ChatGPT had ik een werkende code die precies deed wat ik wou:
 <img width="auto" height="350" alt="Screenshot 2026-03-26 at 11 08 21" src="https://github.com/user-attachments/assets/53214fee-c355-4875-888d-055f53a7475a" />
 <img width="auto" height="350" alt="Screenshot 2026-03-26 at 11 09 11" src="https://github.com/user-attachments/assets/42cbc11b-2b34-4ced-8298-c19ac30dbfd2" />
 
-Maar ik kwam erachter dat ik eigenlijk helemaal niks snap van deze code omdat het ontzettend complex is. Ik heb toen toch maar besloten om het simpeler te doen dat dan maar ten koste gaat van wat ik wil. Dit is de code die ik uiteindelijk heb gebruikt:
+Maar ik kwam erachter dat ik eigenlijk helemaal niks snap van deze code begrijp omdat het ontzettend complex is. Ik heb toen toch maar besloten om het simpeler te doen, ookal gaat dat ten koste gaat van wat ik wil. Dit is de code die ik uiteindelijk heb gebruikt:
 
 <img width="auto" height="350" alt="Screenshot 2026-03-26 at 11 12 44" src="https://github.com/user-attachments/assets/866663e7-a888-48b2-a0ea-5dcc067bda2b" />
 
-ChatGPT heeft mij zeker ook geholpen met deze code, maar ik snap nu wel hoe het werkt en wat er gedaan word
+In plaats van providers te combineren en uitgebreid te filteren, haal ik nu simpelweg alle providers op, geef ik prioriteit aan een aantal belangrijke streamingdiensten en toon ik de eerste drie resultaten.
+ChatGPT heeft mij zeker ook geholpen met deze code, maar ik snap nu wel hoe het werkt en wat er gedaan word. 
 
+##Klei ne bijdrages
+- Algemene button gemaakt met hover voor iedereen
+- favicon toegevoegd
+- logo klikbaar gemaakt om naar snel naar home te kunnen
 
 ## Feedback competenties
 Om mijn proces en individuele gedeelte te verbeteren heb ik de volgende feedback ontvangen
