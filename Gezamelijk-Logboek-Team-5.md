@@ -179,13 +179,13 @@ We hebben eerst alle schermen als hi-fi in Figma uitgewerkt zodat we allemaal pr
 <img width="300" height="auto" alt="MacBook Pro 14_ - Profiel aanpassen" src="https://github.com/user-attachments/assets/bfcccdf0-d769-4214-8f48-a5857e09948a" />
 
 ### vragenlijst en resultatenlijst
-<img width="300" height="auto" alt="MacBook Pro 14_ - intro vragenlijst" src="https://github.com/user-attachments/assets/beaf42a0-ffa1-4400-9ae7-5ef271b0b7ba" />
+<img width="250" height="auto" alt="MacBook Pro 14_ - intro vragenlijst" src="https://github.com/user-attachments/assets/beaf42a0-ffa1-4400-9ae7-5ef271b0b7ba" />
 <img width="300" height="auto" alt="MacBook Pro 14_ -  vragenlijst 3" src="https://github.com/user-attachments/assets/4b73ca48-7ae9-409f-bfc3-2cc58bc23906" />
 
-<img width="300" height="auto" alt="MacBook Pro 14_ - resultatenlijst" src="https://github.com/user-attachments/assets/a69f4de9-d660-4fa6-b922-304e06a24ba4" />
+<img width="250" height="auto" alt="MacBook Pro 14_ - resultatenlijst" src="https://github.com/user-attachments/assets/a69f4de9-d660-4fa6-b922-304e06a24ba4" />
 
 ### film detail
-<img width="300" height="auto" alt="MacBook Pro 14_ - Detailpagina" src="https://github.com/user-attachments/assets/fa5b286c-2f44-4b15-8d74-4d902d6f1d08" />
+<img width="250" height="auto" alt="MacBook Pro 14_ - Detailpagina" src="https://github.com/user-attachments/assets/fa5b286c-2f44-4b15-8d74-4d902d6f1d08" />
 
 ## verdeling schermen
 ### Eliza- homepagina en detailpagina
