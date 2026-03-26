@@ -25,8 +25,11 @@
 # Matching
 - Nathan
 
+# Film detailpagina
+- Eliza
+
 # Styling
-- Elisa
+- Eliza
 - Ronald
 - Kevin
 - Nathan
