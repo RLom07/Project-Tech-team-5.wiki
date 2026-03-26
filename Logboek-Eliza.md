@@ -100,7 +100,7 @@ Maar ik kwam erachter dat ik eigenlijk helemaal niks snap van deze code begrijp 
 In plaats van providers te combineren en uitgebreid te filteren, haal ik nu simpelweg alle providers op, geef ik prioriteit aan een aantal belangrijke streamingdiensten en toon ik de eerste drie resultaten.
 ChatGPT heeft mij zeker ook geholpen met deze code, maar ik snap nu wel hoe het werkt en wat er gedaan word. 
 
-##Klei ne bijdrages
+## Kleine bijdrages
 - Algemene button gemaakt met hover voor iedereen
 - favicon toegevoegd
 - logo klikbaar gemaakt om naar snel naar home te kunnen
