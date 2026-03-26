@@ -187,12 +187,3 @@ We hebben eerst alle schermen als hi-fi in Figma uitgewerkt zodat we allemaal pr
 ### film detail
 <img width="300" height="auto" alt="MacBook Pro 14_ - Detailpagina" src="https://github.com/user-attachments/assets/fa5b286c-2f44-4b15-8d74-4d902d6f1d08" />
 
-## verdeling schermen
-### Eliza- homepagina en detailpagina
-> features:
-* dynamische 'most populair' sectie bij homepagina
-* dynamische detailpagina met filmgegevens, ratings, cast, streamingdiensten en trailers.
-
-### Ronald- inlog,registratie en profielwijziging
-### Nathan- vragenlijst en resultaat
-### Kevin- profielpagina
