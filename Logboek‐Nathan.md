@@ -77,4 +77,12 @@ Vandaag ben ik aan de slag gegaan met de breadcrumbs voor de vragenlijst. Het is
 
 Vandaag heb ik de matching functie van de website werkend gekregen door de code te laten genereren door chatgpt. Mijn idee was het om te kijken naar de logica en de code dan zelf op te bouwen. Na een feedback gesprek met Sonja is de conclusie getrokken dat het een vrij ingewikkelde functie is als ik vast wil houden aan het ontwerp. Het idee is nu om een andere functie uit te werken namelijk de review achter laten functie. 
 
+# 03-27-2026:  
+
+Ik heb vandaag onderzoek gedaan naar wat de meest logische manier is om een review pagina te maken. Ik ben op zoek gegaan naar een full-stack CRUD tutorial met formulier + API + database. Ik ben gestuit op de volgende bronnen: https://www.youtube.com/watch?v=4nKWREmCvsE, https://scrimba.com/fullstack-path-c0fullstack en https://scrimba.com/learn-nodejs-c00ho9qqh6. Om te beginnen heb ik een simpele html pagina gemaakt met een review formulier om te kijken of ik het werken zou kunnen krijgen. In de img hieronder kan je de pagina zien. 
+
+<img width="50%" height="auto" alt="Scherm­afbeelding 2026-03-27 om 18 00 51" src="https://github.com/user-attachments/assets/a8ba3ee8-636b-4d37-9d61-4e02efca34df" />
+
+
+
 
