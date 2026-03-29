@@ -189,7 +189,7 @@ In de scripts zet ik ook custom script erbij voor het linten genaamd "eslint".
 
 <img width="674" height="auto" alt="image" src="https://github.com/user-attachments/assets/f1f2db4a-9d17-4739-8630-1ea5333c900e" />
 
-Ik voer als test de script uit dooe in de terminal npm run lint uit te voeren.
+Ik voer als test de script uit door in de terminal npm run lint uit te voeren.
 
 <img width="1337" height="auto" alt="image" src="https://github.com/user-attachments/assets/074a893b-7453-4a7f-8065-baceca0790d5" />
 
@@ -197,7 +197,7 @@ Zo te zien zijn er al ongeveer 12 errors in de code gevonden. Helaas zijn het er
 
 <img width="1455" height="auto" alt="image" src="https://github.com/user-attachments/assets/2fde5eab-c95e-42c1-8eef-859b1f8db7bf" />
 
-Maar natuurlijk dit zijn eigenlijk maar ongebruikte variabelen of ongedeclareerde variabelen dus geen echte errors. Eslint heeft de standaard configuratie om dit wel als error te zien dus dit gaan we wijzigen. Ik zoek op de documentatie naar de mogelijke rules die toegepast kan worden en ik zoek specifiek voor nu de "no unused vars" rule.
+Maar natuurlijk dit zijn eigenlijk maar ongebruikte variabelen of ongedeclareerde variabelen dus geen echte errors. Eslint heeft de standaard configuratie om dit wel als error te zien dus dit gaan we wijzigen. Ik zoek op de documentatie naar de mogelijke rules die toegepast kan worden en ik zoek specifiek voor nu de "no-unused-vars" rule.
 
 <img width="2813" height="auto" alt="image" src="https://github.com/user-attachments/assets/892b7594-5533-49c1-adc2-72fee6cfb974" />
 
@@ -213,7 +213,7 @@ Natuurlijk hadden wij ook coding standards opgesteld met betrekking tot het gebr
 
 <img width="1512" height="auto" alt="image" src="https://github.com/user-attachments/assets/3eef4c30-93af-449d-be0d-ff90ba6e05ae" />
 
-Hahahahaha, nou zo te zien hebben wij onze zogenaamde "regels" echt niet goed toegepast. Er zijn al meer dan 300 instanties gevonden waar de rgeels niet toegepast zijn. 
+Hahahahaha, nou zo te zien hebben wij onze zogenaamde "regels" echt niet goed toegepast. Er zijn al meer dan 300 instanties gevonden waar de regels niet toegepast zijn. 
 
 <img width="1542" height="auto" alt="image" src="https://github.com/user-attachments/assets/9fe34285-b71d-490f-87fe-141021c2a1c3" />
 
