@@ -177,7 +177,7 @@ Het begint nu alles te installeren.
 
 <img width="2164" height="auto" alt="image" src="https://github.com/user-attachments/assets/77a35c6d-e2f5-4a13-a533-26e5c1b4580a" />
 
-Zo te zien zijn er een heleboel vulnerabilities. Als ik npm audit fix force ga runnen, kan het zijn dat er brekende updates wordt uitgevoerd op de dependencies die ik app. Met npm audit fix worden alleen non-breaking updates uitgevoerd om de code te fixen, alhoewel het zijn er maar een paar die gefixt wordt van de 40. Voor dit project zal het niet veel uitmaken, maar voor iets wat in productie en live gaat is het wel een groot probleem. Ik kies er nu voor om nmp audit fix te runnen.
+Zo te zien zijn er een heleboel vulnerabilities. Als ik npm audit fix force ga runnen, kan het zijn dat er brekende updates wordt uitgevoerd op de dependencies die de applicatie kan breken. Met npm audit fix worden alleen non-breaking updates uitgevoerd om de code te fixen, alhoewel het zijn er maar een paar die gefixt wordt van de 40. Voor dit project zal het niet veel uitmaken, maar voor iets wat in productie en live gaat is het wel een groot probleem. Ik kies er nu voor om nmp audit fix te runnen.
 
 <img width="1455" height="auto" alt="image" src="https://github.com/user-attachments/assets/6c2e4d95-1591-4143-b211-df6210c33789" />
 
