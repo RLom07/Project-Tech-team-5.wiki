@@ -128,6 +128,89 @@ Na de console.log zie ik een hele lijst aan populaire movies met daarin alle dat
 
 <img width="1924" height="auto" alt="image" src="https://github.com/user-attachments/assets/2dec1c9b-b48d-4c19-b6dc-43ee0970a66e" />
 
+## Coding standards, Linters
+Na het configureren van de eslint bestand zie ik dat er een heleboel dingen missen zoals de "rules".
+
+<img width="1506" height="auto" alt="image" src="https://github.com/user-attachments/assets/e648bde5-9039-4877-9341-213a4ef45eef" />
+
+Ik wil het bestand weer herconfigureren dus ik bekijk een filmpje hoe ik het kan doen.
+
+<img width="2001" height="auto" alt="image" src="https://github.com/user-attachments/assets/0b25f7be-5edb-457a-abd3-e40554dd791b" />
+
+Ik herinstalleer eslint en begin weer met het configureren. 
+
+<img width="1826" height="auto" alt="image" src="https://github.com/user-attachments/assets/ce28d5b7-054b-4b30-9dcc-85ff02b9def2" />
+
+Sinds we eigenlijk met javascript werken ga ik de optie "Javascript" kiezen.
+
+<img width="1852" height="auto" alt="image" src="https://github.com/user-attachments/assets/8074ad0e-5997-4865-bfca-43dfe36dee35" />
+
+En om eventuele problemen op te kunnen sporen kies ik voor de tweede optie, zo maak ik volledig gebruik van eslint.
+
+<img width="1852" height="auto" alt="image" src="https://github.com/user-attachments/assets/5de9e7b2-23c4-4b41-9741-f263e5992737" />
+
+Sinds wij modules gebruiken die wij continu "requiren" ga ik voor "CommonJS" kiezen.
+
+<img width="1844" height="auto" alt="image" src="https://github.com/user-attachments/assets/c811f12a-7025-46d8-8088-048e8512e099" />
+
+Wij gebruiken node dus geen van deze opties.
+
+<img width="1836" height="auto" alt="image" src="https://github.com/user-attachments/assets/2a65295e-f263-461b-8f9c-de80ba151a5c" />
+
+En we gebruiken natuurlijk geen typescript.
+
+<img width="1838" height="auto" alt="image" src="https://github.com/user-attachments/assets/8b3cc6cc-efd2-4b5b-b9a8-62e9c86d7616" />
+
+De code die wij gaan runnen ziet er in de eerste instantie uit als in de browser sinds wij altijd in de browser "localhost://3000" typen maar eigenlijk runt het via onze node server. Ik kies dus "node". 
+
+<img width="1845" height="auto" alt="image" src="https://github.com/user-attachments/assets/c04ae7ce-ff60-4ffa-a530-300e3770551c" />
+
+Ik installeer nu alle eslint en globals.
+
+<img width="1860" height="auto" alt="image" src="https://github.com/user-attachments/assets/111225b4-7ff2-4495-b488-a856fd1473ca" />
+
+De package manager die wij gebruiken om alle benodigde modules te installeren is natuurlijk de "Node Package manager" of terwel NPM. 
+
+<img width="1871" height="auto" alt="image" src="https://github.com/user-attachments/assets/eab4389b-660d-4f01-beff-87840fd5d33c" />
+
+Het begint nu alles te installeren.
+
+<img width="2164" height="auto" alt="image" src="https://github.com/user-attachments/assets/77a35c6d-e2f5-4a13-a533-26e5c1b4580a" />
+
+Zo te zien zijn er een heleboel vulnerabilities. Als ik npm audit fix force ga runnen, kan het zijn dat er brekende updates wordt uitgevoerd op de dependencies die ik app. Met npm audit fix worden alleen non-breaking updates uitgevoerd om de code te fixen, alhoewel het zijn er maar een paar die gefixt wordt van de 40. Voor dit project zal het niet veel uitmaken, maar voor iets wat in productie en live gaat is het wel een groot probleem. Ik kies er nu voor om nmp audit fix te runnen.
+
+<img width="1455" height="auto" alt="image" src="https://github.com/user-attachments/assets/6c2e4d95-1591-4143-b211-df6210c33789" />
+
+In de package.json file zie ik dat de laatste versies van eslint en de globals daarvan zijn geinstalleerd.
+
+<img width="1081" height="auto" alt="image" src="https://github.com/user-attachments/assets/ad1eda63-4c34-459a-a250-9c58cf10c800" />
+
+In de scripts zet ik ook custom script erbij voor het linten genaamd "eslint".
+
+<img width="674" height="auto" alt="image" src="https://github.com/user-attachments/assets/f1f2db4a-9d17-4739-8630-1ea5333c900e" />
+
+Ik voer als test de script uit dooe in de terminal npm run lint uit te voeren.
+
+<img width="1337" height="auto" alt="image" src="https://github.com/user-attachments/assets/074a893b-7453-4a7f-8065-baceca0790d5" />
+
+Zo te zien zijn er al ongeveer 12 errors in de code gevonden. Helaas zijn het errors die betrokken zijn met de feature(s) van Nathan. Ik kan dus dit niet zelf proberen op te lossen zonder dat ik zijn feature(s) kapot maak. 
+
+<img width="1455" height="auto" alt="image" src="https://github.com/user-attachments/assets/2fde5eab-c95e-42c1-8eef-859b1f8db7bf" />
+
+Maar natuurlijk dit zijn eigenlijk maar ongebruikte variabelen of ongedeclareerde variabelen dus geen echte errors. Eslint heeft de standaard configuratie om dit wel als error te zien dus dit gaan we wijzigen. Ik zoek op de documentatie naar de mogelijke rules die toegepast kan worden en ik zoek specifiek voor nu de "no unused vars" rule.
+
+<img width="2813" height="auto" alt="image" src="https://github.com/user-attachments/assets/892b7594-5533-49c1-adc2-72fee6cfb974" />
+
+Ik maak een nieuwe object genaamd "rules" aan en ik herconfigureer de "no-used-vars" regel. Volgens de documentatie zijn er 3 opties om een regel toe te passen: Off, warn of error. Maar het kan ook op een simpelere manier gedaan worden met 0:off, 1:warn en 2:error. Om verwarring te voorkomen en het duidelijk te kunnen weergeven kies ik ervoor om gewoon 'warn' te schrijven.
+
+<img width="1495" height="auto" alt="image" src="https://github.com/user-attachments/assets/8df4b6ea-52ae-4a6f-a29f-8754c4d9bc12" />
+
+Ik run nu weer de script om de code te linten en zo te zien zijn het nu warnings geworden in plaats van errors.
+
+<img width="1641" height="auto" alt="image" src="https://github.com/user-attachments/assets/a67b8a0f-1061-446c-aa3d-16d6ee041b15" />
+
+
+
 
 ## Afspraken samenwerking opgesteld
 Voor de afspraken van de samenwerking had ik globale maar ook fundamentele afspraken opgesteld voor een goede en vlotte samenwerking zoals communicatie binnen de team, werkhouding en openheid.
