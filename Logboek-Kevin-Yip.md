@@ -209,8 +209,17 @@ Ik run nu weer de script om de code te linten en zo te zien zijn het nu warnings
 
 <img width="1641" height="auto" alt="image" src="https://github.com/user-attachments/assets/a67b8a0f-1061-446c-aa3d-16d6ee041b15" />
 
+Natuurlijk hadden wij ook coding standards opgesteld met betrekking tot het gebruik van semi colons en quotes. Dit ga ik ook in de rules toepassen.
 
+<img width="1512" height="auto" alt="image" src="https://github.com/user-attachments/assets/3eef4c30-93af-449d-be0d-ff90ba6e05ae" />
 
+Hahahahaha, nou zo te zien hebben wij onze zogenaamde "regels" echt niet goed toegepast. Er zijn al meer dan 300 instanties gevonden waar de rgeels niet toegepast zijn. 
+
+<img width="1542" height="auto" alt="image" src="https://github.com/user-attachments/assets/9fe34285-b71d-490f-87fe-141021c2a1c3" />
+
+Ik fix alle warnings door npx eslint --fix te runnen. Het gebruik van npx is hetzelfde als ik npm run lint uitvoer sinds npx gebruikt wordt voor executables. Zo te zien zijn alle warnings nu "resolved" en blijven alleen de no-unused-vars over. Die moeten helaas allemaal handmatig gefixt worden.
+
+<img width="1428" height="auto" alt="image" src="https://github.com/user-attachments/assets/32e98596-c963-4c85-89dd-dafe12c8c46e" />
 
 ## Afspraken samenwerking opgesteld
 Voor de afspraken van de samenwerking had ik globale maar ook fundamentele afspraken opgesteld voor een goede en vlotte samenwerking zoals communicatie binnen de team, werkhouding en openheid.
