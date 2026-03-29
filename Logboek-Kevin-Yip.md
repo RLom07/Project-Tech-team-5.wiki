@@ -328,3 +328,24 @@ Voor het uitloggen ga ik de session.destroy functie gebruiken om de sessie te "v
 ## Feedback 19-3-2026
 Ik ben redelijk goed op weg, wellicht bij sommige teamonderdelen individuele onderdelen uitzoeken en uitwerken. Eigen ontwikkeling van de competenties wordt nog meer aangevuld, de eigen features meer documenteren, ben ik gelijk bij de hi-fi gekomen? Heb ik meerfdere iteraties gedaan? Bepaalde verichtte beroepstaken niet onderschatten zoals het toepassen van performance in de feature, schrijf het op!
 
+## Verwijderen uit de lijst
+Naast een lijst weergeven van films die recentelijk bekeken zijn wil ik het ook mogelijk maken voor de gebruiker om ze weer uit de lijst te verwijderen. Ik wrap the afbeeldingen in een div want ik ga een knop rechtsbovenin zetten die de gebruiker kan klikken om het te kunnen verwijderen. (Ik voeg ook handmatig wat films toe om de lijst wat groter te maken, zo hebben we wat om mee te werken)
+
+<img width="1045" height="auto" alt="image" src="https://github.com/user-attachments/assets/cc55a002-3957-40b8-bf92-a29a313d41a5" />
+
+<img width="1916" height="auto" alt="image" src="https://github.com/user-attachments/assets/3ecd2873-cf7b-40f2-b171-4acd4d7c59f5" />
+
+Voor de styling heb ik het met de huisstijl kleur toegepast met een hover effect.
+
+<img width="1047" height="auto" alt="image" src="https://github.com/user-attachments/assets/70248aee-e6d2-45c1-b70c-9a060ec82b0b" />
+
+<img width="1915" height="auto" alt="image" src="https://github.com/user-attachments/assets/15403afa-ee91-46dd-98e8-9dde6964caf3" />
+
+In de view zet ik in de script onderaan de frontend javascript, dit handelt de pop-up melding die tevoorschijn komt zodat de gebruiker nooit "per ongeluk" een film zomaar uit de lijst kan verwijderen. De buttons worden opgeslagen in een variabel en sinds het knoppen zijn die constant herhalen heb ik het in een foreach gedaan. De id van de film waarop de knop zich bevindt wordt daarop opgeslagen. Als je erop klikt komt er een melding, wanneer je ja klikt wordt een await fetch uitgevoerd van de recentlyWatched met de id van de film met de method DELETE. Dit wordt in de backend nog uitgevoerd. Als het is gelukt wordt het met frontend uit de lijst gehaald met een animatie maar pas echt gereflecteerd als de gebruiker de browser herlaadt. 
+
+<img width="1026" height="auto" alt="image" src="https://github.com/user-attachments/assets/b25a6e32-e6ed-43d5-8ca2-33054489be1d" />
+
+Met de app.delete sla ik weer de id van de gebruiker en de film op in variabelen. Met updateOne pak ik van de huidige gebruiker (id van de gebruiker) en "pull" ik de huidige film (movie id) van de recentlyWatched array. Om te checken of er documents zijn gewijigd is er een if statement toegevoegd om met frontend aan de gebruiker te laten weten dat er iets is verwijderd. Maar sinds ik met frontend javascript al het hebt geanimeerd is dit denk ik al gemaskeerd. 
+
+<img width="1085" height="auto" alt="image" src="https://github.com/user-attachments/assets/146c36b2-1ccb-4d2d-9711-67b8fa615fb4" />
+
