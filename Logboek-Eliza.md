@@ -124,6 +124,11 @@ De website heeft al een best goede score, behalve voor performance. In lighthous
 
 <img width="350" height="auto" alt="diagnostic" src="https://github.com/user-attachments/assets/c5ec9cf2-9e40-47d1-b17d-a5d2d0540221" />
 
+Het eerste wat ik ga doen is onze eigen foto's zoals de social media foto's, logo etc. In de juiste formaat omzetten. Veel zijn groter dan ze eigenlijk hoeven te zijn.
+Daarna zal ik al onze eigen img omzetten naar een AVIF, dit werd ook aangeraden door Lighthouse om de performance te verbeteren.
+
+Als laatst zal ik de taak op me nemen om de CSS op het eind na te checken en te kijken wat samengeveogd kan worden en wat overbodig is. Ik ga dit doen omdat ik goed ben in CSS, maar ook omdat het de performance flink omlaag haalt. Dit zal de performance een stuk verbeteren.
+
 ## Feedback competenties
 Om mijn proces en individuele gedeelte te verbeteren heb ik de volgende feedback ontvangen
 * Gebruikersbelangen onderbouwen
