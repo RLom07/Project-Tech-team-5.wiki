@@ -126,6 +126,7 @@ Daarna heb ik de login-check toegevoegd, zodat gebruikers die niet ingelogd zijn
 
 ChatGPT gaf aan dat het het beste was om een toggle-systeem te gebruiken om het opslaan en verwijderen te combineren, zodat dezelfde knop zowel kan toevoegen als verwijderen uit de lijst. Ik had eerst alleen een post hiervoor. 
 
+Volledige stukje code:
 <img width="400" height="auto" alt="post-route watchlist" src="https://github.com/user-attachments/assets/9c95597d-6ff2-4348-905b-77c91ee42ce4" />
 
 
