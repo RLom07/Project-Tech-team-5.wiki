@@ -361,7 +361,7 @@ De Watchlist komt natuurlijk heel erg overeen met de favorietenlijst. Hier heb i
 
 #### Watchlist in lijstweergave
 
-<img width="2879" height="auto" alt="image" src="https://github.com/user-attachments/assets/1431c79b-b215-426d-b843-6a04d1ff01dc" />
+<img width="2878" height="auto" alt="image" src="https://github.com/user-attachments/assets/15e8df58-96a9-4096-b351-01fe870d2d2e" />
 
 #### Watchlist in rasterweergave
 
