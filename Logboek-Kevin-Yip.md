@@ -367,8 +367,6 @@ De Watchlist komt natuurlijk heel erg overeen met de favorietenlijst. Hier heb i
 
 <img width="2879" height="auto" alt="image" src="https://github.com/user-attachments/assets/3671d136-4f11-4156-9209-f1723bd69794" />
 
-
-
 Ook is het natuurlijk zo dat de films uit de recentelijk bekeken lijst de laatste paar bekeken films alleen weergeeft en niet een lange lijst aan alle films die ooit bekeken zijn. Dit heb ik aangepast naar de laatste 6 films met slice en reverse volgorde.
 
 ### Recentelijk bekeken forEach in EJS
@@ -379,9 +377,11 @@ Ook is het natuurlijk zo dat de films uit de recentelijk bekeken lijst de laatst
 
 <img width="2879" height="auto" alt="image" src="https://github.com/user-attachments/assets/e4ba9e53-0df3-4f7e-87a8-058ac7d21bca" />
 
+## Browser inlaad animatie
 
+In mijn vorige project had ik in FED voor mijn eigen website een simpele maar een mooie keyframe animatie toegevoegd. Ik vind het laden van de pagina's nogal "saai" en "flauw", dus ik heb die snippet hergebruikt voor onze applicatie. Zo is er tenminste wat aan details gedacht die de applicatie meer presentatief uit laat zien. 
 
+### Keyframes styling
 
-
-
+<img width="1798" height="auto" alt="image" src="https://github.com/user-attachments/assets/e2718560-0743-4daf-a315-52d8b56389af" />
 
