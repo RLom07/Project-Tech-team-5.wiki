@@ -86,7 +86,7 @@ De eerste manier is het sanitizen van invoer die binnenkomt op de website. Dit b
 De tweede manier is het gebruiken van een Content Security Policy, ook wel CSP genoemd. Dit is een extra beveiligingsmaatregel die aangeeft welke scripts en bronnen een website wel en niet mag uitvoeren of laden. Hierdoor wordt het voor een aanvaller moeilijker om kwaadaardige code uit te voeren, zelfs als er ergens toch een fout in de website zit. CSP werkt dus als een soort back-up beveiliging boven op de normale bescherming.
 
 Bron:
-https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/XSS
+Cross-site scripting (XSS) - Security | MDN. (2025, 15 december). https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/XSS
 
 
 ### MongoDB database commands
@@ -109,6 +109,9 @@ usersInfo: Geeft informatie terug over een specifieke gebruiker (Gelimiteerde su
 
 Hierna was ik beniewd wat nu het verschil is tussen de regulieren commands en de user specifieke commands en waarom ik deze zou gebruiken in plaats van de regulieren. Dit zijn mijn bevindingen:
 De specifieke User Management Commands zijn niet bedoelt als vervanging op de Query and Write Operation Commands wat ik eerder wel dacht. De User Management Commands zijn bedoelt voor het aanmaken van MongoDB users. Een MongoDB database user is bedoeld voor authenticatie en rechten op de database zelf. MongoDB gebruikt daarvoor role-based access control, rollen bepalen welke database resources en operaties een user mag gebruiken. Bijvoorbeeld createUser hoort dus bij beheer en security, niet bij het registreren van bezoekers van de website.
+
+Bron: 
+Team, M. D. (z.d.). Database commands. Database Manual - MongoDB Docs. https://www.mongodb.com/docs/manual/reference/command/
 
 ## Verbeelden & Conceptualiseren
 
