@@ -379,7 +379,7 @@ Ook is het natuurlijk zo dat de films uit de recentelijk bekeken lijst de laatst
 
 ## Browser inlaad animatie
 
-In mijn vorige project had ik in FED voor mijn eigen website een simpele maar mooie keyframe animaties toegevoegd. Ik vind het laden van de pagina's en bepaalde elementen nogal "saai" en "flauw", dus ik heb die snippets hergebruikt voor onze applicatie. Zo is er tenminste wat aan details gedacht die de applicatie meer presentatief uit laat zien. 
+Bij FED was ik naast intensief frontend coderen ook bezig geweest met vormgeving en details. Als toevoeging had ik keyframe animaties toegevoegd bij bepaalde elementen. Ik vind het laden van de pagina's en bepaalde elementen van onze applicatie nogal "saai" en "flauw", dus ik heb die snippets hergebruikt voor onze applicatie. Oog voor detail is een van mijn sterke punten, en ik wil dit goed inzetten zodat het product met hoge kwaliteit opgeleverd kan worden. Zelfs kleine toevoegingen kunnen namelijk een grote impact hebben op de presentatie van onze applicatie.
 
 ### Keyframes styling body
 
