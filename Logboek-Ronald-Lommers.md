@@ -88,6 +88,10 @@ De tweede manier is het gebruiken van een Content Security Policy, ook wel CSP g
 Bron:
 https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/XSS
 
+
+### Mongodb database commands
+
+
 ## Verbeelden & Conceptualiseren
 
 ## Prototype en Uitwerken
