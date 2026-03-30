@@ -123,7 +123,24 @@ Het is belangrijk om wachtwoorden te hashen voor het geval dat je database gebre
 #### Salting
 Salting is een unieke en random gegenereerde strng dat word toegevoegd als deel van het hashing process. Aangezien salting uniek is voor elke gebruiker zou een hacker elke hash een voor een moeten kraken in plaats van de hash in een keer te berekenen. Moderne wachtwoord hashing functies als Argon2id, bycrypt en PBKDF2 verplichtte de developer om salt mee te geven. Echter hebben de meeste veelgebruike implementaties en libraries dit automatisch en manages ze salt intern waardoor developers salt generation niet handmatig hoeven te handelen als ze deze libraries goed gebruiken.
 
-Bron: Password Storage - OWASP Cheat Sheet Series. (z.d.). https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html?
+#### Argon2id
+Argon2id was de winnaar van de Password Hashing Competition in 2015, dit was een open wedstrijd aangekondigd in 2013 om een of meer Password Hash Functions te selecteren die kon worden aangewezen als standaard. Een van de doelen van de wedstrijd was om mensen bewust te maken van nood voor sterke password hash algoritmes. In plaats van het gebruik maken van een simpele word factor zoals andere algoritmes gebruikt Argon2id 3 verschillende parameters: 1. het minimale van het minimum van het geheugen, 2. de minimale hoeveelheid iteraties, 3. de mate van parallellisme. 
+Deze parameters bepalen hoe rekenkundig intensief het is om een ​​wachtwoordhash te berekenen. Een hoger geheugengebruik, een groter aantal iteraties of een hogere parallelisatie maakt pogingen tot wachtwoordkraken aanzienlijk trager en kostbaarder voor aanvallers, terwijl het, mits correct afgestemd, nog steeds bruikbaar blijft voor legitieme authenticatieverzoeken:
+
+m=47104 (46 MiB), t=1, p=1 (Do not use with Argon2i)
+m=19456 (19 MiB), t=2, p=1 (Do not use with Argon2i)
+m=12288 (12 MiB), t=3, p=1
+m=9216 (9 MiB), t=4, p=1
+m=7168 (7 MiB), t=5, p=1
+
+
+#### bcrypt
+Volgens de password storage cheat sheet zou Bcrypt alleen als password hashing functie gebruikt moeten worden in oude systemen waar Argon en scrypt niet beschikbaar zijn. 
+
+
+Bronnen: 
+Password Storage - OWASP Cheat Sheet Series. (z.d.). https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html?
+Wikipedia contributors. (2025, 12 augustus). Password hashing competition. Wikipedia. https://en.wikipedia.org/wiki/Password_Hashing_Competition
 
 ## Verbeelden & Conceptualiseren
 
