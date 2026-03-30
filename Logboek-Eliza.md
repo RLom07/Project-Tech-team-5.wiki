@@ -115,7 +115,14 @@ Ik heb hier wel gelijk veel van geleerd, vooral dat het dus super handig is als 
 Voor de laatste competentie heb ik de taak performance op me genomen. Ik zal hierbij voor de hele website ervoor zorgen dat de pagina optimaal presteerd. Ik gebruik hiervoor Lighthouse in de browser om de performance te controleren en waar de performance omlaag word gehaald. Ik zal sowiezo voor elke img die niet gelijk te zien is een loading lazy geven.
 
 ### Lighthouse check
+<img width="350" height="auto" alt="performance" src="https://github.com/user-attachments/assets/bce7877e-7db2-45c0-9472-3dec038e6fd3" />
+<img width="350" height="auto" alt="Screenshot 2026-03-30 at 10 06 07" src="https://github.com/user-attachments/assets/d760f8b7-ef8c-4f13-b3cb-f23e99f69c2d" />
 
+De website heeft al een best goede score, behalve voor performance. In lighthouse staan een paar verbeterpunten waar ik aan zal werken. 
+
+<img width="350" height="auto" alt="insight" src="https://github.com/user-attachments/assets/b6ef752c-8a91-4a4a-86a5-352488a06b36" />
+
+<img width="350" height="auto" alt="diagnostic" src="https://github.com/user-attachments/assets/c5ec9cf2-9e40-47d1-b17d-a5d2d0540221" />
 
 ## Feedback competenties
 Om mijn proces en individuele gedeelte te verbeteren heb ik de volgende feedback ontvangen
