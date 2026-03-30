@@ -129,6 +129,13 @@ Daarna zal ik al onze eigen img omzetten naar een AVIF, dit werd ook aangeraden 
 
 Als laatst zal ik de taak op me nemen om de CSS op het eind na te checken en te kijken wat samengeveogd kan worden en wat overbodig is. Ik ga dit doen omdat ik goed ben in CSS, maar ook omdat het de performance flink omlaag haalt. Dit zal de performance een stuk verbeteren.
 
+**Improve image delivery **
+Om de download tijd van de ingeladen img te verminderen zet ik ze dus over naar een AVIF. Hiervoor zal ik de website Convertio gebruiken. 
+
+<img width="350" height="auto" alt="Convertio" src="https://github.com/user-attachments/assets/4bd2075f-ef6b-4df3-9209-3e0f009be7b4" />
+
+Ik kwam erachter dat we best veel png's hebben met transparante achtergrond, dit werkt niet voor AVIF, dus deze vallen af. Hierdoor had ik eigenlijk nog maar iets van 4 img die ik kon converten. Tijdens dit proces kwam ik erachter dat de grote boosdoener vooral de achtergrond png is die word ingeladen op de website. Zodra ik deze had veranderd naar AVIF ging de performance score van 76 naar 90. dit is een heel groot verschil.
+
 ## Feedback competenties
 Om mijn proces en individuele gedeelte te verbeteren heb ik de volgende feedback ontvangen
 * Gebruikersbelangen onderbouwen
