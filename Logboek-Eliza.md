@@ -129,7 +129,7 @@ Daarna zal ik al onze eigen img omzetten naar een AVIF, dit werd ook aangeraden 
 
 Als laatst zal ik de taak op me nemen om de CSS op het eind na te checken en te kijken wat samengeveogd kan worden en wat overbodig is. Ik ga dit doen omdat ik goed ben in CSS, maar ook omdat het de performance flink omlaag haalt. Dit zal de performance een stuk verbeteren.
 
-**Improve image delivery **
+** Improve image delivery **
 Om de download tijd van de ingeladen img te verminderen zet ik ze dus over naar een AVIF. Hiervoor zal ik de website Convertio gebruiken. 
 
 <img width="350" height="auto" alt="Convertio" src="https://github.com/user-attachments/assets/4bd2075f-ef6b-4df3-9209-3e0f009be7b4" />
