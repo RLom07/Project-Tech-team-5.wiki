@@ -122,11 +122,12 @@ Om dit te realiseren ben ik begonnen met het maken van POST-routes voor zowel de
 
 Daarna heb ik de login-check toegevoegd, zodat gebruikers die niet ingelogd zijn eerst worden doorgestuurd naar het inlogscherm, en daarna weer terugkomen op dezelfde detailpagina. 
 
-<img width="350" height="auto" alt="Screenshot 2026-03-30 at 15 08 47" src="https://github.com/user-attachments/assets/e3489ab9-d804-4887-959f-40e487d387d2" />
+<img width="350" height="auto" alt="server login-check" src="https://github.com/user-attachments/assets/e3489ab9-d804-4887-959f-40e487d387d2" />
 
 ChatGPT gaf aan dat het het beste was om een toggle-systeem te gebruiken om het opslaan en verwijderen te combineren, zodat dezelfde knop zowel kan toevoegen als verwijderen uit de lijst. Ik had eerst alleen een post hiervoor. 
 
 Volledige stukje code:
+
 <img width="400" height="auto" alt="post-route watchlist" src="https://github.com/user-attachments/assets/9c95597d-6ff2-4348-905b-77c91ee42ce4" />
 
 
