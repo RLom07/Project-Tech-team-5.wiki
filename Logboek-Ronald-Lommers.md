@@ -124,19 +124,29 @@ Het is belangrijk om wachtwoorden te hashen voor het geval dat je database gebre
 Salting is een unieke en random gegenereerde strng dat word toegevoegd als deel van het hashing process. Aangezien salting uniek is voor elke gebruiker zou een hacker elke hash een voor een moeten kraken in plaats van de hash in een keer te berekenen. Moderne wachtwoord hashing functies als Argon2id, bycrypt en PBKDF2 verplichtte de developer om salt mee te geven. Echter hebben de meeste veelgebruike implementaties en libraries dit automatisch en manages ze salt intern waardoor developers salt generation niet handmatig hoeven te handelen als ze deze libraries goed gebruiken.
 
 #### Argon2id
-Argon2id was de winnaar van de Password Hashing Competition in 2015, dit was een open wedstrijd aangekondigd in 2013 om een of meer Password Hash Functions te selecteren die kon worden aangewezen als standaard. Een van de doelen van de wedstrijd was om mensen bewust te maken van nood voor sterke password hash algoritmes. In plaats van het gebruik maken van een simpele word factor zoals andere algoritmes gebruikt Argon2id 3 verschillende parameters: 1. het minimale van het minimum van het geheugen, 2. de minimale hoeveelheid iteraties, 3. de mate van parallellisme. 
-Deze parameters bepalen hoe rekenkundig intensief het is om een ​​wachtwoordhash te berekenen. Een hoger geheugengebruik, een groter aantal iteraties of een hogere parallelisatie maakt pogingen tot wachtwoordkraken aanzienlijk trager en kostbaarder voor aanvallers, terwijl het, mits correct afgestemd, nog steeds bruikbaar blijft voor legitieme authenticatieverzoeken:
+Argon2 was de winnaar van de Password Hashing Competition in 2015. Dit was een open wedstrijd die in 2013 werd aangekondigd met als doel om een of meer sterke password hashing functies te selecteren die als standaard zouden kunnen dienen. Een van de belangrijkste doelen van deze competitie was ook om meer aandacht te creëren voor de noodzaak van sterke password hashing algoritmes.
 
-m=47104 (46 MiB), t=1, p=1 (Do not use with Argon2i)
-m=19456 (19 MiB), t=2, p=1 (Do not use with Argon2i)
-m=12288 (12 MiB), t=3, p=1
-m=9216 (9 MiB), t=4, p=1
-m=7168 (7 MiB), t=5, p=1
+Van de drie varianten van Argon2 wordt Argon2id aanbevolen, omdat deze een gebalanceerde bescherming biedt tegen zowel side-channel aanvallen als GPU-gebaseerde aanvallen. In tegenstelling tot veel andere algoritmes, die vooral werken met één simpele work factor, gebruikt Argon2id drie verschillende instelbare parameters: de minimale hoeveelheid geheugen (m), het minimale aantal iteraties (t) en de mate van parallellisme (p).
+
+Deze parameters bepalen hoe rekenkundig intensief het is om een wachtwoordhash te berekenen. Een hoger geheugengebruik, een groter aantal iteraties of een hogere mate van parallellisme maakt pogingen tot het kraken van wachtwoorden aanzienlijk trager en kostbaarder voor aanvallers, terwijl het, mits goed afgestemd, nog steeds praktisch blijft voor normale authenticatieverzoeken. De aanbevolen configuraties zijn:
+
+m=47104 (46 MiB), t=1, p=1 (Do not use with Argon2i)  
+m=19456 (19 MiB), t=2, p=1 (Do not use with Argon2i)  
+m=12288 (12 MiB), t=3, p=1  
+m=9216 (9 MiB), t=4, p=1  
+m=7168 (7 MiB), t=5, p=1  
+
+Deze configuraties bieden volgens de richtlijnen een vergelijkbaar verdedigingsniveau. Het belangrijkste verschil tussen deze instellingen zit in de afweging tussen CPU-gebruik en RAM-gebruik.
 
 #### scrypt
 scrypt is een password-based key derivation function die is ontwikkeld door Colin Percival. Hoewel Argon2id over het algemeen wordt gezien als de beste keuze voor password hashing, is scrypt een goed alternatief wanneer Argon2id niet beschikbaar is. Net als Argon2id is scrypt ontworpen om het voor aanvallers moeilijker en duurder te maken om wachtwoorden te brute forcen.
 
 Wat scrypt sterk maakt is dat het niet alleen rekenkracht vraagt, maar ook relatief veel geheugen gebruikt. Dit zorgt ervoor dat aanvallen met gespecialiseerde hardware, zoals krachtige GPU’s, minder efficiënt worden. scrypt maakt hierbij gebruik van drie instelbare parameters: de memory cost parameter (N), de blocksize (r) en de mate van parallellisme (p). Samen bepalen deze instellingen hoeveel geheugen en rekenkracht nodig is om een hash te berekenen. Een hogere configuratie zorgt voor meer weerstand tegen brute force aanvallen, maar vraagt ook meer van de server. De belangrijkste afweging bij scrypt zit daarom tussen RAM-gebruik en parallellisme. Hierdoor is scrypt een sterke keuze wanneer Argon2id niet beschikbaar is, zolang de parameters goed worden afgestemd op het systeem.
+
+#### PBKDF2
+PBKDF2 is een password hashing algoritme dat door NIST wordt aanbevolen en waarvoor ook FIPS-140 gevalideerde implementaties bestaan. Hierdoor is PBKDF2 vooral een logische keuze in systemen waar zulke standaarden verplicht zijn. Hoewel Argon2id en scrypt vaak worden gezien als sterkere moderne keuzes voor password hashing, blijft PBKDF2 relevant in omgevingen waar compatibiliteit met officiële standaarden belangrijk is.
+
+PBKDF2 werkt door een intern hashing algoritme te gebruiken, zoals een HMAC met SHA-1, SHA-256 of SHA-512. Van deze opties wordt HMAC-SHA-256 breed ondersteund en ook door NIST aanbevolen. De sterkte van PBKDF2 hangt grotendeels af van het aantal iteraties dat gebruikt wordt. Hoe hoger het aantal iteraties, hoe meer rekenkracht en tijd nodig is om een hash te berekenen, waardoor brute force aanvallen moeilijker worden. Het aanbevolen aantal iteraties verschilt per gebruikte hashfunctie. Voor PBKDF2-HMAC-SHA1 worden 1.400.000 iteraties aanbevolen, voor PBKDF2-HMAC-SHA256 600.000 iteraties en voor PBKDF2-HMAC-SHA512 220.000 iteraties. Hierdoor kan PBKDF2 nog steeds een veilige keuze zijn, mits het correct wordt geconfigureerd.
 
 #### bcrypt
 Volgens de Password Storage Cheat Sheet zou bcrypt alleen gebruikt moeten worden in oudere systemen waar Argon2id en scrypt niet beschikbaar zijn. bcrypt is dus niet per se slecht, maar wordt tegenwoordig vooral gezien als een legacy oplossing in plaats van de beste moderne keuze. Een belangrijk voordeel van bcrypt is dat het expres traag gemaakt kan worden met een work factor. Hoe hoger deze factor staat, hoe meer rekenkracht het kost om een hash te berekenen en hoe moeilijker het dus wordt om wachtwoorden te brute forcen. De minimale aanbevolen work factor is 10, al hangt de uiteindelijke keuze ook af van hoeveel vertraging de server aankan tijdens het inloggen.
