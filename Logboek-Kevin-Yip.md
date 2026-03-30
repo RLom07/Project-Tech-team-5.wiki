@@ -1,7 +1,7 @@
 # Eigen ontwikkeling
 
 ## Orienteren & Begrijpen
-Ik heb aan deze competentie kunnen werken en verder ontwikkelen door zelfstandig technische analyses uitvoeren. Ik heb gekeken naar welke licenties wij als team kunnen gebruiken voor het project en goed vergeleken met andere mogelijkheden. Voor de API was ik zeer diep ingegaan met wat wij kunnen gebruiken. Hier had ik verschillende API's gevonden en ook echt geexperimenteerd welke daadwerkelijk werkten. Het was een proces van "trial & error" maar ik ben blij dat ik het zelfstandig kon uitvoeren, al was het een heel belangrijk en groot onderdeel sinds het bepalend is wat wij kunnen maken ermee. Bij het ontwerp keek ik ook kritisch naar wat gebruikers van onze applicatie kunnen verwachten, dit en ook vergelijken met andere (mogelijke) concurrenties die bijna dezelfde service bieden. Hier had ik de Job Stories uitgewerkt en het vertaald in concrete User requirements gerangschikt op prioriteit (MSCW).
+Ik heb aan deze competentie kunnen werken en verder ontwikkelen door zelfstandig technische analyses uitvoeren. Ik heb gekeken naar welke licenties wij als team kunnen gebruiken voor het project en goed vergeleken met andere mogelijkheden. Voor de API was ik zeer diep ingegaan met wat wij kunnen gebruiken. Hier had ik verschillende API's gevonden en ook echt geexperimenteerd welke daadwerkelijk werkten. Het was een proces van "trial & error" maar ik ben blij dat ik het zelfstandig kon uitvoeren, al was het een heel belangrijk en groot onderdeel sinds het bepalend is wat wij kunnen maken ermee. _Zie -> Bijdrage aan het project -> Technische Analyse (API) voor de volledige ontwikkeling_. Bij het ontwerp keek ik ook kritisch naar wat gebruikers van onze applicatie kunnen verwachten, dit en ook vergelijken met andere (mogelijke) concurrenties die bijna dezelfde service bieden. Hier had ik de Job Stories uitgewerkt en het vertaald in concrete User requirements gerangschikt op prioriteit (MSCW).
 
 ## Verbeelden & Conceptualiseren
 Met deze competentie had ik met meer plezier mezelf in ontwikkeld. Ik was vooral meer bezig met doen dan denken. Ik werkte gezamenlijk met de team aan de opzet/opmaak/layout van de homepage en stijlblad. Zo heb ik bijvoorbeeld samen met Eliza een Moodboard gemaakt om wat inspiraties te zoeken die de look en feel reflecteert van onze applicatie.
@@ -13,6 +13,9 @@ Ik wilde voor dit project een ontwerp hebben die niet zo zeer snel overeenkomt m
 <img width="1240" height="auto" alt="image" src="https://github.com/user-attachments/assets/c56f11e3-4191-4941-af79-3ecf5a904db8" />
 
 Ook keek ik meer naar de marketing kant van onze applicatie zodat het met meer detail en een "echte" gevoel tot leven kan worden gebracht zoals de social proof en gebruikers reviews. Ik zorgde voor details die meestal over het hoofd wordt gezien maar wel vaak een ontwerp "maakt" of "breekt".
+
+<img width="545" height="auto" alt="image" src="https://github.com/user-attachments/assets/7565d4d7-2a9a-4337-a00b-450a7723e84e" />
+
 
 ## Prototype en Uitwerken
 Voordat wij aan de slag gingen aan het project, hield ik mij vooral zelfstandig bezig met de basis aanleggen voor iedereen. Ik deed dit door het uitwerken van alle mogelijke routes die wij als team kunnen gebruiken (teamverband of individueel) en het maken van de partial templates die iedereen in zijn feature nodig hebben zoals de head, header en footer. Verder deed ik mijn best om correct te werken volgens onze github standaarden en afspraken zoals alle veranderingen/aanpassingen onmiddelijk pushen naar mijn eigen branch voordat de dag eindigd, andere teamleden (zonodig) herinneren om het te doen, en ervoor zorgen dat mijn code altijd netjes en goed genest zijn.
@@ -228,9 +231,6 @@ Voor de afspraken van de samenwerking had ik globale maar ook fundamentele afspr
 
 ## Opzet voor takenverdeling gemaakt
 Sinds het maken van de stijlblad had ik al een algemene idee welke functionaliteiten of schermen naar voren komen. Dit heb ik voor nu allemaal op een rijtje gezet in een aparte wikipage "Takenverdeling". Per taak/component wordt het toegewezen aan een teamlid of zelfs meer indien nodig maar dat laat ik voor nu even leeg sinds we het nog met zijn allen moeten bespreken.
-
-## Stijlblad
-Voordat we aan de slag gingen vonden wij het belangrijk om een stijlblad te maken. Styling is natuurlijk voor dit project niet de prioriteit maar het zorgt wel voor een houvast en richting over hoe onze applicatie eruit gaat zien. Sinds we allemaal met branches werken en consistent willen blijven is het noodzakelijk om ons aan een vaste stijl te houden zoals kleurenpalette, typografie, iconen, knoppen, lettergroottes etc. Hiermee kunnen we ook variabelen opstellen zodat we later die kunnen aanroepen.
 
 ## Homepagina ontwerp
 Samen met Eliza en Ronald hadden wij wat eerste iteraties gemaakt voor de homepagina met betrekking tot visuals, kleurgebruik, buttons, lettertype etc.
