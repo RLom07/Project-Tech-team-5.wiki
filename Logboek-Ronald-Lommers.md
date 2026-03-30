@@ -133,9 +133,15 @@ m=12288 (12 MiB), t=3, p=1
 m=9216 (9 MiB), t=4, p=1
 m=7168 (7 MiB), t=5, p=1
 
+#### scrypt
+scrypt is een password-based key derivation function die is ontwikkeld door Colin Percival. Hoewel Argon2id over het algemeen wordt gezien als de beste keuze voor password hashing, is scrypt een goed alternatief wanneer Argon2id niet beschikbaar is. Net als Argon2id is scrypt ontworpen om het voor aanvallers moeilijker en duurder te maken om wachtwoorden te brute forcen.
+
+Wat scrypt sterk maakt is dat het niet alleen rekenkracht vraagt, maar ook relatief veel geheugen gebruikt. Dit zorgt ervoor dat aanvallen met gespecialiseerde hardware, zoals krachtige GPU’s, minder efficiënt worden. scrypt maakt hierbij gebruik van drie instelbare parameters: de memory cost parameter (N), de blocksize (r) en de mate van parallellisme (p). Samen bepalen deze instellingen hoeveel geheugen en rekenkracht nodig is om een hash te berekenen. Een hogere configuratie zorgt voor meer weerstand tegen brute force aanvallen, maar vraagt ook meer van de server. De belangrijkste afweging bij scrypt zit daarom tussen RAM-gebruik en parallellisme. Hierdoor is scrypt een sterke keuze wanneer Argon2id niet beschikbaar is, zolang de parameters goed worden afgestemd op het systeem.
 
 #### bcrypt
-Volgens de password storage cheat sheet zou Bcrypt alleen als password hashing functie gebruikt moeten worden in oude systemen waar Argon en scrypt niet beschikbaar zijn. 
+Volgens de Password Storage Cheat Sheet zou bcrypt alleen gebruikt moeten worden in oudere systemen waar Argon2id en scrypt niet beschikbaar zijn. bcrypt is dus niet per se slecht, maar wordt tegenwoordig vooral gezien als een legacy oplossing in plaats van de beste moderne keuze. Een belangrijk voordeel van bcrypt is dat het expres traag gemaakt kan worden met een work factor. Hoe hoger deze factor staat, hoe meer rekenkracht het kost om een hash te berekenen en hoe moeilijker het dus wordt om wachtwoorden te brute forcen. De minimale aanbevolen work factor is 10, al hangt de uiteindelijke keuze ook af van hoeveel vertraging de server aankan tijdens het inloggen.
+
+Een nadeel van bcrypt is dat het een maximale inputlengte van 72 bytes heeft voor wachtwoorden. Alles boven die limiet kan in veel implementaties worden afgekapt, wat betekent dat een langer wachtwoord niet altijd volledig wordt meegenomen in de hash. Daarom is het belangrijk om bij bcrypt een maximale wachtwoordlengte af te dwingen. Ook moet er voorzichtig worden omgegaan met het vooraf hashen van wachtwoorden voordat bcrypt wordt toegepast. Hoewel dit soms gedaan wordt om de lengtebeperking op te lossen, kan dit nieuwe beveiligingsproblemen veroorzaken, zoals null byte problemen en password shucking. Daarom is bcrypt een optie, maar vooral als fallback voor systemen waar modernere opties niet beschikbaar zijn.
 
 
 Bronnen: 
