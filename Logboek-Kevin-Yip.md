@@ -379,9 +379,15 @@ Ook is het natuurlijk zo dat de films uit de recentelijk bekeken lijst de laatst
 
 ## Browser inlaad animatie
 
-In mijn vorige project had ik in FED voor mijn eigen website een simpele maar een mooie keyframe animatie toegevoegd. Ik vind het laden van de pagina's nogal "saai" en "flauw", dus ik heb die snippet hergebruikt voor onze applicatie. Zo is er tenminste wat aan details gedacht die de applicatie meer presentatief uit laat zien. 
+In mijn vorige project had ik in FED voor mijn eigen website een simpele maar mooie keyframe animaties toegevoegd. Ik vind het laden van de pagina's en bepaalde elementen nogal "saai" en "flauw", dus ik heb die snippets hergebruikt voor onze applicatie. Zo is er tenminste wat aan details gedacht die de applicatie meer presentatief uit laat zien. 
 
-### Keyframes styling
+### Keyframes styling body
 
 <img width="1798" height="auto" alt="image" src="https://github.com/user-attachments/assets/e2718560-0743-4daf-a315-52d8b56389af" />
+
+### Keyframes styling info pictogrammen
+
+<img width="1798" height="auto" alt="image" src="https://github.com/user-attachments/assets/04cb7ed0-5b8f-4dba-afd0-abe7c61f91e4" />
+
+<img width="2879" height="auto" alt="image" src="https://github.com/user-attachments/assets/4b814596-d780-4793-a596-ec212b35d04d" />
 
