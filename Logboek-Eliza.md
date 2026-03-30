@@ -116,6 +116,7 @@ Voor de laatste competentie heb ik de taak performance op me genomen. Ik zal hie
 
 ### Lighthouse check
 Elke pagina scoort een 76 voor performance
+
 <img width="350" height="auto" alt="performance" src="https://github.com/user-attachments/assets/bce7877e-7db2-45c0-9472-3dec038e6fd3" /> <br>
 <img width="350" height="auto" alt="Screenshot 2026-03-30 at 10 06 07" src="https://github.com/user-attachments/assets/d760f8b7-ef8c-4f13-b3cb-f23e99f69c2d" /> 
 
