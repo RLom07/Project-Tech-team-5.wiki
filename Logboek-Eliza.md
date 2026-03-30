@@ -115,7 +115,7 @@ Ik heb hier wel gelijk veel van geleerd, vooral dat het dus super handig is als 
 Voor de laatste competentie heb ik de taak performance op me genomen. Ik zal hierbij voor de hele website ervoor zorgen dat de pagina optimaal presteerd. Ik gebruik hiervoor Lighthouse in de browser om de performance te controleren en waar de performance omlaag word gehaald. Ik zal sowiezo voor elke img die niet gelijk te zien is een loading lazy geven.
 
 ### Lighthouse check
-Elke pagina scoort een 76 voor performance
+Onze website heeft een performance score van 76, dit is nog wel oke maar kan zeker beter.
 
 <img width="350" height="auto" alt="performance" src="https://github.com/user-attachments/assets/bce7877e-7db2-45c0-9472-3dec038e6fd3" /> <br>
 <img width="350" height="auto" alt="Screenshot 2026-03-30 at 10 06 07" src="https://github.com/user-attachments/assets/d760f8b7-ef8c-4f13-b3cb-f23e99f69c2d" /> 
