@@ -90,7 +90,17 @@ https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/XSS
 
 
 ### Mongodb database commands
+Voor het inloggen, registreren en profiel aanpassen ben ik constant bezig met de MongoDB database. In eerdere projecten heb ik gewerkt met SQL databases maar nog niet eerder met MongoDB. Hierom ben ik een technische analyse gaan doen naar de verschillende commands van MongoDB. Dit zijn mijn bevindingen en waar ik ze voor zal gaan gebruiken:
 
+find: Word gebruikt om een collectie of view te selecteren (Login, Profiel aanpassen)
+insert: Voegt 1 of meerdere documenten toe (Registreren)
+update: Update 1 of meerdere documenten (profiel aanpassen)
+delete: Verwijderd 1 of meerdere documenten (profiel aanpassen)
+
+Ook vond ik een hele lijst met User Management Commands:
+
+createUser: Creeerd een nieuwe gebruiken (Kan niet worden gebruikt omdat deze niet gesuport word voor Flex, Free, M10 clusters)
+dropAllUsersFromDatabase: Verwijderd alle users uit de database (Kan niet worden gebruikt omdat deze niet gesuport word voor Flex en Free clusters)
 
 ## Verbeelden & Conceptualiseren
 
