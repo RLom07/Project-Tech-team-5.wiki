@@ -115,14 +115,17 @@ Ik had een paar eisen opgesteld voordat ik hier aan begon, een soort checklist:
 * Als de gebruiker klikt op de opslaan button blijft die op de detailpagina terwijl de data word opgeslagen. De button veranderd dan naar paars met de tekst "opgeslagen in je watchlist". 
 
 Om dit te realiseren ben ik begonnen met het maken van POST-routes voor zowel de watchlist als favorieten, waarmee de film-ID wordt opgeslagen in MongoDB. Daarna heb ik een controle toegevoegd in de detailpagina om te bepalen of een film al in de watchlist of favorieten staat, zodat de juiste knopstatus word weergegeven. Vervolgens heb ik dit gekoppeld aan de frontend met EJS, waarbij de knoptekst en styling dynamisch veranderen op basis van deze data.
+
 <img width="auto" height="200" alt="server.js check" src="https://github.com/user-attachments/assets/d00aa08a-35cf-4624-88f5-056f1e764645" /> 
 <img width="auto" height="200" alt="html check" src="https://github.com/user-attachments/assets/9867a829-a430-4774-9de0-349a07391ea3" />
 
 
 Daarna heb ik de login-check toegevoegd, zodat gebruikers die niet ingelogd zijn eerst worden doorgestuurd naar het inlogscherm, en daarna weer terugkomen op dezelfde detailpagina. 
+
 <img width="350" height="auto" alt="Screenshot 2026-03-30 at 15 08 47" src="https://github.com/user-attachments/assets/e3489ab9-d804-4887-959f-40e487d387d2" />
 
 ChatGPT gaf aan dat het het beste was om een toggle-systeem te gebruiken om het opslaan en verwijderen te combineren, zodat dezelfde knop zowel kan toevoegen als verwijderen uit de lijst. Ik had eerst alleen een post hiervoor. 
+
 <img width="400" height="auto" alt="post-route watchlist" src="https://github.com/user-attachments/assets/9c95597d-6ff2-4348-905b-77c91ee42ce4" />
 
 
