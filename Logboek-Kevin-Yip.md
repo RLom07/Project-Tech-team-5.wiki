@@ -349,3 +349,39 @@ Met de app.delete sla ik weer de id van de gebruiker en de film op in variabelen
 
 <img width="1085" height="auto" alt="image" src="https://github.com/user-attachments/assets/146c36b2-1ccb-4d2d-9711-67b8fa615fb4" />
 
+## Favorites & Recentelijk bekeken aangepast
+Voorheen had ik het mogelijk gemaakt voor de gebruiker om films uit de recentelijk bekeken lijst te verwijderen, dat is eigenlijk niet logisch. Het is juist de bedoeling dat de gebruiker films uit de Favorieten kunt verwijderen en niet andersom. Dit heb ik aangepast door simpelweg de zelfde stuk code te gebruiken voor de favorieten en de verwijderknop weg te halen van de recentelijk bekeken lijst. 
+
+### Favorieten lijst
+
+<img width="2879" height="auto" alt="image" src="https://github.com/user-attachments/assets/1ee54924-00ec-4878-9fdc-61489c140088" />
+
+### Watchlist
+De Watchlist komt natuurlijk heel erg overeen met de favorietenlijst. Hier heb ik hetzelfde principe toegepast zodat de gebruiker ook hier een film uit de lijst kunt verwijderen.
+
+#### Watchlist in lijstweergave
+
+<img width="2879" height="auto" alt="image" src="https://github.com/user-attachments/assets/1431c79b-b215-426d-b843-6a04d1ff01dc" />
+
+#### Watchlist in rasterweergave
+
+<img width="2879" height="auto" alt="image" src="https://github.com/user-attachments/assets/3671d136-4f11-4156-9209-f1723bd69794" />
+
+
+
+Ook is het natuurlijk zo dat de films uit de recentelijk bekeken lijst de laatste paar bekeken films alleen weergeeft en niet een lange lijst aan alle films die ooit bekeken zijn. Dit heb ik aangepast naar de laatste 6 films met slice en reverse volgorde.
+
+### Recentelijk bekeken forEach in EJS
+
+<img width="1809" height="auto" alt="image" src="https://github.com/user-attachments/assets/d448815e-d7d0-4cea-8110-0434d2a3368b" />
+
+### Recentelijk bekeken lijst
+
+<img width="2879" height="auto" alt="image" src="https://github.com/user-attachments/assets/e4ba9e53-0df3-4f7e-87a8-058ac7d21bca" />
+
+
+
+
+
+
+
