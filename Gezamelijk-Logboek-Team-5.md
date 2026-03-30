@@ -50,7 +50,7 @@ Daarnaast kijken zij vaak samen met vrienden of hun partner, waardoor het kiezen
 5. Inzicht krijgen over een film en waar die te bekijken is
 > Gebruikers willen niet alleen weten welke film ze moeten kijken, maar ook direct inzicht krijgen in relevante informatie zoals de rating, beschrijving, cast, trailer en waar de film te bekijken is. Het is frustrerend om een film te kiezen en vervolgens zelf nog te moeten zoeken naar extra informatie of de juiste streamingdienst. Cinematch biedt al deze informatie overzichtelijk op één plek aan, inclusief waar de film beschikbaar is (bijvoorbeeld Netflix of Prime Video), zodat gebruikers snel en zonder extra moeite een weloverwogen keuze kunnen maken.
 
-6. Het kunnen opslaan en terugvinden van films
+6. Het kunnen opslaan en terugvinden van opgeslaagde films
 > Gebruikers willen films kunnen opslaan die ze interessant vinden, bijvoorbeeld als favoriet of om later te bekijken, zodat ze deze op een later moment makkelijk kunnen terugvinden. Dit voorkomt dat ze opnieuw moeten zoeken en draagt bij aan een persoonlijke ervaring binnen de applicatie. Daarnaast willen gebruikers hun opgeslagen films overzichtelijk kunnen terugzien op hun profielpagina, zodat ze snel toegang hebben tot hun favorieten en hun “later bekijken” lijst.
 ***
 
