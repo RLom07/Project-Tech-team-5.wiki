@@ -154,6 +154,10 @@ Volgens de Password Storage Cheat Sheet zou bcrypt alleen gebruikt moeten worden
 Een nadeel van bcrypt is dat het een maximale inputlengte van 72 bytes heeft voor wachtwoorden. Alles boven die limiet kan in veel implementaties worden afgekapt, wat betekent dat een langer wachtwoord niet altijd volledig wordt meegenomen in de hash. Daarom is het belangrijk om bij bcrypt een maximale wachtwoordlengte af te dwingen. Ook moet er voorzichtig worden omgegaan met het vooraf hashen van wachtwoorden voordat bcrypt wordt toegepast. Hoewel dit soms gedaan wordt om de lengtebeperking op te lossen, kan dit nieuwe beveiligingsproblemen veroorzaken, zoals null byte problemen en password shucking. Daarom is bcrypt een optie, maar vooral als fallback voor systemen waar modernere opties niet beschikbaar zijn.
 
 
+#### Mijn keuze
+Alle stukken geschreven over de verschillende manieren van password hashing kijken ze allemaal 1 kant op, Argon2id. Deze word beschouwd als het meest veilig en heeft ook niet voor niets de Password Hashing Competition gewonnen. Echter, als ik kijk naar Cinematch en groot de kans is dat de website het doelwit zal worden van hackers acht ik de kans vrij klein. Het lijkt mij zeer onwaarschijnlijk dat hackers geintereseerd zouden zijn in smaak van films van gebruikers. Rekening hiermee gehouden valt voor mij de keuze voor dit project op BCRYPT password hashing. Dit bied voor deze case voldoende beveiliging voor het geval waarin de database zou worden gehacked, door de wachtwoorden te versleutelen met BYCRYPT zullen hackers niets kunnen met de wachtwoorden en de tijd en computerkracht dat het voor hackers kost om de wachtwoorden te bruteforcen is het voor hackers niet waard
+
+
 Bronnen: 
 Password Storage - OWASP Cheat Sheet Series. (z.d.). https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html?
 Wikipedia contributors. (2025, 12 augustus). Password hashing competition. Wikipedia. https://en.wikipedia.org/wiki/Password_Hashing_Competition
