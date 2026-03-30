@@ -113,6 +113,18 @@ De specifieke User Management Commands zijn niet bedoelt als vervanging op de Qu
 Bron: 
 Team, M. D. (z.d.). Database commands. Database Manual - MongoDB Docs. https://www.mongodb.com/docs/manual/reference/command/
 
+
+### Password Hashing
+Om ervoor te zorgen dat de data van de gebruikers veilig blijven is het belangrijk dat de wachtwoorden worden versleuteld voordat ze worden opgeslagen in de database. Hierom is het belangrijk om een goedde password hash te kiezen. Eerst wil ik een technische analyse gaan doen naar wat de definitie van een goedde password hash is, daarna zal ik gaan onderzoeken welke het beste is voor ons project. 
+
+#### Wat is een goedde password hash
+Het is belangrijk om wachtwoorden te hashen voor het geval dat je database gebreached word en de data gestolen word (looking at you ODIDO). Door de wachtwoorden de hashen kunnen hackers niet zomaar meteen toegang krijgen tot de accounts van de gebruikers. Wat hackers wel zouden kunnen doen is proberen de hash van de wachtwoorden te brute forcen om zo alsog achter het wachtwoord te komen. Een goedde wachtwoord hash is dan ook een hash doe zo goed mogelijk bestand is tegen het bruteforcen van de wachtwoorden.
+
+#### Salting
+Salting is een unieke en random gegenereerde strng dat word toegevoegd als deel van het hashing process. Aangezien salting uniek is voor elke gebruiker zou een hacker elke hash een voor een moeten kraken in plaats van de hash in een keer te berekenen. Moderne wachtwoord hashing functies als Argon2id, bycrypt en PBKDF2 verplichtte de developer om salt mee te geven. Echter hebben de meeste veelgebruike implementaties en libraries dit automatisch en manages ze salt intern waardoor developers salt generation niet handmatig hoeven te handelen als ze deze libraries goed gebruiken.
+
+Bron: Password Storage - OWASP Cheat Sheet Series. (z.d.). https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html?
+
 ## Verbeelden & Conceptualiseren
 
 ## Prototype en Uitwerken
