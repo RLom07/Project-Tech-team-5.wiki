@@ -101,6 +101,14 @@ Ook vond ik een hele lijst met User Management Commands:
 
 createUser: Creeerd een nieuwe gebruiken (Kan niet worden gebruikt omdat deze niet gesuport word voor Flex, Free, M10 clusters)
 dropAllUsersFromDatabase: Verwijderd alle users uit de database (Kan niet worden gebruikt omdat deze niet gesuport word voor Flex en Free clusters)
+dropUser: Haalt een gebruiker weg (Word niet gesupport voor m10 clusters)
+grantRolesToUser: Geeft een rol met bevoegdheden aan een gebruiker (Kan niet worden gebruikt omdat deze niet gesuport word voor Flex, Free, M10 clusters)
+revokeRolesFromUser: Haalt rol van een gebruiker weg (Kan niet worden gebruikt omdat deze niet gesuport word voor Flex, Free, M10 clusters)
+updateUser: Update de data van een gebruiker (Kan niet worden gebruikt omdat deze niet gesuport word voor Flex, Free, M10 clusters)
+usersInfo: Geeft informatie terug over een specifieke gebruiker (Gelimiteerde support voor gratis en flex clusters)
+
+Hierna was ik beniewd wat nu het verschil is tussen de regulieren commands en de user specifieke commands en waarom ik deze zou gebruiken in plaats van de regulieren. Dit zijn mijn bevindingen:
+De specifieke User Management Commands zijn niet bedoelt als vervanging op de Query and Write Operation Commands wat ik eerder wel dacht. De User Management Commands zijn bedoelt voor het aanmaken van MongoDB users. Een MongoDB database user is bedoeld voor authenticatie en rechten op de database zelf. MongoDB gebruikt daarvoor role-based access control, rollen bepalen welke database resources en operaties een user mag gebruiken. Bijvoorbeeld createUser hoort dus bij beheer en security, niet bij het registreren van bezoekers van de website.
 
 ## Verbeelden & Conceptualiseren
 
