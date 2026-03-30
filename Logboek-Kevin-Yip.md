@@ -1,10 +1,14 @@
 # Eigen ontwikkeling
 
 ## Orienteren & Begrijpen
-Ik heb aan deze competentie kunnen werken en verder ontwikkelen door zelfstandig technische analyses uitvoeren. Ik heb gekeken naar welke licenties wij als team kunnen gebruiken voor het project en goed vergeleken met andere mogelijkheden. Voor de API was ik zeer diep ingegaan met wat wij kunnen gebruiken. Hier had ik verschillende API's gevonden en ook echt geexperimenteerd welke daadwerkelijk werkten. Het was een proces van "trial & error" maar ik ben blij dat ik het zelfstandig kon uitvoeren, al was het een heel belangrijk en groot onderdeel sinds het bepalend is wat wij kunnen maken ermee. Bij het ontwerp keek ik ook kritisch naar wat gebruikers van onze applicatie kunnen verwachten, dit en ook vergelijken met andere (mogelijke) concurrenties die bijna dezelfde service bieden. Hier had ik de Job Stories uitgewerkt en het e vrtaald in concrete User requirements gerangschikt op prioriteit (MSCW).
+Ik heb aan deze competentie kunnen werken en verder ontwikkelen door zelfstandig technische analyses uitvoeren. Ik heb gekeken naar welke licenties wij als team kunnen gebruiken voor het project en goed vergeleken met andere mogelijkheden. Voor de API was ik zeer diep ingegaan met wat wij kunnen gebruiken. Hier had ik verschillende API's gevonden en ook echt geexperimenteerd welke daadwerkelijk werkten. Het was een proces van "trial & error" maar ik ben blij dat ik het zelfstandig kon uitvoeren, al was het een heel belangrijk en groot onderdeel sinds het bepalend is wat wij kunnen maken ermee. Bij het ontwerp keek ik ook kritisch naar wat gebruikers van onze applicatie kunnen verwachten, dit en ook vergelijken met andere (mogelijke) concurrenties die bijna dezelfde service bieden. Hier had ik de Job Stories uitgewerkt en het vertaald in concrete User requirements gerangschikt op prioriteit (MSCW).
 
 ## Verbeelden & Conceptualiseren
-Met deze competentie had ik met meer plezier mezelf in ontwikkeld. Ik was vooral meer bezig met doen dan denken. Ik werkte gezamenlijk met de team aan de opzet/opmaak/layout van de homepage en stijlblad. Ik wilde voor dit project een ontwerp hebben die niet zo zeer snel overeenkomt met andere concurrenties maar iets wat net anders is, dit heb ik toegepast bij het meebedenken van mogelijke kleur combinaties. Bij het ontwerp van de homepage paste ik creatieve design principes toe doormiddel van het gebruik van moderne layout stijlen en elementen die ik vaker voorbij zag komen op soortgelijke websites zoals de assymetrische window stijl voor populaire films:
+Met deze competentie had ik met meer plezier mezelf in ontwikkeld. Ik was vooral meer bezig met doen dan denken. Ik werkte gezamenlijk met de team aan de opzet/opmaak/layout van de homepage en stijlblad. Zo heb ik bijvoorbeeld samen met Eliza een Moodboard gemaakt om wat inspiraties te zoeken die de look en feel reflecteert van onze applicatie.
+
+<img width="882" height="auto" alt="image" src="https://github.com/user-attachments/assets/1891765a-74fa-495d-852c-aa2dfceb635d" />
+
+Ik wilde voor dit project een ontwerp hebben die niet zo zeer snel overeenkomt met andere concurrenties maar iets wat net anders is, dit heb ik toegepast bij het meebedenken van mogelijke kleur combinaties. Bij het ontwerp van de homepage paste ik creatieve design principes toe doormiddel van het gebruik van moderne layout stijlen en elementen die ik vaker voorbij zag komen op soortgelijke websites zoals de assymetrische window stijl voor populaire films:
 
 <img width="1240" height="auto" alt="image" src="https://github.com/user-attachments/assets/c56f11e3-4191-4941-af79-3ecf5a904db8" />
 
@@ -14,7 +18,6 @@ Ook keek ik meer naar de marketing kant van onze applicatie zodat het met meer d
 Voordat wij aan de slag gingen aan het project, hield ik mij vooral zelfstandig bezig met de basis aanleggen voor iedereen. Ik deed dit door het uitwerken van alle mogelijke routes die wij als team kunnen gebruiken (teamverband of individueel) en het maken van de partial templates die iedereen in zijn feature nodig hebben zoals de head, header en footer. Verder deed ik mijn best om correct te werken volgens onze github standaarden en afspraken zoals alle veranderingen/aanpassingen onmiddelijk pushen naar mijn eigen branch voordat de dag eindigd, andere teamleden (zonodig) herinneren om het te doen, en ervoor zorgen dat mijn code altijd netjes en goed genest zijn.
 
 ## Evalueren
-
 
 
 # Bijdrage aan het project
@@ -34,7 +37,6 @@ Ons project staat openbaar maar natuurlijk willen we ook ervoor zorgen dat ons w
 * BSD is meer voor academische projecten die licht zijn, maar sinds we met een API werken kan het zijn dat het niet zo licht is dan verwacht
 * Mozilla Public License gaan we niet egbruiken sinds Chrome de beste browser is en iedereen gebruikt chrome
 * Unlicense gebruiken we niet sinds we geen copyright hebben
-
 
 Maar sinds Github niet de Proprietary licensie heeft heb ik besloten de MIT licensie te gaan kiezen. Op lange termijn is het natuurlijk niet zo gebruikelijk maar voor dit project zal het niet veel uitmaken.
 
@@ -231,7 +233,11 @@ Sinds het maken van de stijlblad had ik al een algemene idee welke functionalite
 Voordat we aan de slag gingen vonden wij het belangrijk om een stijlblad te maken. Styling is natuurlijk voor dit project niet de prioriteit maar het zorgt wel voor een houvast en richting over hoe onze applicatie eruit gaat zien. Sinds we allemaal met branches werken en consistent willen blijven is het noodzakelijk om ons aan een vaste stijl te houden zoals kleurenpalette, typografie, iconen, knoppen, lettergroottes etc. Hiermee kunnen we ook variabelen opstellen zodat we later die kunnen aanroepen.
 
 ## Homepagina ontwerp
-Voor de ontwerp van de homepagina had ik geholpen met het ontwerpen van de secties voor uitgelichte/populaire films, social proof en Tripadvisor reviews.
+Samen met Eliza en Ronald hadden wij wat eerste iteraties gemaakt voor de homepagina met betrekking tot visuals, kleurgebruik, buttons, lettertype etc.
+
+<img width="1256" height="auto" alt="image" src="https://github.com/user-attachments/assets/0bbe422e-31bc-413c-9fae-c4a5dda8ffb6" />
+
+Na de laatste iteratie gingen Eliza en ik verder met het aanvullen van de Homepagina, dit wordt het fundament voor de rest van de applicatie m.b.t. de overall look en feel. Voor de aanvulling van de Homepagina had ik de secties voor uitgelichte/populaire films, social proof en Tripadvisor reviews ontworpen voor een moderne sfeer. Dit had ik in 1 iteratie gemaakt en vond verder zelf dat het best wel goed genoeg is om van daaruit verder te gaan.  
 
 <img width="auto" height="1279" alt="image" src="https://github.com/user-attachments/assets/2c28b5af-3ab9-4e00-978a-c3cdbe4d64bd" />
 
