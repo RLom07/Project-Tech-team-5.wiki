@@ -136,15 +136,25 @@ Om de download tijd van de ingeladen img te verminderen zet ik ze dus over naar 
 
 Ik kwam erachter dat we best veel png's hebben met transparante achtergrond, dit werkt niet voor AVIF, dus deze vallen af. Hierdoor had ik eigenlijk nog maar iets van 4 img die ik kon converten. Tijdens dit proces kwam ik erachter dat de grote boosdoener vooral de achtergrond png is die word ingeladen op de website. Zodra ik deze had veranderd naar AVIF ging de performance score van 76 naar 90. dit is een heel groot verschil.
 
-Ik zal de achtergrond video bij de hero op de index ook compressen. Op dit moment is die 30,4 MB, dit kan kleiner. Ik zal eerst de video resolutie en framrate verlagen en dan omzetten naar een webM. Ik heb dit gedaan met een extensie genaamd Handbrake. Ik heb hier de framrate verlaagd vna 64FPS naar 30FPS en nog een paar andere dingen. Hierdoor heb ik de video kunnen verkleinen naar 3,1 MB, zonder de kwaliteit veel slechter te maken.
-
-<img width="350" height="auto" alt="Handbrake" src="https://github.com/user-attachments/assets/baf1a3f4-d86e-4ea7-a762-81ecd0132029" />
-
 
 Als volgende zal ik de img's die groter zijn dan ze hoeven te zijn kleiner maken, dit doe ik door ze te compressen in Photoshop
 
 De icoontjes voor social media waren eerst 512px, terwijl ze op de website maar als 28px worden ingeladen. Ik heb ze in Photoshop zoveel mogelijk verkleind, maar niet teveel want anders werd het te pixelig. Daarna heb ik er een AVIF van gemaakt.
 <img width="350" height="auto" alt="Screenshot 2026-03-30 at 12 07 36" src="https://github.com/user-attachments/assets/d030646d-e6b4-4ea8-9357-c6ae7b093a0c" />
+
+Dit heb ik ook gedaan met de ingeladen API img's voor de films. In de img src heb ik dit aangepast door de width, die eerst op w750 stond, te veranderen naar w300.
+
+<img width="350" height="auto" alt="Screenshot 2026-03-30 at 13 00 24" src="https://github.com/user-attachments/assets/8521d4df-d7e9-4d68-b66c-d41122530727" />
+
+
+Ik zal de achtergrond video bij de hero op de index ook compressen. Op dit moment is die 30,4 MB, dit kan kleiner. Ik zal eerst de video resolutie en framrate verlagen en dan omzetten naar een webM. Ik heb dit gedaan met een extensie genaamd Handbrake. Ik heb hier de framrate verlaagd vna 64FPS naar 30FPS en nog een paar andere dingen. Hierdoor heb ik de video kunnen verkleinen naar 3,1 MB, zonder de kwaliteit veel slechter te maken.
+
+<img width="350" height="auto" alt="Handbrake" src="https://github.com/user-attachments/assets/baf1a3f4-d86e-4ea7-a762-81ecd0132029" />
+
+Al deze stappen zorgde er al voor dat we van een performance van 76 uiteindelijk zijn beland op een performance van 100!
+<img width="399" height="611" alt="performance 100" src="https://github.com/user-attachments/assets/9b536725-e5a4-4f96-9b37-6590f51cb618" />
+
+
 
 
 ## Feedback competenties
