@@ -136,6 +136,13 @@ Om de download tijd van de ingeladen img te verminderen zet ik ze dus over naar 
 
 Ik kwam erachter dat we best veel png's hebben met transparante achtergrond, dit werkt niet voor AVIF, dus deze vallen af. Hierdoor had ik eigenlijk nog maar iets van 4 img die ik kon converten. Tijdens dit proces kwam ik erachter dat de grote boosdoener vooral de achtergrond png is die word ingeladen op de website. Zodra ik deze had veranderd naar AVIF ging de performance score van 76 naar 90. dit is een heel groot verschil.
 
+
+Als volgende zal ik de img's die groter zijn dan ze hoeven te zijn kleiner maken, dit doe ik door ze te compressen in Photoshop
+
+De icoontjes voor social media waren eerst 512px, terwijl ze op de website maar als 28px worden ingeladen. Ik heb ze in Photoshop zoveel mogelijk verkleind, maar niet teveel want anders werd het te pixelig. Daarna heb ik er een AVIF van gemaakt.
+<img width="350" height="auto" alt="Screenshot 2026-03-30 at 12 07 36" src="https://github.com/user-attachments/assets/d030646d-e6b4-4ea8-9357-c6ae7b093a0c" />
+
+
 ## Feedback competenties
 Om mijn proces en individuele gedeelte te verbeteren heb ik de volgende feedback ontvangen
 * Gebruikersbelangen onderbouwen
