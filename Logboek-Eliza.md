@@ -76,7 +76,7 @@ De populariteit van de film berekend de API zelf. Ik gebruik hiervoor in de serv
 <img width="683" height="211" alt="Screenshot 2026-03-17 at 12 27 29" src="https://github.com/user-attachments/assets/8f5c2d2f-a207-4e8f-9d77-5b42d366ac66" />
 
 ## detailpagina
-Omdat ik nu al klaar ben heb ik een nieuwe taak op mij genomen. Ik zal nu ook de detailpagina van de film maken, in ieder geval de front-end. De back-end is een stuk meer werk, dus daar moeten wij nog even kijken of we dat kunnen verdelen of dat ik dit zelf af kan maken.
+Omdat ik nu al klaar ben met de index pagina heb ik een nieuwe taak op mij genomen. Ik zal nu ook de detailpagina van de film maken, in ieder geval de front-end. De back-end is een stuk meer werk, dus daar moeten wij nog even kijken of we dat kunnen verdelen of dat ik dit zelf af kan maken.
 
 Voor de film detail pagina moet de data van de gekozen film opgehaald worden, deze data bestaat uit de filmposter, titel, releasedate,duur van de film, genre en beschrijving van de film
 Daarnaast laat de detail pagina de rating en populariteit, en de cast zien.
