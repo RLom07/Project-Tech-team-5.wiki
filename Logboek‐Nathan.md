@@ -84,5 +84,5 @@ Ik heb vandaag onderzoek gedaan naar wat de meest logische manier is om een revi
 <img width="50%" height="auto" alt="Scherm­afbeelding 2026-03-27 om 18 00 51" src="https://github.com/user-attachments/assets/a8ba3ee8-636b-4d37-9d61-4e02efca34df" />
 
 
-
+## User Interface Principes
 
