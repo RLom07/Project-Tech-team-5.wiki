@@ -78,10 +78,10 @@ Verder wil ik nog proberen om de trailer van de film erin te laden zodat de gebr
 **API code in server.js**<br>
 <img width="783" height="454" alt="detail pagina server.js" src="https://github.com/user-attachments/assets/4e61a522-b8f5-4f18-93d0-34e36b63e234" />
 
-**Klein conflict**
+**Klein conflict**<br>
 We hadden na het mergen en pullen van onze branches een conflict waarbij een deel van onze groep niet meer de pagina op de browser kon openen. We wisten niet zo goed wat het probleem was. We dachten een probleem met het ophalen van de CSS. Ronald is gelijk in actie gekomen om het probleem op te zoeken, ondertussen konden we niet aan de slag totdat het opgelost was. Uiteindelijk bleek het een heel klein simpel foutje te zijn in de CSS, namelijk een open bracket. Makkelijk opgelost!
 
-**Film providers inladen**
+**Film providers inladen**<br>
 Op dit moment ben ik bezig met de back-end code te maken voor de providers die de film beheert. Dit is een veel grotere taak dan ik dacht. Er zitten namelijk providers tussen die niet zo boeiend zijn zoals de provider meJane. Die wil ik eigenlijk wegfilteren uit de lijst. Daarnaast worden providers dubbel getoont als ze zowel als huur al koop de film aanbieden, deze wil ik ook samenvoegen tot 1. Verder wil ik eigenlijk ook dat sommige platforms prioriteit krijgen zoals Netflix, dat de meeste gebruikers hebben. Dit is een flink stuk code dat ik niet zelf kan schrijven dus voor dit schakel ik de hukp van Chatgpt in om het werkend te krijgen zoals ik wil.
 Dankzij ChatGPT had ik een werkende code die precies deed wat ik wou:
 <img width="auto" height="350" alt="Screenshot 2026-03-26 at 11 08 21" src="https://github.com/user-attachments/assets/53214fee-c355-4875-888d-055f53a7475a" />
@@ -94,12 +94,12 @@ Maar ik kwam erachter dat ik eigenlijk helemaal niks snap van deze code begrijp 
 In plaats van providers te combineren en uitgebreid te filteren, haal ik nu simpelweg alle providers op, geef ik prioriteit aan een aantal belangrijke streamingdiensten en toon ik de eerste drie resultaten.
 ChatGPT heeft mij zeker ook geholpen met deze code, maar ik snap nu wel hoe het werkt en wat er gedaan word. 
 
-**Grote merge conflict**
+**Grote merge conflict**<br>
 Er was wat misgegaan tijdens het mergen, waardoor mijn code verdwenen was en ook andere delen van de code miste. Dit was even schrikken, maar gelukkig had ik een screenshot van mijn code in mijn wiki staan waardoor ik die weer makkelijk terug in de server.js kon zetten. Helaas miste er nogsteeds kleine stukjes code zoals "const session = require('express-session');" die allemaal wel heel belangrijk zijn om alles geod te laten werken. Dit maakte het weer lastig om dat allemaal terug te zetten. Uiteindelijk heb ik mijn code en Kevin's code in ChatGPT gegooit en gevraagd wat ik allemaal miste wat hij wel had. Dit werkte uiteindelijk goed waardoor de code weer hersteld was.
 
 Ik heb hier wel gelijk veel van geleerd, vooral dat het dus super handig is als je je wiki van het begin bijhoud. Anders was het wat moeilijker om die code terug te vinden.
 
-**favorieten en watchlist**
+**favorieten en watchlist**<br>
 De volgende stap is om de detailpagina te verbinden met de profielpagina. Deze connectie word gelegd door de favorieten knop, de watchtlist knop en de recent bekeken knop. Deze moeten, als je erop klikt, data doorsturen naar MongoDB dat de gebruiker de film heeft opgeslagen, daarna moet deze te zien zijn op de profielpagina.
 
 Ik had een paar eisen opgesteld voordat ik hier aan begon, een soort checklist:
@@ -135,7 +135,7 @@ Volledige stukje code:
 ### Responsiveness
 Voor de laatste competentie heb ik de taak performance op me genomen. Ik zal hierbij voor de hele website ervoor zorgen dat de pagina optimaal presteerd. Ik gebruik hiervoor Lighthouse in de browser om de performance te controleren en waar de performance omlaag word gehaald. Ik zal sowiezo voor elke img die niet gelijk te zien is een loading lazy geven.
 
-**Lighthouse check**
+**Lighthouse check**<br>
 Onze website heeft een performance score van 76, dit is nog wel oke maar kan zeker beter.
 
 <img width="350" height="auto" alt="performance" src="https://github.com/user-attachments/assets/bce7877e-7db2-45c0-9472-3dec038e6fd3" /> <br>
