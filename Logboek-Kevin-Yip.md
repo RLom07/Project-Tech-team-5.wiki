@@ -1,31 +1,9 @@
 # Eigen ontwikkeling
 
 ## Orienteren & Begrijpen
-Ik heb aan deze competentie kunnen werken en verder ontwikkelen door zelfstandig technische analyses uitvoeren. Ik heb gekeken naar welke licenties wij als team kunnen gebruiken voor het project en goed vergeleken met andere mogelijkheden. Voor de API was ik zeer diep ingegaan met wat wij kunnen gebruiken. Hier had ik verschillende API's gevonden en ook echt geexperimenteerd welke daadwerkelijk werkten. Het was een proces van "trial & error" maar ik ben blij dat ik het zelfstandig kon uitvoeren, al was het een heel belangrijk en groot onderdeel sinds het bepalend is wat wij kunnen maken ermee. _Zie -> Bijdrage aan het project -> Technische Analyse (API) voor de volledige ontwikkeling_. Bij het ontwerp keek ik ook kritisch naar wat gebruikers van onze applicatie kunnen verwachten, dit en ook vergelijken met andere (mogelijke) concurrenties die bijna dezelfde service bieden. Hier had ik de Job Stories uitgewerkt en het vertaald in concrete User requirements gerangschikt op prioriteit (MSCW).
+Ik heb aan deze competentie kunnen werken en verder ontwikkelen door zelfstandig technische analyses uitvoeren. 
 
-## Verbeelden & Conceptualiseren
-Met deze competentie had ik met meer plezier mezelf in ontwikkeld. Ik was vooral meer bezig met doen dan denken. Ik werkte gezamenlijk met de team aan de opzet/opmaak/layout van de homepage en stijlblad. Zo heb ik bijvoorbeeld samen met Eliza een Moodboard gemaakt om wat inspiraties te zoeken die de look en feel reflecteert van onze applicatie.
-
-<img width="882" height="auto" alt="image" src="https://github.com/user-attachments/assets/1891765a-74fa-495d-852c-aa2dfceb635d" />
-
-Ik wilde voor dit project een ontwerp hebben die niet zo zeer snel overeenkomt met andere concurrenties maar iets wat net anders is, dit heb ik toegepast bij het meebedenken van mogelijke kleur combinaties. Bij het ontwerp van de homepage paste ik creatieve design principes toe doormiddel van het gebruik van moderne layout stijlen en elementen die ik vaker voorbij zag komen op soortgelijke websites zoals de assymetrische window stijl voor populaire films:
-
-<img width="1240" height="auto" alt="image" src="https://github.com/user-attachments/assets/c56f11e3-4191-4941-af79-3ecf5a904db8" />
-
-Ook keek ik meer naar de marketing kant van onze applicatie zodat het met meer detail en een "echte" gevoel tot leven kan worden gebracht zoals de social proof en gebruikers reviews. Ik zorgde voor details die meestal over het hoofd wordt gezien maar wel vaak een ontwerp "maakt" of "breekt".
-
-<img width="545" height="auto" alt="image" src="https://github.com/user-attachments/assets/7565d4d7-2a9a-4337-a00b-450a7723e84e" />
-
-
-## Prototype en Uitwerken
-Voordat wij aan de slag gingen aan het project, hield ik mij vooral zelfstandig bezig met de basis aanleggen voor iedereen. Ik deed dit door het uitwerken van alle mogelijke routes die wij als team kunnen gebruiken (teamverband of individueel) en het maken van de partial templates die iedereen in zijn feature nodig hebben zoals de head, header en footer. Verder deed ik mijn best om correct te werken volgens onze github standaarden en afspraken zoals alle veranderingen/aanpassingen onmiddelijk pushen naar mijn eigen branch voordat de dag eindigd, andere teamleden (zonodig) herinneren om het te doen, en ervoor zorgen dat mijn code altijd netjes en goed genest zijn.
-
-## Evalueren
-
-
-# Bijdrage aan het project
-
-## Technische Analyse (License)
+### Technische Analyse (License)
 Voor de License keek ik welke wij kunnen gebruiken voor ons project en wat ook relevant is. Non-software licensies sluit ik meteen buiten.
 
 <img width="2840" height="auto" alt="image" src="https://github.com/user-attachments/assets/2b3b7a10-b5d4-4b9a-95b4-e5f9a3e313a1" />
@@ -43,8 +21,7 @@ Ons project staat openbaar maar natuurlijk willen we ook ervoor zorgen dat ons w
 
 Maar sinds Github niet de Proprietary licensie heeft heb ik besloten de MIT licensie te gaan kiezen. Op lange termijn is het natuurlijk niet zo gebruikelijk maar voor dit project zal het niet veel uitmaken.
 
-
-## Technische Analyse (API)
+### Technische Analyse (API)
 Voor de API moest ik eerst kijken welke API het meest geschikt is. Eerst moet ik vaststellen wat we nodig hebben voor onze matchingwebsite:
 
 * Filmtitels
@@ -67,7 +44,6 @@ IMDB heeft zelf geen gratis API die gebruikt kan worden mits alleen voor downloa
 OMD API is de beste gratis IMD gebaseerde API die gebruikt wordt. Het gebruikt gratis API keys, gebruikt IMDB ID's, en is heel populair voor film applicaties. het heeft een gratis tier die je kunt gebruiken en het kan 1000 requests max per dag handelen. voor dit project zal dit meer dan genoeg zijn. Het heeft wel een API key nodig die je kunt aanvragen met een formulier.
 
 <img width="2841" height="auto" alt="image" src="https://github.com/user-attachments/assets/c473447c-143c-4d9b-91ee-08f0e00e9e41" />
-
 
 Met IMDN API via Apify kan je bij de IMDB terecht doormiddel van een API service, je krijgt dan wel alleen maandelijkse kosten van $5 aan credits.
 
@@ -132,6 +108,121 @@ Met behulp van de async function heb ik een fetchData functie aangemaakt en een 
 Na de console.log zie ik een hele lijst aan populaire movies met daarin alle data die meeegegeven wordt bij elke film. De API werkt!
 
 <img width="1924" height="auto" alt="image" src="https://github.com/user-attachments/assets/2dec1c9b-b48d-4c19-b6dc-43ee0970a66e" />
+
+Bij het ontwerp keek ik ook kritisch naar wat gebruikers van onze applicatie kunnen verwachten, dit en ook vergelijken met andere (mogelijke) concurrenties die bijna dezelfde service bieden. Hier had ik de Job Stories uitgewerkt en het vertaald in concrete User requirements gerangschikt op prioriteit (MSCW).
+
+## Verbeelden & Conceptualiseren
+Met deze competentie had ik met meer plezier mezelf in ontwikkeld. 
+
+### Moodboard
+Ik werkte gezamenlijk met de team aan de opzet/opmaak/layout van de homepage en stijlblad. Zo heb ik bijvoorbeeld samen met Eliza een Moodboard gemaakt om wat inspiraties te zoeken die de look en feel reflecteert van onze applicatie.
+
+<img width="882" height="auto" alt="image" src="https://github.com/user-attachments/assets/1891765a-74fa-495d-852c-aa2dfceb635d" />
+
+### Homepagina ontwerp
+Samen met Eliza en Ronald hadden wij wat eerste iteraties gemaakt voor de homepagina met betrekking tot visuals, kleurgebruik, buttons, lettertype etc.
+
+<img width="1256" height="auto" alt="image" src="https://github.com/user-attachments/assets/0bbe422e-31bc-413c-9fae-c4a5dda8ffb6" />
+
+Na de laatste iteratie gingen Eliza en ik verder met het aanvullen van de Homepagina, dit wordt het fundament voor de rest van de applicatie m.b.t. de overall look en feel. Voor de aanvulling van de Homepagina had ik de secties voor uitgelichte/populaire films, social proof en Tripadvisor reviews ontworpen voor een moderne sfeer. Dit had ik in 1 iteratie gemaakt en vond verder zelf dat het best wel goed genoeg is om van daaruit verder te gaan.  
+
+<img width="auto" height="1279" alt="image" src="https://github.com/user-attachments/assets/2c28b5af-3ab9-4e00-978a-c3cdbe4d64bd" />
+
+## Prototype en Uitwerken
+Voordat wij aan de slag gingen aan het project, hield ik mij vooral zelfstandig bezig met de basis aanleggen voor iedereen. 
+
+### Templates
+Om individueel goed van start te gaan heb ik ook de partial templates aangemaakt en gestijld die vervolgens in elke pagina mee gerendered wordt zoals de head, header en footer.
+
+#### Templates in de folder
+<img width="585" height="auto" alt="image" src="https://github.com/user-attachments/assets/cbb34525-7d0b-48d7-aa8f-4a0d737845f6" />
+
+#### Navigatie
+
+<img width="2879" height="auto" alt="image" src="https://github.com/user-attachments/assets/3acf0680-db0c-470e-a2f4-04a931b18b82" />
+
+#### Footer
+
+<img width="2879" height="auto" alt="image" src="https://github.com/user-attachments/assets/168397b6-d303-4fba-aa94-00e24718a178" />
+
+### Custom properties
+Voor de styling is het meer gebruikelijk als we variabelen kunnen hergebruiken, dit heb ik in de root van de stylesheet bovenaan gedeclareerd:
+
+<img width="1035" height="auto" alt="image" src="https://github.com/user-attachments/assets/9d0d3a11-3e61-41ed-8c0a-7f0d5777f1a9" />
+
+### Profielpagina
+Als ontwerp voor de profielpagina had ik gedacht aan een simpele en overzichtelijke opmaak met grote cards van de films/series. Gebruikers moeten in 1 oogopslag alle films kunnen bekijken die hij/zij aan de recently watched en watchlist heeft toegevoegd. Ik heb het ontwerp in 1 iteratie gedaan sinds het niet veel iteraties vereist om een simpele pagina te ontwerpen. 
+
+<img width="1512" height="auto" alt="Profielpagina" src="https://github.com/user-attachments/assets/8ccc4261-279d-4fde-a88b-e07375a8a933" />
+
+Voor de Recently Watched sectie ga ik het in een carousel verwerken. De Recently watched sectie is een array in elke gebruiker, de array is gevuld met de ID van de film vanuit de API, en in de API staat de titel en afbeelding van de film/serie. Dit is ook hetzelfde als de Favorites sectie.
+
+<img width="1695" height="auto" alt="image" src="https://github.com/user-attachments/assets/086cf733-a19f-4257-8f2e-e48521e50c22" />
+
+Voor de Watchlist ga ik het iets anders aanpakken, doormiddel van de template ListJS. Deze sectie lijkt erg op de carousel alleen is het te weergeven in een lijst of rasterweergave met een zoek en sorteerfunctie. Hierin heb ik dan ook wat frontend verwerkt. De lijstweergave weergeeft de afbeelding, titel en beschrijving, en rasterweergave alleen de afbeelding en titel.
+
+#### Lijstweergave
+
+<img width="1618" height="auto" alt="image" src="https://github.com/user-attachments/assets/8b55f954-d9aa-4776-b183-f831349a8f1c" />
+
+#### Rasterweergave
+
+<img width="1726" height="auto" alt="image" src="https://github.com/user-attachments/assets/15757347-db4f-4d28-9e7f-76fec430efa4" />
+
+### Verwijderen uit de lijst
+Naast een lijst weergeven van films die recentelijk bekeken zijn wil ik het ook mogelijk maken voor de gebruiker om ze weer uit de lijst te verwijderen. Ik wrap the afbeeldingen in een div want ik ga een knop rechtsbovenin zetten die de gebruiker kan klikken om het te kunnen verwijderen. (Ik voeg ook handmatig wat films toe om de lijst wat groter te maken, zo hebben we wat om mee te werken)
+
+<img width="1045" height="auto" alt="image" src="https://github.com/user-attachments/assets/cc55a002-3957-40b8-bf92-a29a313d41a5" />
+
+<img width="1916" height="auto" alt="image" src="https://github.com/user-attachments/assets/3ecd2873-cf7b-40f2-b171-4acd4d7c59f5" />
+
+Voor de styling heb ik het met de huisstijl kleur toegepast met een hover effect.
+
+<img width="1047" height="auto" alt="image" src="https://github.com/user-attachments/assets/70248aee-e6d2-45c1-b70c-9a060ec82b0b" />
+
+<img width="1915" height="auto" alt="image" src="https://github.com/user-attachments/assets/15403afa-ee91-46dd-98e8-9dde6964caf3" />
+
+In de view zet ik in de script onderaan de frontend javascript, dit handelt de pop-up melding die tevoorschijn komt zodat de gebruiker nooit "per ongeluk" een film zomaar uit de lijst kan verwijderen. De buttons worden opgeslagen in een variabel en sinds het knoppen zijn die constant herhalen heb ik het in een foreach gedaan. De id van de film waarop de knop zich bevindt wordt daarop opgeslagen. Als je erop klikt komt er een melding, wanneer je ja klikt wordt een await fetch uitgevoerd van de recentlyWatched met de id van de film met de method DELETE. Dit wordt in de backend nog uitgevoerd. Als het is gelukt wordt het met frontend uit de lijst gehaald met een animatie maar pas echt gereflecteerd als de gebruiker de browser herlaadt. 
+
+<img width="1026" height="auto" alt="image" src="https://github.com/user-attachments/assets/b25a6e32-e6ed-43d5-8ca2-33054489be1d" />
+
+Met de app.delete sla ik weer de id van de gebruiker en de film op in variabelen. Met updateOne pak ik van de huidige gebruiker (id van de gebruiker) en "pull" ik de huidige film (movie id) van de recentlyWatched array. Om te checken of er documents zijn gewijigd is er een if statement toegevoegd om met frontend aan de gebruiker te laten weten dat er iets is verwijderd. Maar sinds ik met frontend javascript al het hebt geanimeerd is dit denk ik al gemaskeerd. 
+
+<img width="1085" height="auto" alt="image" src="https://github.com/user-attachments/assets/146c36b2-1ccb-4d2d-9711-67b8fa615fb4" />
+
+### Favorites & Recentelijk bekeken aangepast
+Voorheen had ik het mogelijk gemaakt voor de gebruiker om films uit de recentelijk bekeken lijst te verwijderen, dat is eigenlijk niet logisch. Het is juist de bedoeling dat de gebruiker films uit de Favorieten kunt verwijderen en niet andersom. Dit heb ik aangepast door simpelweg de zelfde stuk code te gebruiken voor de favorieten en de verwijderknop weg te halen van de recentelijk bekeken lijst. 
+
+#### Favorieten lijst
+
+<img width="2879" height="auto" alt="image" src="https://github.com/user-attachments/assets/1ee54924-00ec-4878-9fdc-61489c140088" />
+
+#### Watchlist
+De Watchlist komt natuurlijk heel erg overeen met de favorietenlijst. Hier heb ik hetzelfde principe toegepast zodat de gebruiker ook hier een film uit de lijst kunt verwijderen.
+
+##### Watchlist in lijstweergave
+
+<img width="2878" height="auto" alt="image" src="https://github.com/user-attachments/assets/15e8df58-96a9-4096-b351-01fe870d2d2e" />
+
+##### Watchlist in rasterweergave
+
+<img width="2879" height="auto" alt="image" src="https://github.com/user-attachments/assets/3671d136-4f11-4156-9209-f1723bd69794" />
+
+Ook is het natuurlijk zo dat de films uit de recentelijk bekeken lijst de laatste paar bekeken films alleen weergeeft en niet een lange lijst aan alle films die ooit bekeken zijn. Dit heb ik aangepast naar de laatste 6 films met slice en reverse volgorde.
+
+#### Recentelijk bekeken forEach in EJS
+
+<img width="1809" height="auto" alt="image" src="https://github.com/user-attachments/assets/d448815e-d7d0-4cea-8110-0434d2a3368b" />
+
+#### Recentelijk bekeken lijst
+
+<img width="2879" height="auto" alt="image" src="https://github.com/user-attachments/assets/e4ba9e53-0df3-4f7e-87a8-058ac7d21bca" />
+
+
+## Evalueren
+Beginaand het project had ik vrij weinig motivatie omdat dit profileringsproject mijn laatste keuze was. Ik begrijp het vak maar ik doe dit niet graag en ik ben ook niet heel handig met coderen (vooral backend). Maar door de weken heen had ik doorgezet en enthiusiast meegedaan ondanks hoe erg ik er tegenop keek. Ik was erg verward op bepaalde momenten hoe ik backend logica kon schrijven, al was er veel lesmateriaal uitgereikt voor ons om te bestuderen. Maar gelukkig met wat lokale (docenten), externe (internet) hulp en zelfstudie had ik ervoor gezorgd dat ik mijn features met weinig problemen kon maken. Ik ben voornamelijk trots op de watchlist. Het was een gelijke combinatie van kennis aantoning tussen frontend en backend. Met frontend had ik met listJS heel mooi de lijstweergaves gemaakt, ervoor gezorgd dat je kan zoeken en sorteren. En met backend had ik ervoor gezorgd dat de lijst natuurlijk wordt weergeven maar ook dat je direct een film kan verwijderen uit de lijst (en database) die met frontend feedback gelijk aan de gebruiker laat zien dat het uit de lijst "verdwijnt". Er zijn geen geen onderdelen waarvan ik denk "het hoort er iets anders uit te zien" of "het hoorde er zo uit te zien maar het lukte niet". Ik ben nogal houvast als het om een ontwerp/layout/idee gaat. Er wordt met aandacht in het begin eraan besteedt en verder met doorzettingsvermogen zo veel mogelijk ervoor gezorgd dat het eindproduct op het ontwerp lijkt.  
+
+# Bijdrage aan het project
 
 ## Coding standards, Linters
 Na het configureren van de eslint bestand zie ik dat er een heleboel dingen missen zoals de "rules".
@@ -232,15 +323,6 @@ Voor de afspraken van de samenwerking had ik globale maar ook fundamentele afspr
 ## Opzet voor takenverdeling gemaakt
 Sinds het maken van de stijlblad had ik al een algemene idee welke functionaliteiten of schermen naar voren komen. Dit heb ik voor nu allemaal op een rijtje gezet in een aparte wikipage "Takenverdeling". Per taak/component wordt het toegewezen aan een teamlid of zelfs meer indien nodig maar dat laat ik voor nu even leeg sinds we het nog met zijn allen moeten bespreken.
 
-## Homepagina ontwerp
-Samen met Eliza en Ronald hadden wij wat eerste iteraties gemaakt voor de homepagina met betrekking tot visuals, kleurgebruik, buttons, lettertype etc.
-
-<img width="1256" height="auto" alt="image" src="https://github.com/user-attachments/assets/0bbe422e-31bc-413c-9fae-c4a5dda8ffb6" />
-
-Na de laatste iteratie gingen Eliza en ik verder met het aanvullen van de Homepagina, dit wordt het fundament voor de rest van de applicatie m.b.t. de overall look en feel. Voor de aanvulling van de Homepagina had ik de secties voor uitgelichte/populaire films, social proof en Tripadvisor reviews ontworpen voor een moderne sfeer. Dit had ik in 1 iteratie gemaakt en vond verder zelf dat het best wel goed genoeg is om van daaruit verder te gaan.  
-
-<img width="auto" height="1279" alt="image" src="https://github.com/user-attachments/assets/2c28b5af-3ab9-4e00-978a-c3cdbe4d64bd" />
-
 ## Coding standards
 Ik heb voor de coding standards een korte lijst aan rules opgezet die we zullen volgen:
 
@@ -250,44 +332,6 @@ Ik heb voor de coding standards een korte lijst aan rules opgezet die we zullen 
 
 ## Routes
 Voor alle features heb ik de mogelijke routes opgesteld (zie "Routes")
-
-## Custom properties
-Voor de styling is het meer gebruikelijk als we variabelen kunnen hergebruiken, dit heb ik in de root van de stylesheet bovenaan gedeclareerd:
-
-<img width="1035" height="auto" alt="image" src="https://github.com/user-attachments/assets/9d0d3a11-3e61-41ed-8c0a-7f0d5777f1a9" />
-
-## Templates
-Om individueel goed van start te gaan heb ik ook de partial templates aangemaakt en gestijld die vervolgens in elke pagina mee gerendered wordt zoals de head, header en footer.
-
-### Templates in de folder
-<img width="585" height="auto" alt="image" src="https://github.com/user-attachments/assets/cbb34525-7d0b-48d7-aa8f-4a0d737845f6" />
-
-### Navigatie
-
-<img width="2879" height="auto" alt="image" src="https://github.com/user-attachments/assets/3acf0680-db0c-470e-a2f4-04a931b18b82" />
-
-### Footer
-
-<img width="2879" height="auto" alt="image" src="https://github.com/user-attachments/assets/168397b6-d303-4fba-aa94-00e24718a178" />
-
-## Profielpagina
-Als ontwerp voor de profielpagina had ik gedacht aan een simpele en overzichtelijke opmaak met grote cards van de films/series. Gebruikers moeten in 1 oogopslag alle films kunnen bekijken die hij/zij aan de recently watched en watchlist heeft toegevoegd. Ik heb het ontwerp in 1 iteratie gedaan sinds het niet veel iteraties vereist om een simpele pagina te ontwerpen. 
-
-<img width="1512" height="auto" alt="Profielpagina" src="https://github.com/user-attachments/assets/8ccc4261-279d-4fde-a88b-e07375a8a933" />
-
-Voor de Recently Watched sectie ga ik het in een carousel verwerken. De Recently watched sectie is een array in elke gebruiker, de array is gevuld met de ID van de film vanuit de API, en in de API staat de titel en afbeelding van de film/serie. Dit is ook hetzelfde als de Favorites sectie.
-
-<img width="1695" height="auto" alt="image" src="https://github.com/user-attachments/assets/086cf733-a19f-4257-8f2e-e48521e50c22" />
-
-Voor de Watchlist ga ik het iets anders aanpakken, doormiddel van de template ListJS. Deze sectie lijkt erg op de carousel alleen is het te weergeven in een lijst of rasterweergave met een zoek en sorteerfunctie. Hierin heb ik dan ook wat frontend verwerkt. De lijstweergave weergeeft de afbeelding, titel en beschrijving, en rasterweergave alleen de afbeelding en titel.
-
-### Lijstweergave
-
-<img width="1618" height="auto" alt="image" src="https://github.com/user-attachments/assets/8b55f954-d9aa-4776-b183-f831349a8f1c" />
-
-### Rasterweergave
-
-<img width="1726" height="auto" alt="image" src="https://github.com/user-attachments/assets/15757347-db4f-4d28-9e7f-76fec430efa4" />
 
 ## Session/Cookie
 Voor de session feature was ik even in de documentatie gedoken, ook had ik wat youtube filmpjes bekeken hierover.
@@ -333,55 +377,6 @@ Voor het uitloggen ga ik de session.destroy functie gebruiken om de sessie te "v
 
 ## Feedback 19-3-2026
 Ik ben redelijk goed op weg, wellicht bij sommige teamonderdelen individuele onderdelen uitzoeken en uitwerken. Eigen ontwikkeling van de competenties wordt nog meer aangevuld, de eigen features meer documenteren, ben ik gelijk bij de hi-fi gekomen? Heb ik meerfdere iteraties gedaan? Bepaalde verichtte beroepstaken niet onderschatten zoals het toepassen van performance in de feature, schrijf het op!
-
-## Verwijderen uit de lijst
-Naast een lijst weergeven van films die recentelijk bekeken zijn wil ik het ook mogelijk maken voor de gebruiker om ze weer uit de lijst te verwijderen. Ik wrap the afbeeldingen in een div want ik ga een knop rechtsbovenin zetten die de gebruiker kan klikken om het te kunnen verwijderen. (Ik voeg ook handmatig wat films toe om de lijst wat groter te maken, zo hebben we wat om mee te werken)
-
-<img width="1045" height="auto" alt="image" src="https://github.com/user-attachments/assets/cc55a002-3957-40b8-bf92-a29a313d41a5" />
-
-<img width="1916" height="auto" alt="image" src="https://github.com/user-attachments/assets/3ecd2873-cf7b-40f2-b171-4acd4d7c59f5" />
-
-Voor de styling heb ik het met de huisstijl kleur toegepast met een hover effect.
-
-<img width="1047" height="auto" alt="image" src="https://github.com/user-attachments/assets/70248aee-e6d2-45c1-b70c-9a060ec82b0b" />
-
-<img width="1915" height="auto" alt="image" src="https://github.com/user-attachments/assets/15403afa-ee91-46dd-98e8-9dde6964caf3" />
-
-In de view zet ik in de script onderaan de frontend javascript, dit handelt de pop-up melding die tevoorschijn komt zodat de gebruiker nooit "per ongeluk" een film zomaar uit de lijst kan verwijderen. De buttons worden opgeslagen in een variabel en sinds het knoppen zijn die constant herhalen heb ik het in een foreach gedaan. De id van de film waarop de knop zich bevindt wordt daarop opgeslagen. Als je erop klikt komt er een melding, wanneer je ja klikt wordt een await fetch uitgevoerd van de recentlyWatched met de id van de film met de method DELETE. Dit wordt in de backend nog uitgevoerd. Als het is gelukt wordt het met frontend uit de lijst gehaald met een animatie maar pas echt gereflecteerd als de gebruiker de browser herlaadt. 
-
-<img width="1026" height="auto" alt="image" src="https://github.com/user-attachments/assets/b25a6e32-e6ed-43d5-8ca2-33054489be1d" />
-
-Met de app.delete sla ik weer de id van de gebruiker en de film op in variabelen. Met updateOne pak ik van de huidige gebruiker (id van de gebruiker) en "pull" ik de huidige film (movie id) van de recentlyWatched array. Om te checken of er documents zijn gewijigd is er een if statement toegevoegd om met frontend aan de gebruiker te laten weten dat er iets is verwijderd. Maar sinds ik met frontend javascript al het hebt geanimeerd is dit denk ik al gemaskeerd. 
-
-<img width="1085" height="auto" alt="image" src="https://github.com/user-attachments/assets/146c36b2-1ccb-4d2d-9711-67b8fa615fb4" />
-
-## Favorites & Recentelijk bekeken aangepast
-Voorheen had ik het mogelijk gemaakt voor de gebruiker om films uit de recentelijk bekeken lijst te verwijderen, dat is eigenlijk niet logisch. Het is juist de bedoeling dat de gebruiker films uit de Favorieten kunt verwijderen en niet andersom. Dit heb ik aangepast door simpelweg de zelfde stuk code te gebruiken voor de favorieten en de verwijderknop weg te halen van de recentelijk bekeken lijst. 
-
-### Favorieten lijst
-
-<img width="2879" height="auto" alt="image" src="https://github.com/user-attachments/assets/1ee54924-00ec-4878-9fdc-61489c140088" />
-
-### Watchlist
-De Watchlist komt natuurlijk heel erg overeen met de favorietenlijst. Hier heb ik hetzelfde principe toegepast zodat de gebruiker ook hier een film uit de lijst kunt verwijderen.
-
-#### Watchlist in lijstweergave
-
-<img width="2878" height="auto" alt="image" src="https://github.com/user-attachments/assets/15e8df58-96a9-4096-b351-01fe870d2d2e" />
-
-#### Watchlist in rasterweergave
-
-<img width="2879" height="auto" alt="image" src="https://github.com/user-attachments/assets/3671d136-4f11-4156-9209-f1723bd69794" />
-
-Ook is het natuurlijk zo dat de films uit de recentelijk bekeken lijst de laatste paar bekeken films alleen weergeeft en niet een lange lijst aan alle films die ooit bekeken zijn. Dit heb ik aangepast naar de laatste 6 films met slice en reverse volgorde.
-
-### Recentelijk bekeken forEach in EJS
-
-<img width="1809" height="auto" alt="image" src="https://github.com/user-attachments/assets/d448815e-d7d0-4cea-8110-0434d2a3368b" />
-
-### Recentelijk bekeken lijst
-
-<img width="2879" height="auto" alt="image" src="https://github.com/user-attachments/assets/e4ba9e53-0df3-4f7e-87a8-058ac7d21bca" />
 
 ## Browser inlaad animatie
 
