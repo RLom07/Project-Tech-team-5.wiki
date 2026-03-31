@@ -86,3 +86,9 @@ Ik heb vandaag onderzoek gedaan naar wat de meest logische manier is om een revi
 
 ## User Interface Principes
 
+Ik heb de taak op mij genomen om alle User Interface Principes op onze website te onderbouwen. Ik heb gekeken naar wat wij goed doen maar ook naar waar verbetering mogelijk is. Bij het ontwerpen van Cinematch hebben we bewust gekozen voor een interface die filmkeuze eenvoudig, aantrekkelijk en persoonlijk maakt. De website richt zich op gebruikers die snel een film willen vinden zonder lang te hoeven zoeken tussen streamingdiensten. Daarom hebben we in de user interface meerdere principes toegepast: consistentie, visuele hiërarchie, eenvoud, feedback, gebruikerscontrole en herkenbaarheid.
+
+# consistentie 
+We hebben gekozen voor een vaste visuele stijl met terugkerende kleuren, knoppen en typografie. De oranje call-to-action knoppen en donkere achtergrond zorgen voor een herkenbare stijl op alle pagina’s. Hierdoor leert de gebruiker snel hoe onze interface werkt. Ook komt de consistentie terug in de opbouw van de hero-sectie met deze structuur: grote titel, ondersteunende tekst en een duidelijke call-to-action. We werken natuurlijk in een groep van 4 verschillende ontwerpers waardoor je al snel verschillen kunt gaan zien in de interface. Om dit tegen te gaan hebben wij een duidelijk stijlblad ontworpen voor de website en hier ons allemaal aan gehouden. Wij vinden het heel belangrijk dat dat onze site als geheel word gezien en niet als losse pagina's. 
+
+
