@@ -1,6 +1,6 @@
 # Het logboek van Nathan
 
-## Verbeelden en Conceptualiseren
+## 
 
 Tijdens de week van 9 maart heeft Kevin een API gevonden die passend is voor ons project. Het probleem met deze API is dat we misschien niet alle vragen kunnen meenemen in de matching wegens data die ontbreekt in de API. Wij hebben bijvoorbeeld de vraag "Zijn er onderwerpen die je wilt vermijden?" terwijl de API geen data heeft over de onderwerpen van de film. Mijn plan is nu om de vragen nu aan te passen op de data van de API. Ik heb aan Sonja gevraagd of het belangrijker is dat de matching correct werkt of dat we de beste vragen stellen om een goede match te vinden, het antwoord was dat de matching correct moest werken met de data.
 
@@ -13,7 +13,7 @@ Tijdens de week van 9 maart heeft Kevin een API gevonden die passend is voor ons
 # feedback 19 maart
 Ik heb vandaag met Sonja gesproken over mijn functie binnen ons team. Ook heb ik laten zien waar ik op dit moment mee bezig ben. IK heb nu de volledige frontend van de pagina's af en ga vandaag beginnen aan de back-end. Sonja gaf als tip om gebruik te maken van de local storage met gebruik van frontend javascript om vervolgens de opgespaarde data te posten. 
 
-# Mijn bijdrage aan het project
+# Verbeelden en Conceptualiseren
 
 # 02-25-2026:
 Vandaag zijn wij als team aan de slag met het visualiseren van de vormgeving van onze website. We hebben een gezamenlijk Figma bestand waarin wij als team te werk gaan. Ik heb 6 verschillende lo-fi schermen uitgewerkt om een goed beeld te kunnen creëren van hoe ons concept er uit zou zien. Het is de bedoeling dat we deze donderdag presenteren aan Sonja Rouwhorst. De schermen die ik gemaakt heb zijn hieronder te zien.
