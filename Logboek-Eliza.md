@@ -10,27 +10,43 @@ Door zowel naar de gebruiker als naar de techniek te kijken, heb ik beter inzich
 ## Conceptualiseren & verbeelden
 Voor deze competentie heb ik niet zelf de job stories opgesteld, maar wel later aangepast en aangevuld zodat ze beter aansloten bij wat we uiteindelijk hebben gebouwd. Hierdoor bleven de job stories up-to-date met de features van onze website en sloten ze beter aan op de uiteindelijke functionaliteiten.
 
-Daarnaast hebben we meerdere stappen ondernomen om ons concept zo goed mogelijk uit te werken. Ik heb samen met Kevin eerst een moodboard gemaakt om te kijken welke stijl we allemaal mooi vinden. 
+Daarnaast hebben we meerdere stappen ondernomen om ons concept verder uit te werken. Ik heb samen met Kevin een moodboard gemaakt om een gezamenlijke visuele richting te bepalen. Dit hielp ons om keuzes te maken in stijl en uitstraling.
 
 <img width="500" height="auto" alt="Moodboard" src="https://github.com/user-attachments/assets/6d8eafc4-53f6-4a5d-83f2-41ee5da1b498" />
 
-Ik heb ook een sitemap gemaakt van de website. Hierin heb ik alle pagina’s routes opgeschreven en gekeken hoe deze met elkaar verbonden zijn. Dit heb ik gedaan omdat we anders snel het overzicht konden verliezen over wat er allemaal in de website moest komen en hoe alles samenhangt. Door dit visueel te maken werd de structuur van de website duidelijker.
+Vervolgens heb ik een sitemap gemaakt van de website. Hierin heb ik alle pagina’s en routes in kaart gebracht en gekeken hoe deze met elkaar verbonden zijn. Dit heb ik gedaan om overzicht te houden in het project en te voorkomen dat we belangrijke onderdelen zouden missen. Door dit visueel uit te werken werd de structuur van de website duidelijker.
 
 <img width="500" height="auto" alt="Sitemap" src="https://github.com/user-attachments/assets/afbd6e2b-0125-44f7-8942-2b9f273263b8" />
 
 
-Ook heb ik meegedacht over hoe bepaalde onderdelen eruit moesten komen te zien, zoals de detailpagina en hoe informatie zoals providers en filmgegevens wordt weergegeven. Hierbij heb ik gekeken naar wat logisch is voor de gebruiker en hoe we dit duidelijk kunnen tonen. Ik heb dit onder andere gedaan door snelle schetsen te tekenen op papier.
+Ook heb ik meegedacht over hoe bepaalde onderdelen eruit moesten komen te zien, zoals de detailpagina en hoe informatie zoals providers en filmgegevens wordt weergegeven. Hierbij heb ik gekeken naar wat logisch is voor de gebruiker en hoe we dit duidelijk kunnen tonen. 
 
-<img width="300" height="auto" alt="lofi" src="https://github.com/user-attachments/assets/0833bd5f-b861-4ebe-a8c6-ca598d044bda" />
 
-Door deze stappen te doen zorgde we ervoor dat het concept duidelijk is voor iedereen en we allemaal op hetzelde pad terecht komen. Dit hielp ons ontzettend ermee. Een sterke basis maakt een groepsproject een stuk makkelijker namelijk. 
+Door deze stappen te nemen hebben we het concept concreter gemaakt en gezorgd voor een duidelijke basis waar het hele team op kon verder bouwen. Dit zorgde ervoor dat we als team beter op één lijn zaten en gerichter konden werken.
 
 ## Prototype & uitwerken
 Voor deze competentie heb ik verschillende onderdelen van het ontwerp uitgewerkt. Ik ben begonnen met het maken van schetsen op papier voor de homepage, de vragenlijst en de profielpagina. Dit hielp mij om sneller ideeën te visualiseren en na te denken over de indeling van de pagina’s voordat ik iets digitaal ging maken.
 
-Daarna heb ik een stijlblad gemaakt waarin de visuele stijl van de website is vastgelegd, zoals kleuren, typografie en knoppen. Hierdoor heb ik geleerd hoe belangrijk consistentie is binnen een ontwerp en hoe een stijlblad helpt om dit te behouden.
+<img width="300" height="auto" alt="lofi" src="https://github.com/user-attachments/assets/0833bd5f-b861-4ebe-a8c6-ca598d044bda" /> 
+
+Ik heb het stijlblad gemaakt voor het team. Dit is een goede houvast voor ons allemaal om de juiste stijl aan te houden. Maar vooral belangrijk voor dat we allemaal de juiste spacing, grootte van lettertype, border-radius van knoppen etc. gebruiken. Het is namelijk lastig om als team precies dezelfde stijl aan te houden omdat iedereen zijn eigen manier van werken heeft. Hopelijk is het stijlblad hiervoor een goede ondersteuning zodat we later niet veel hoeven te veranderen.
+
+<img width="300" height="auto" alt="Stijlblad compressed" src="https://github.com/user-attachments/assets/179bd03c-28cd-4520-a79f-e9fbfde47464" />
+
+
+We hebben met zijn allen gewerkt aan het vormgeven van de website. Hierbij hebben we met zijn alle een beginnetje gemaakt, met hoe we de hero sectie van de home pagina willen opstellen. Toen we eenmaal tevreden waren met de stijl hiervan hebben Kevin en ik de homepagina volledig uitgewerkt. We hebben daarna weer met ons team gekeken of iedereen eens was met de styling en indeling en aanpassingen gemaakt waar nodig.
+
+<img width="auto" height="150" alt="hero1" src="https://github.com/user-attachments/assets/74e2d5de-f9f1-49f0-9bad-d8c5eab4822d" />
+<img width="auto" height="150" alt="hero2" src="https://github.com/user-attachments/assets/ea3e0711-319e-4558-a55e-7ddea171bb09" />
+<img width="auto" height="150" alt="hero3" src="https://github.com/user-attachments/assets/0a5cb237-898f-409d-bc2b-4a5e701e9d0d" />
+
 
 Vervolgens heb ik een hi-fi prototype gemaakt van een deel van de homepage en de volledige detailpagina. Hierbij heb ik geleerd om mijn ideeën verder uit te werken naar een realistisch ontwerp en beter na te denken over hoe een gebruiker door de pagina navigeert en informatie leest. Daarnaast moest ik ook in gedachte houden dat dit uiteindelijk ook gecodeerd moet worden, dus het moest niet te ingewikkeld worden om het ons niet te moeilijk te maken.
+
+<img width="350" height="auto" alt="Home screen" src="https://github.com/user-attachments/assets/0bbfc87b-da0a-40ca-8bc3-82a1f2f2c9ff" />
+
+<img width="350" height="auto" alt="Profielpagina" src="https://github.com/user-attachments/assets/b024f0d5-2394-4ef4-8742-067be6c9f547" />
+
 
 Daarnaast heb ik Nathan geholpen met het maken van de schermen voor de vragenlijst. Door samen te werken en mee te kijken naar zijn werk, heb ik geleerd hoe je ontwerpen beter op elkaar kunt laten aansluiten en hoe belangrijk het is om als team één duidelijke stijl en structuur aan te houden.
 
@@ -57,12 +73,12 @@ Daarnaast heb ik een paar snelle schetsen gemaakt van een paar schermen met wat 
 <img width="300" height="auto" alt="lofi" src="https://github.com/user-attachments/assets/0833bd5f-b861-4ebe-a8c6-ca598d044bda" />
 
 ## Stijlblad
-ik heb het stijlblad gemaakt voor het team. Dit is een goede houvast voor ons allemaal om de juiste stijl aan te houden. Maar vooral belangrijk voor dat we allemaal de juiste spacing, grootte van lettertype, border-radius van knoppen etc. gebruiken. Het is namelijk lastig om als team precies dezelfde stijl aan te houden omdat iedereen zijn eigen manier van werken heeft. Hopelijk is het stijlblad hiervoor een goede ondersteuning zodat we later niet veel hoeven te veranderen.
+Ik heb het stijlblad gemaakt voor het team. Dit is een goede houvast voor ons allemaal om de juiste stijl aan te houden. Maar vooral belangrijk voor dat we allemaal de juiste spacing, grootte van lettertype, border-radius van knoppen etc. gebruiken. Het is namelijk lastig om als team precies dezelfde stijl aan te houden omdat iedereen zijn eigen manier van werken heeft. Hopelijk is het stijlblad hiervoor een goede ondersteuning zodat we later niet veel hoeven te veranderen.
 <img width="300" height="auto" alt="Stijlblad compressed" src="https://github.com/user-attachments/assets/179bd03c-28cd-4520-a79f-e9fbfde47464" />
 
 
 ## Prototype
-Vandaag zijn wij verder gegaan met het vormgeven van de website. Hierbij hebben we met zijn alle een beginnetje gemaakt, met hoe we de hero sectie van de home pagina willen opstellen. Toen we eenmaal tevreden waren met de stijl hiervan hebben Kevin en ik de homepagina volledig uitgewerkt. We hebben daarna weer met ons team gekeken of iedereen eens was met de styling en indeling en aanpassingen gemaakt waar nodig.
+We hebben met zijn allen gewerkt aan het vormgeven van de website. Hierbij hebben we met zijn alle een beginnetje gemaakt, met hoe we de hero sectie van de home pagina willen opstellen. Toen we eenmaal tevreden waren met de stijl hiervan hebben Kevin en ik de homepagina volledig uitgewerkt. We hebben daarna weer met ons team gekeken of iedereen eens was met de styling en indeling en aanpassingen gemaakt waar nodig.
 
 <img width="auto" height="150" alt="hero1" src="https://github.com/user-attachments/assets/74e2d5de-f9f1-49f0-9bad-d8c5eab4822d" />
 <img width="auto" height="150" alt="hero2" src="https://github.com/user-attachments/assets/ea3e0711-319e-4558-a55e-7ddea171bb09" />
