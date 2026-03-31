@@ -173,7 +173,29 @@ De 2 specifieke Job stories die ik op mij genomen heb zijn de 2 over het verwijd
 
 <img width="880" height="123" alt="Screenshot 2026-03-31 152418" src="https://github.com/user-attachments/assets/80e656d2-4c4f-4df8-a334-15a39bae9e84" />
 
-In de laatste paar maanden ben ik erg bewust geworden van hoe belangrijk cyberveiligheid is. Zo heb ik eerder verhalen gehoord over de website Ashley Madison, een website voor mensen die zochten naar een afaire. Deze website was een grove leuge, en behield de gebruikers data zelfs wanneer zei betaalde om alle data te verwijderen. Uiteindelijk werden de servers van Ashley Madison gebreached en kwamen alle gebruikers gegevens op straat terecht. Of laatst met de ODIDO breach waaruit ook is gebleken dat ODIDO veelste lang gegevens van gebruikers bewaarden. Daarom vind ik het belangrijk dat gebruikers de optie moeten hebben om in een keer alle hun data te verwijderen van de servers als zei niet langer willen dat deze zich op die servers bevinden. Of als ze hun gegevens willen veranderen omdat ze online onder een alias willen gaan met een alias email adres
+In de laatste paar maanden ben ik erg bewust geworden van hoe belangrijk cyberveiligheid is. Zo heb ik eerder verhalen gehoord over de website Ashley Madison, een website voor mensen die zochten naar een afaire. Deze website was een grove leuge, en behield de gebruikers data zelfs wanneer zei betaalde om alle data te verwijderen. Uiteindelijk werden de servers van Ashley Madison gebreached en kwamen alle gebruikers gegevens op straat terecht. Of laatst met de ODIDO breach waaruit ook is gebleken dat ODIDO veelste lang gegevens van gebruikers bewaarden. Daarom vind ik het belangrijk dat gebruikers de optie moeten hebben om in een keer alle hun data te verwijderen van de servers als zei niet langer willen dat deze zich op die servers bevinden. Of als ze hun gegevens willen veranderen omdat ze online onder een alias willen gaan met een alias email adres.
+
+
+### Concepten / Requirements
+
+Nadat we Jobstories hadden uitgewerkt gingen we verder met deze omzetten in concepten. Hierna deelde we de concepten in op basis van hoe belangrijk deze zijn met de MoSCoW methode: 
+
+
+<img width="916" height="748" alt="Screenshot 2026-03-31 152500" src="https://github.com/user-attachments/assets/f9e4e3fa-ea4f-4c4d-aa42-bfeb51db5924" />
+
+De twee concepten wat betreft het verwijderen en updaten van de accounts zijn hier gerankt in de must haves:
+<img width="695" height="50" alt="Screenshot 2026-03-31 152510" src="https://github.com/user-attachments/assets/d5615132-2632-412a-9aa2-483d174cd2bb" />
+
+
+### Features en taakverdeling
+
+Nadat we de concepten hadden uitgedacht en gerankt met MoSCoW was het tijd om deze om te zetten naar features en deze te verdelen onder alle teamleden.
+
+<img width="943" height="875" alt="Screenshot 2026-03-31 153011" src="https://github.com/user-attachments/assets/1aff9cb6-9605-4129-9221-a0b3420a1357" />
+
+<img width="906" height="805" alt="Screenshot 2026-03-31 153025" src="https://github.com/user-attachments/assets/7de3829d-b54a-41e6-b41d-479db216446a" />
+
+Ik was blij om zelf de Login / Registratie en de CRUD op mij te mogen nemen. Zoals ik eerder schreef is cyberveiligheid voor mij een grootte prioriteit en dit zijn exact de twee features waar ik de cyberveiligheid van Cinematch mee kan opschroeven.
 
 ## Prototype en Uitwerken
 
