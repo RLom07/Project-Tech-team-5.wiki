@@ -10,12 +10,13 @@ Door zowel naar de gebruiker als naar de techniek te kijken, heb ik beter inzich
 ## Conceptualiseren & verbeelden
 Voor deze competentie heb ik niet zelf de job stories opgesteld, maar wel later aangepast en aangevuld zodat ze beter aansloten bij wat we uiteindelijk hebben gebouwd. Hierdoor bleven de job stories up-to-date met de features van onze website.
 
-Daarnaast heb ik een sitemap gemaakt van de website. Hierin heb ik alle pagina’s uitgewerkt en gekeken hoe deze met elkaar verbonden zijn. Dit heb ik gedaan omdat we anders snel het overzicht konden verliezen over wat er allemaal in de website moest komen en hoe alles samenhangt. Door dit visueel te maken werd de structuur van de website duidelijker.
+Daarnaast hebben we meerdere stappen ondernomen om ons concept zo goed mogelijk uit te werken. Ik heb samen met Kevin eerst een moodboard gemaakt om te kijken welke stijl we allemaal mooi vinden. Daarna heb ik een sitemap gemaakt van de website. Hierin heb ik alle pagina’s routes opgeschreven en gekeken hoe deze met elkaar verbonden zijn. Dit heb ik gedaan omdat we anders snel het overzicht konden verliezen over wat er allemaal in de website moest komen en hoe alles samenhangt. Door dit visueel te maken werd de structuur van de website duidelijker.
 <img width="500" height="auto" alt="Sitemap" src="https://github.com/user-attachments/assets/afbd6e2b-0125-44f7-8942-2b9f273263b8" />
 
-Ook heb ik meegedacht over hoe bepaalde onderdelen eruit moesten komen te zien, zoals de detailpagina en hoe informatie zoals providers en filmgegevens wordt weergegeven. Hierbij heb ik gekeken naar wat logisch is voor de gebruiker en hoe we dit duidelijk kunnen tonen.
 
-Door deze stappen heb ik bestaande ideeën concreter gemaakt en geholpen om deze te vertalen naar een duidelijke structuur en uitwerking.
+Ook heb ik meegedacht over hoe bepaalde onderdelen eruit moesten komen te zien, zoals de detailpagina en hoe informatie zoals providers en filmgegevens wordt weergegeven. Hierbij heb ik gekeken naar wat logisch is voor de gebruiker en hoe we dit duidelijk kunnen tonen. Ik heb dit onder andere gedaan door snelle schetsen te tekenen op papier.
+
+Door deze stappen te doen zorgde we ervoor dat het concept duidelijk is voor iedereen en we allemaal op hetzelde pad terecht komen. Dit hielp ons ontzettend ermee. Een sterke basis maakt een groepsproject een stuk makkelijker namelijk. 
 
 ## Prototype & uitwerken
 Voor deze competentie heb ik verschillende onderdelen van het ontwerp uitgewerkt. Ik ben begonnen met het maken van schetsen op papier voor de homepage, de vragenlijst en de profielpagina. Dit hielp mij om sneller ideeën te visualiseren en na te denken over de indeling van de pagina’s voordat ik iets digitaal ging maken.
