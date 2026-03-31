@@ -165,7 +165,15 @@ Wikipedia contributors. (2025, 12 augustus). Password hashing competition. Wikip
 ## Verbeelden & Conceptualiseren
 
 ### Jobstories
-Samen met de rest van het team hebben we in de eerste nadat de teams waren samengesteld en we begonnen aan het project Jobstories opgezet 
+Samen met de rest van het team hebben we in de eerste nadat de teams waren samengesteld en we begonnen aan het project Jobstories opgezet. Nadat we ons concept en doelgroep rond hadden zijn we samen gaan zitten om deze Jobstories uit te denken. 
+
+<img width="963" height="852" alt="Screenshot 2026-03-31 152357" src="https://github.com/user-attachments/assets/6182e400-2ef7-4eaf-bc6f-0ca0631d680a" />
+
+De 2 specifieke Job stories die ik op mij genomen heb zijn de 2 over het verwijderen van het account en het wijzigen van de gebruikers data
+
+<img width="880" height="123" alt="Screenshot 2026-03-31 152418" src="https://github.com/user-attachments/assets/80e656d2-4c4f-4df8-a334-15a39bae9e84" />
+
+In de laatste paar maanden ben ik erg bewust geworden van hoe belangrijk cyberveiligheid is. Zo heb ik eerder verhalen gehoord over de website Ashley Madison, een website voor mensen die zochten naar een afaire. Deze website was een grove leuge, en behield de gebruikers data zelfs wanneer zei betaalde om alle data te verwijderen. Uiteindelijk werden de servers van Ashley Madison gebreached en kwamen alle gebruikers gegevens op straat terecht. Of laatst met de ODIDO breach waaruit ook is gebleken dat ODIDO veelste lang gegevens van gebruikers bewaarden. Daarom vind ik het belangrijk dat gebruikers de optie moeten hebben om in een keer alle hun data te verwijderen van de servers als zei niet langer willen dat deze zich op die servers bevinden. Of als ze hun gegevens willen veranderen omdat ze online onder een alias willen gaan met een alias email adres
 
 ## Prototype en Uitwerken
 
