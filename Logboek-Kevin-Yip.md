@@ -1,6 +1,6 @@
-# Eigen ontwikkeling
+# _**Eigen ontwikkeling**_
 
-## Orienteren & Begrijpen
+## **Orienteren & Begrijpen**
 Ik heb aan deze competentie kunnen werken en verder ontwikkelen door zelfstandig technische analyses uitvoeren. 
 
 ### Technische Analyse (License)
@@ -111,7 +111,7 @@ Na de console.log zie ik een hele lijst aan populaire movies met daarin alle dat
 
 Bij het ontwerp keek ik ook kritisch naar wat gebruikers van onze applicatie kunnen verwachten, dit en ook vergelijken met andere (mogelijke) concurrenties die bijna dezelfde service bieden. Hier had ik de Job Stories uitgewerkt en het vertaald in concrete User requirements gerangschikt op prioriteit (MSCW).
 
-## Verbeelden & Conceptualiseren
+## **Verbeelden & Conceptualiseren**
 Met deze competentie had ik met meer plezier mezelf in ontwikkeld. 
 
 ### Moodboard
@@ -128,7 +128,7 @@ Na de laatste iteratie gingen Eliza en ik verder met het aanvullen van de Homepa
 
 <img width="auto" height="1279" alt="image" src="https://github.com/user-attachments/assets/2c28b5af-3ab9-4e00-978a-c3cdbe4d64bd" />
 
-## Prototype en Uitwerken
+## **Prototype en Uitwerken**
 Voordat wij aan de slag gingen aan het project, hield ik mij vooral zelfstandig bezig met de basis aanleggen voor iedereen. 
 
 ### Templates
@@ -219,12 +219,12 @@ Ook is het natuurlijk zo dat de films uit de recentelijk bekeken lijst de laatst
 <img width="2879" height="auto" alt="image" src="https://github.com/user-attachments/assets/e4ba9e53-0df3-4f7e-87a8-058ac7d21bca" />
 
 
-## Evalueren
+## **Evalueren**
 Beginaand het project had ik vrij weinig motivatie omdat dit profileringsproject mijn laatste keuze was. Ik begrijp het vak maar ik doe dit niet graag en ik ben ook niet heel handig met coderen (vooral backend). Maar door de weken heen had ik doorgezet en enthiusiast meegedaan ondanks hoe erg ik er tegenop keek. Ik was erg verward op bepaalde momenten hoe ik backend logica kon schrijven, al was er veel lesmateriaal uitgereikt voor ons om te bestuderen. Maar gelukkig met wat lokale (docenten), externe (internet) hulp en zelfstudie had ik ervoor gezorgd dat ik mijn features met weinig problemen kon maken. Ik ben voornamelijk trots op de watchlist. Het was een gelijke combinatie van kennis aantoning tussen frontend en backend. Met frontend had ik met listJS heel mooi de lijstweergaves gemaakt, ervoor gezorgd dat je kan zoeken en sorteren. En met backend had ik ervoor gezorgd dat de lijst natuurlijk wordt weergeven maar ook dat je direct een film kan verwijderen uit de lijst (en database) die met frontend feedback gelijk aan de gebruiker laat zien dat het uit de lijst "verdwijnt". Er zijn geen geen onderdelen waarvan ik denk "het hoort er iets anders uit te zien" of "het hoorde er zo uit te zien maar het lukte niet". Ik ben nogal houvast als het om een ontwerp/layout/idee gaat. Er wordt met aandacht in het begin eraan besteedt en verder met doorzettingsvermogen zo veel mogelijk ervoor gezorgd dat het eindproduct op het ontwerp lijkt.  
 
-# Bijdrage aan het project
+# _**Bijdrage aan het project**_
 
-## Coding standards, Linters
+## **Coding standards, Linters**
 Na het configureren van de eslint bestand zie ik dat er een heleboel dingen missen zoals de "rules".
 
 <img width="1506" height="auto" alt="image" src="https://github.com/user-attachments/assets/e648bde5-9039-4877-9341-213a4ef45eef" />
@@ -317,23 +317,23 @@ Ik fix alle warnings door npx eslint --fix te runnen. Het gebruik van npx is het
 
 <img width="1428" height="auto" alt="image" src="https://github.com/user-attachments/assets/32e98596-c963-4c85-89dd-dafe12c8c46e" />
 
-## Afspraken samenwerking opgesteld
+## **Afspraken samenwerking opgesteld**
 Voor de afspraken van de samenwerking had ik globale maar ook fundamentele afspraken opgesteld voor een goede en vlotte samenwerking zoals communicatie binnen de team, werkhouding en openheid.
 
-## Opzet voor takenverdeling gemaakt
+## **Opzet voor takenverdeling gemaakt**
 Sinds het maken van de stijlblad had ik al een algemene idee welke functionaliteiten of schermen naar voren komen. Dit heb ik voor nu allemaal op een rijtje gezet in een aparte wikipage "Takenverdeling". Per taak/component wordt het toegewezen aan een teamlid of zelfs meer indien nodig maar dat laat ik voor nu even leeg sinds we het nog met zijn allen moeten bespreken.
 
-## Coding standards
+## **Coding standards**
 Ik heb voor de coding standards een korte lijst aan rules opgezet die we zullen volgen:
 
 * semicolon: niet
 * quotes: double
 * ongebruikte variabelen: wel waarchuwen
 
-## Routes
+## **Routes**
 Voor alle features heb ik de mogelijke routes opgesteld (zie "Routes")
 
-## Session/Cookie
+## **Session/Cookie**
 Voor de session feature was ik even in de documentatie gedoken, ook had ik wat youtube filmpjes bekeken hierover.
 Na het inloggen heb ik ervoor gezorgd dat een sessie en een cookie wordt aangemaakt en krijgt de gebruiker een unieke cookie ID samen met zijn ID van de database. De cookie ID wordt opgehaald doormiddel van "req.session.userId" en dat wordt opgeslagen samen met de ID (met findOne) van de gebruiker. Voor nu heb ik de cookie object zo opgesteld, de secret-key is voor nu geen probleem, later moet ik wel een betere key gebruiken en het in de .env bestand verwerken. Voor de maxAge zet ik het op een uur (6000ms keer 60). Ik had hiervoor een extra attribuut toegevoegd genaamd: Secure: true, maar dit brak de applicatie sinds ik de applicatie in een lokale server (HTTP) draai en niet live (HTTPS). Met dank aan Sonja had ik dit probleem op kunnen sporen en oplossen. 
 
@@ -364,7 +364,7 @@ Natuurlijk kunnen bezoekers op elk moment de website bezoeken, de begroeting daa
 
 <img width="1755" height="auto" alt="image" src="https://github.com/user-attachments/assets/97fa13e6-4fa1-4fa0-a3ff-0719b7fde56e" />
 
-## Uitlog functie
+## **Uitlog functie**
 Voor het uitloggen ga ik de session.destroy functie gebruiken om de sessie te "vernietigen" en de cookie ID weghalen met clearCookie. Vervolgens wordt de gebruiker weer doorverwijst naar de homepagina.
 
 ### Profileheader Partial
@@ -375,10 +375,10 @@ Voor het uitloggen ga ik de session.destroy functie gebruiken om de sessie te "v
 
 <img width="1679" height="auto" alt="image" src="https://github.com/user-attachments/assets/bad370f2-1a17-4aad-8022-6e23389ddde8" />
 
-## Feedback 19-3-2026
+## **Feedback 19-3-2026**
 Ik ben redelijk goed op weg, wellicht bij sommige teamonderdelen individuele onderdelen uitzoeken en uitwerken. Eigen ontwikkeling van de competenties wordt nog meer aangevuld, de eigen features meer documenteren, ben ik gelijk bij de hi-fi gekomen? Heb ik meerfdere iteraties gedaan? Bepaalde verichtte beroepstaken niet onderschatten zoals het toepassen van performance in de feature, schrijf het op!
 
-## Browser inlaad animatie
+## **Browser inlaad animatie**
 
 Bij FED was ik naast intensief frontend coderen ook bezig geweest met vormgeving en details. Als toevoeging had ik keyframe animaties toegevoegd bij bepaalde elementen. Ik vind het laden van de pagina's en bepaalde elementen van onze applicatie nogal "saai" en "flauw", dus ik heb die snippets hergebruikt voor onze applicatie. Oog voor detail is een van mijn sterke punten, en ik wil dit goed inzetten zodat het product met hoge kwaliteit opgeleverd kan worden. Zelfs kleine toevoegingen kunnen namelijk een grote impact hebben op de presentatie van onze applicatie.
 
