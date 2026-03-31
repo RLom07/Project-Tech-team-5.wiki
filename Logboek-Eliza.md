@@ -175,6 +175,14 @@ Ik zal de achtergrond video bij de hero op de index ook compressen. Op dit momen
 Al deze stappen zorgde er al voor dat we van een performance van 76 uiteindelijk zijn beland op een performance van 100!
 <img width="399" height="611" alt="performance 100" src="https://github.com/user-attachments/assets/9b536725-e5a4-4f96-9b37-6590f51cb618" />
 
+### Accessibility
+Ik heb ook nog een beetje naar de accesibility van de hele website gekeken en de score een beetje proberen te verbeteren. We hadden eerst een score van rond de 85 
+
+<img width="350" height="auto" alt="Accessibility score 85" src="https://github.com/user-attachments/assets/35c37829-601c-4f1b-b60a-d9dfe735febf" />
+
+Ik heb bij elke img gecontroleerd of er een goede alt tag opstaat en bij img's die niet nuttig waren een aria-hidden="true" toegevoegd. Verder heb ik bij sommige buttons een aria-label toegevoegd en een aira-pressed. Als laatst heb ik nog wat dingetjes aangepast waarvan lighthouse zei dat het beter kon. Ik heb de score omhoog kunnen brengen naar een 98!
+<img width="400" height="240" alt="Accessibility score 98" src="https://github.com/user-attachments/assets/9e23ac2e-344a-448b-bed9-a5f48b579a2e" />
+
 
 
 ## Evalueren
