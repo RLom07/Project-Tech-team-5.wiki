@@ -91,4 +91,6 @@ Ik heb de taak op mij genomen om alle User Interface Principes op onze website t
 # consistentie 
 We hebben gekozen voor een vaste visuele stijl met terugkerende kleuren, knoppen en typografie. De oranje call-to-action knoppen en donkere achtergrond zorgen voor een herkenbare stijl op alle pagina’s. Hierdoor leert de gebruiker snel hoe onze interface werkt. Ook komt de consistentie terug in de opbouw van de hero-sectie met deze structuur: grote titel, ondersteunende tekst en een duidelijke call-to-action. We werken natuurlijk in een groep van 4 verschillende ontwerpers waardoor je al snel verschillen kunt gaan zien in de interface. Om dit tegen te gaan hebben wij een duidelijk stijlblad ontworpen voor de website en hier ons allemaal aan gehouden. Wij vinden het heel belangrijk dat dat onze site als geheel word gezien en niet als losse pagina's. 
 
+<img width="30%" height="auto" alt="Scherm­afbeelding 2026-03-31 om 15 07 18" src="https://github.com/user-attachments/assets/4d2debf4-a62c-4e95-928f-0463e164ae30" />
+
 
