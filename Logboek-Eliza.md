@@ -45,7 +45,8 @@ Vervolgens heb ik een hi-fi prototype gemaakt van een deel van de homepage en de
 
 <img width="auto" height="500" alt="Home screen" src="https://github.com/user-attachments/assets/0bbfc87b-da0a-40ca-8bc3-82a1f2f2c9ff" />
 
-<img width="auto" height="500" alt="Profielpagina" src="https://github.com/user-attachments/assets/b024f0d5-2394-4ef4-8742-067be6c9f547" />
+<img width="auto" height="500" alt="Detailpagina" src="https://github.com/user-attachments/assets/d0819990-a0ae-4e13-a761-a22fd6172a29" />
+
 
 
 Daarnaast heb ik Nathan geholpen met het maken van de schermen voor de vragenlijst. Door samen te werken en mee te kijken naar zijn werk, heb ik geleerd hoe je ontwerpen beter op elkaar kunt laten aansluiten en hoe belangrijk het is om als team één duidelijke stijl en structuur aan te houden.
