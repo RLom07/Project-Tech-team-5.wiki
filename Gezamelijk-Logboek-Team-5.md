@@ -72,8 +72,8 @@ Daarnaast kijken zij vaak samen met vrienden of hun partner, waardoor het kiezen
 * **Wanneer ik** op de detailpagina ben, **wil ik** een film kunnen toevoegen aan mijn favorieten of later bekijken lijst **zodat ik** deze makkelijk terug kan vinden.
 
 
-_* **Wanneer ik** al een account heb op Cinematch en wil overstappen naar een andere website, **wil ik** mijn account kunnen verwijderen **zodat ik** opnieuw kan beginnen bij een andere website._
-* **Wanneer ik** een nieuwe mobiele nummer of email heb, **wil ik** het kunnen wijzigen in mijn account **zodat ik** zeker weet dat mijn accountgegevens up to date is.
+_* **Wanneer ik** een account heb op Cinematch en mijn data niet meer op hun servers wil hebben, **wil ik** mijn account kunnen verwijderen **zodat ik** niet meer mijn data op hun servers heb staan._
+* **Wanneer ik** een nieuwe email heb, **wil ik** het kunnen wijzigen in mijn account **zodat ik** mijn gegevens up to date kan houden.
 
 
 * **Wanneer ik** iets wilt weten over een specifieke film/serie, **wil ik** het kunnen opzoeken **zodat ik** snel en gemakkelijk informatie kan zien over die film/serie.
