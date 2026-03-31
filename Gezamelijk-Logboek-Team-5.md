@@ -72,7 +72,7 @@ Daarnaast kijken zij vaak samen met vrienden of hun partner, waardoor het kiezen
 * **Wanneer ik** op de detailpagina ben, **wil ik** een film kunnen toevoegen aan mijn favorieten of later bekijken lijst **zodat ik** deze makkelijk terug kan vinden.
 
 
-_* **Wanneer ik** een account heb op Cinematch en mijn data niet meer op hun servers wil hebben, **wil ik** mijn account kunnen verwijderen **zodat ik** niet meer mijn data op hun servers heb staan._
+* **Wanneer ik** een account heb op Cinematch en mijn data niet meer op hun servers wil hebben, **wil ik** mijn account kunnen verwijderen **zodat ik** niet meer mijn data op hun servers heb staan.
 * **Wanneer ik** een nieuwe email heb, **wil ik** het kunnen wijzigen in mijn account **zodat ik** mijn gegevens up to date kan houden.
 
 
@@ -90,7 +90,7 @@ _* **Wanneer ik** een film heel goed vond **wil ik** het kunnen scoren op de web
 #### Must haves:
 * Gebruikers moeten een account kunnen aanmaken om persoonlijke voorkeuren op te slaan en de website gepersonaliseerd te gebruiken.
 * Gebruikers moeten hun account permanent kunnen verwijderen.
-* Gebruikers moeten hun persoonlijke gegevens (zoals e-mailadres en mobiel nummer) kunnen aanpassen.
+* Gebruikers moeten hun persoonlijke gegevens (zoals e-mailadres en naam) kunnen aanpassen.
 * Gebruikers moeten via een vragenlijst gepersonaliseerde film- of serie-aanbevelingen kunnen ontvangen als match.
 * Elke film moet een detailpagina bevatten met relevante informatie zoals beschrijving, genre, rating, cast en speelduur.
 
