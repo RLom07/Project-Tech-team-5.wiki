@@ -164,6 +164,9 @@ Wikipedia contributors. (2025, 12 augustus). Password hashing competition. Wikip
 
 ## Verbeelden & Conceptualiseren
 
+### Jobstories
+Samen met de rest van het team hebben we in de eerste nadat de teams waren samengesteld en we begonnen aan het project Jobstories opgezet 
+
 ## Prototype en Uitwerken
 
 ## Evalueren
