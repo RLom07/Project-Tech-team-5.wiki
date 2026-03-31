@@ -1,6 +1,6 @@
 # Het logboek van Nathan
 
-## Eigen ontwikkeling
+## Verbeelden en Conceptualiseren
 
 Tijdens de week van 9 maart heeft Kevin een API gevonden die passend is voor ons project. Het probleem met deze API is dat we misschien niet alle vragen kunnen meenemen in de matching wegens data die ontbreekt in de API. Wij hebben bijvoorbeeld de vraag "Zijn er onderwerpen die je wilt vermijden?" terwijl de API geen data heeft over de onderwerpen van de film. Mijn plan is nu om de vragen nu aan te passen op de data van de API. Ik heb aan Sonja gevraagd of het belangrijker is dat de matching correct werkt of dat we de beste vragen stellen om een goede match te vinden, het antwoord was dat de matching correct moest werken met de data.
 
