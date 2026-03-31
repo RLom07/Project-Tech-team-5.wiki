@@ -65,22 +65,23 @@ In de week van 16 maart heb ik de thuispagina volledig afgemaakt, ik heb ook de 
 
 De populariteit van de film berekend de API zelf. Ik gebruik hiervoor in de server.js de endpoint "/trending/movie/week", met een return data.results.slice(0,5). Zo pakt die de eerste 5 films die in die week het meest populair zijn.
 
-**API code in server.js**
+**API code in server.js**<br>
 <img width="683" height="211" alt="populaire films server.js" src="https://github.com/user-attachments/assets/8f5c2d2f-a207-4e8f-9d77-5b42d366ac66" />
 
-### detailpagina
+### coderen detailpagina
 Omdat ik nu al klaar ben met de index pagina heb ik een nieuwe taak op mij genomen. Ik zal nu ook de detailpagina van de film maken, in ieder geval de front-end. De back-end is een stuk meer werk, dus daar moeten wij nog even kijken of we dat kunnen verdelen of dat ik dit zelf af kan maken.
 
 Voor de film detail pagina moet de data van de gekozen film opgehaald worden, deze data bestaat uit de filmposter, titel, releasedate,duur van de film, genre en beschrijving van de film
 Daarnaast laat de detail pagina de rating en populariteit, en de cast zien.
-Verder wil ik nog proberen om de trailer van de film erin te laden zodat de gebruiker een beter idee krijgt van de film en om te laten zien op welke platforms je de film kan bekijken. Voor de platforms moet ik een extra API op te roepen dus hier heb ik een nieuw stukje code voor nodig 
-**API code in server.js**
+Verder wil ik nog proberen om de trailer van de film erin te laden zodat de gebruiker een beter idee krijgt van de film en om te laten zien op welke platforms je de film kan bekijken. Voor de platforms moet ik een extra API op te roepen dus hier heb ik een nieuw stukje code voor nodig .
+
+**API code in server.js**<br>
 <img width="783" height="454" alt="detail pagina server.js" src="https://github.com/user-attachments/assets/4e61a522-b8f5-4f18-93d0-34e36b63e234" />
 
-### Klein conflict
+**Klein conflict**
 We hadden na het mergen en pullen van onze branches een conflict waarbij een deel van onze groep niet meer de pagina op de browser kon openen. We wisten niet zo goed wat het probleem was. We dachten een probleem met het ophalen van de CSS. Ronald is gelijk in actie gekomen om het probleem op te zoeken, ondertussen konden we niet aan de slag totdat het opgelost was. Uiteindelijk bleek het een heel klein simpel foutje te zijn in de CSS, namelijk een open bracket. Makkelijk opgelost!
 
-## Film providers inladen
+**Film providers inladen**
 Op dit moment ben ik bezig met de back-end code te maken voor de providers die de film beheert. Dit is een veel grotere taak dan ik dacht. Er zitten namelijk providers tussen die niet zo boeiend zijn zoals de provider meJane. Die wil ik eigenlijk wegfilteren uit de lijst. Daarnaast worden providers dubbel getoont als ze zowel als huur al koop de film aanbieden, deze wil ik ook samenvoegen tot 1. Verder wil ik eigenlijk ook dat sommige platforms prioriteit krijgen zoals Netflix, dat de meeste gebruikers hebben. Dit is een flink stuk code dat ik niet zelf kan schrijven dus voor dit schakel ik de hukp van Chatgpt in om het werkend te krijgen zoals ik wil.
 Dankzij ChatGPT had ik een werkende code die precies deed wat ik wou:
 <img width="auto" height="350" alt="Screenshot 2026-03-26 at 11 08 21" src="https://github.com/user-attachments/assets/53214fee-c355-4875-888d-055f53a7475a" />
@@ -93,12 +94,12 @@ Maar ik kwam erachter dat ik eigenlijk helemaal niks snap van deze code begrijp 
 In plaats van providers te combineren en uitgebreid te filteren, haal ik nu simpelweg alle providers op, geef ik prioriteit aan een aantal belangrijke streamingdiensten en toon ik de eerste drie resultaten.
 ChatGPT heeft mij zeker ook geholpen met deze code, maar ik snap nu wel hoe het werkt en wat er gedaan word. 
 
-## Grote merge conflict
+**Grote merge conflict**
 Er was wat misgegaan tijdens het mergen, waardoor mijn code verdwenen was en ook andere delen van de code miste. Dit was even schrikken, maar gelukkig had ik een screenshot van mijn code in mijn wiki staan waardoor ik die weer makkelijk terug in de server.js kon zetten. Helaas miste er nogsteeds kleine stukjes code zoals "const session = require('express-session');" die allemaal wel heel belangrijk zijn om alles geod te laten werken. Dit maakte het weer lastig om dat allemaal terug te zetten. Uiteindelijk heb ik mijn code en Kevin's code in ChatGPT gegooit en gevraagd wat ik allemaal miste wat hij wel had. Dit werkte uiteindelijk goed waardoor de code weer hersteld was.
 
 Ik heb hier wel gelijk veel van geleerd, vooral dat het dus super handig is als je je wiki van het begin bijhoud. Anders was het wat moeilijker om die code terug te vinden.
 
-## favorieten en watchlist
+**favorieten en watchlist**
 De volgende stap is om de detailpagina te verbinden met de profielpagina. Deze connectie word gelegd door de favorieten knop, de watchtlist knop en de recent bekeken knop. Deze moeten, als je erop klikt, data doorsturen naar MongoDB dat de gebruiker de film heeft opgeslagen, daarna moet deze te zien zijn op de profielpagina.
 
 Ik had een paar eisen opgesteld voordat ik hier aan begon, een soort checklist:
@@ -125,16 +126,16 @@ Volledige stukje code:
 
 
 
-## Kleine bijdrages
+### Kleine bijdrages
 - Algemene button gemaakt met hover voor iedereen
 - favicon toegevoegd
 - logo klikbaar gemaakt om naar snel naar home te kunnen
 - background videos loop gemaakt bij hero sectie
 
-## Responsiveness
+### Responsiveness
 Voor de laatste competentie heb ik de taak performance op me genomen. Ik zal hierbij voor de hele website ervoor zorgen dat de pagina optimaal presteerd. Ik gebruik hiervoor Lighthouse in de browser om de performance te controleren en waar de performance omlaag word gehaald. Ik zal sowiezo voor elke img die niet gelijk te zien is een loading lazy geven.
 
-### Lighthouse check
+**Lighthouse check**
 Onze website heeft een performance score van 76, dit is nog wel oke maar kan zeker beter.
 
 <img width="350" height="auto" alt="performance" src="https://github.com/user-attachments/assets/bce7877e-7db2-45c0-9472-3dec038e6fd3" /> <br>
@@ -177,36 +178,6 @@ Al deze stappen zorgde er al voor dat we van een performance van 76 uiteindelijk
 
 
 ## Evalueren
-
-# Bijdrage aan het project
-
-## Moodboard
-Vandaag hebben wij als team een begin gemaakt aan de vorgeving van onze website. Om hiermee te beginnen hebben Kevin en ik een moodboard gemaakt om dan met het team te kunnen kijken wat wij allemaal mooi vinden en hoe we alles willen uitwerken. 
-
-<img width="500" height="auto" alt="Moodboard" src="https://github.com/user-attachments/assets/6d8eafc4-53f6-4a5d-83f2-41ee5da1b498" />
-
-
-### Sitemap
-Omdat wij een vrij uitgebreid idee hebben dacht ik dat het een slim idee was om een sitemap te maken waar alle schermen die we nodig hebben instaan om een logisch opgebouwde website te kunnen maken.
-
-<img width="500" height="auto" alt="Sitemap" src="https://github.com/user-attachments/assets/afbd6e2b-0125-44f7-8942-2b9f273263b8" />
-
-### lofi schetsen
-Daarnaast heb ik een paar snelle schetsen gemaakt van een paar schermen met wat voor informatie er op kan gaan staan en hoe de lay-out eruit kan komen te zien
-
-<img width="300" height="auto" alt="lofi" src="https://github.com/user-attachments/assets/0833bd5f-b861-4ebe-a8c6-ca598d044bda" />
-
-## Stijlblad
-Ik heb het stijlblad gemaakt voor het team. Dit is een goede houvast voor ons allemaal om de juiste stijl aan te houden. Maar vooral belangrijk voor dat we allemaal de juiste spacing, grootte van lettertype, border-radius van knoppen etc. gebruiken. Het is namelijk lastig om als team precies dezelfde stijl aan te houden omdat iedereen zijn eigen manier van werken heeft. Hopelijk is het stijlblad hiervoor een goede ondersteuning zodat we later niet veel hoeven te veranderen.
-<img width="300" height="auto" alt="Stijlblad compressed" src="https://github.com/user-attachments/assets/179bd03c-28cd-4520-a79f-e9fbfde47464" />
-
-
-## Prototype
-We hebben met zijn allen gewerkt aan het vormgeven van de website. Hierbij hebben we met zijn alle een beginnetje gemaakt, met hoe we de hero sectie van de home pagina willen opstellen. Toen we eenmaal tevreden waren met de stijl hiervan hebben Kevin en ik de homepagina volledig uitgewerkt. We hebben daarna weer met ons team gekeken of iedereen eens was met de styling en indeling en aanpassingen gemaakt waar nodig.
-
-<img width="auto" height="150" alt="hero1" src="https://github.com/user-attachments/assets/74e2d5de-f9f1-49f0-9bad-d8c5eab4822d" />
-<img width="auto" height="150" alt="hero2" src="https://github.com/user-attachments/assets/ea3e0711-319e-4558-a55e-7ddea171bb09" />
-<img width="auto" height="150" alt="hero3" src="https://github.com/user-attachments/assets/0a5cb237-898f-409d-bc2b-4a5e701e9d0d" />
 
 
 
