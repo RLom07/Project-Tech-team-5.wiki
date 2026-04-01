@@ -83,7 +83,7 @@ In het voortgang gesprek van 19 maart als het goed is heb ik samen met Sonja gek
 
 Ik ben begonnen met onderzoeken hoe de logica van de review functie eruit zou moeten zien. Eerst wilde ik goed begrijpen welke onderdelen daarvoor nodig waren in zowel de frontend als de backend. Het moest mogelijk zijn dat een gebruiker een review invult in een formulier, dat deze gegevens veilig naar de server worden gestuurd, en dat de review daarna weer zichtbaar wordt op de website. Later kwamen hier nog een aantal problemen mee met de /login omdat ik perse wilde dat een gebruiker ingelogd was als hij een review schreef.
 
-Sitemap:
+<strong>Sitemap:</strong>
 
 <img width="500" height="auto" alt="Scherm­afbeelding 2026-04-01 om 15 15 57" src="https://github.com/user-attachments/assets/b7125e88-8fab-4978-b106-d7149d5d809b" />
 
@@ -92,11 +92,11 @@ De basislogica van de reviewfunctie is als volgt. Een gebruiker vult een formuli
 
 Om dit goed op te zetten heb ik eerst gekeken naar hoe formulierdata vanuit de frontend naar de backend wordt gestuurd. Daarna heb ik onderzocht hoe ik die gegevens in MongoDB kon opslaan en later weer kon ophalen om te tonen in de views. Ook moest ik nadenken over validatie, zodat een review niet leeg kan zijn en een rating alleen binnen een geldige waarde ingevoerd kan worden.
 
-1. De gebruiker klikt op de "schrijf review" button en wordt naar /login gestuurd wanneer hij/zij niet is ingelogd.
+1. De gebruiker klikt op de "schrijf review" button en wordt naar /login gestuurd wanneer hij/zij niet is ingelogd anders naar het review formulier.
 2. De gebruiker vult een reviewformulier in.
 3. De review wordt via een POST-request naar de backend gestuurd.
 4. Daarna wordt gecontroleerd of alle verplichte velden zijn ingevuld.
-5. Ook wordt gecontroleerd of de rating een geldig getal is binnen de toegestane schaal.
+5. Ook wordt gecontroleerd of de rating een geldig getal is binnen de min en max.
 6. Als alles klopt, wordt er een reviewobject gemaakt.
 7. Dat object wordt opgeslagen in de database.
 8. Vervolgens worden de reviews weer opgehaald uit de database om op de pagina te tonen.
@@ -104,7 +104,33 @@ Om dit goed op te zetten heb ik eerst gekeken naar hoe formulierdata vanuit de f
 
 Ik ben op zoek gegaan naar een full-stack CRUD tutorial met formulier + API + database. Ik ben gestuit op de volgende bronnen: https://www.youtube.com/watch?v=4nKWREmCvsE, https://scrimba.com/fullstack-path-c0fullstack en https://scrimba.com/learn-nodejs-c00ho9qqh6. Om te beginnen heb ik een simpele html pagina gemaakt met een review formulier. In de img hieronder kan je het review form zien. 
 
-<img width="50%" height="auto" alt="Scherm­afbeelding 2026-03-27 om 18 00 51" src="https://github.com/user-attachments/assets/a8ba3ee8-636b-4d37-9d61-4e02efca34df" />
+<img width="50%" height="auto" alt="Scherm­afbeelding 2026-03-27 om 18 00 51" src="https://github.com/user-attachments/assets/a8ba3ee8-636b-4d37-9d61-4e02efca34df"/>
+
+Ik ben begonnen met een oefening waarbij ik statische data naar de backend stuur om die op de /index te tonen. vanuit hier ben ik eigenlijk steeds gaan uitbreiden. Ik heb alles zelf geschreven maar ben geholpen door codex. Dit was de eerste geschreven code voor de review sectie:  
+
+const reviews = [
+  {
+    id: 1,
+    name: "Anna",
+    text: "Super handige website, ik vond snel een leuke film.",
+    rating: 5
+  }
+]
+
+app.get("/", (req, res) => {
+  res.render("index", { reviews })
+})
+
+<% reviews.forEach(review => { %>
+  <article>
+    <h2><%= review.name %></h2>
+    <p><%= review.text %></p>
+    <p>Rating: <%= review.rating %></p>
+  </article>
+<% }) %>
+
+
+
 
 # Verbeelden en Conceptualiseren
 
