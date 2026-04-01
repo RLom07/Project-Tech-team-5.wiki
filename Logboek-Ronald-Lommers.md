@@ -249,6 +249,20 @@ In de eerste instantie wilde we gebruikers in laten loggen aan de hand van een g
 
 ### Werkend Prototype
 
+Ik begon hier met het in orde maken van de Front End van het formulier, dit was vrij eenvoudig. Ik kon vanuit figma met de Developer mode bepaalde stylingen exporteren naar css code waarna ik deze gemakkelijk kon gebruiken in het werkende prototype. Daarnaast maakte ik de layout in orde met GRID.
+
 <img width="auto" height="auto" alt="FireShot Capture 020 - Register -  localhost" src="https://github.com/user-attachments/assets/31a7fe13-f39a-461f-982d-e01cad4828f4" />
+
+Hierna begon ik met het in orde maken van de backend van het registratie formulier, dit ging met vallen en opstaan en met mijn server die vaker crashte dan ik op 2 handen kan tellen. Uiteindelijk was het met behulp van Codex voor het oplossen van problemen uiteindelijk gelukt:
+
+<img width="auto" height="auto" alt="Screenshot 2026-03-16 105124" src="https://github.com/user-attachments/assets/16d4d565-81a4-4cfe-8557-25432114a7c8" />
+
+Hierna was mijn volgende stap om de beveiliging te regelen van het registreren, voor meer informatie naar wat ik gebruikt heb zie bij het kopje Orienteren & Begrijpen mijn technische analyses. Ik begon met het Saniteren van alle text inputs die binnenkomen om zo cross site scripting te voorkomen en vijandigen scripts onschadelijk te maken. Met behulp van Codex schreef ik de functie "sanitizeTextInput" 
+
+<img width="auto" height="auto" alt="Screenshot 2026-03-19 134833" src="https://github.com/user-attachments/assets/53edc052-e8e6-49fa-a620-da4c297e3414" />
+
+In deze functie word eerst gecheckt of de gegeven input een string is, zo niet word er een lege string terug gegeven. Vervolgens word de xss package gebruikt om HTML of JavaScript code uit de input te halen. Vervolgens hebben we ook nog een Whitelist voor als bepaalde code wel is toegestaan, deze is in mijn functie leeg omdat geen enkele vorm van code in de inputs zijn toegestaan. Vervolgens word bij stripIgnoreTag alle HTML uit de input gehaald en blijft alleen de tekst nog over, dus <h1>Hallo</h1> word gewoon Hallo. Vervolgens word bij stripIgnoreTagBody alle scripts uit de input gehaald dus alles wat JavaScript bevat word compleet weg gehaald, dus <script>alert("xss")</script>Hoi word gewoon Hoi. Als laatste haalt Trim voor de netheid alle overbodige spaties in de input weg. Zo word laag voor laag alle input die schadelijke code bevat compleet onschadelijk gemaakt.
+
+Zie hier een klein testje:
 
 ## Evalueren
