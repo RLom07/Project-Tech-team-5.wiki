@@ -76,7 +76,8 @@ vragenlijst-vraag1 t/m 6:
 
 <img width="500" height="auto" alt="Scherm­afbeelding 2026-04-01 om 14 36 10" src="https://github.com/user-attachments/assets/d40dd2c1-727c-4751-b60e-8d2d12dd642d" />
 
-
+<strong>Een goed gesprek met Sonja</strong>
+In het voortgang gesprek van 19 maart als het goed is heb ik samen met Sonja gekeken naar deze code en plan van aanpak. Zij heeft mij verteld dat dit niet de juiste aanpak is. Dit was geen goed nieuws voor mij, met de deadline op komst en geen goed plan hoe ik dit aan ga pakken. Het backend coderen vind ik erg lastig en merk dat ik het ook een stuk minder leuk vind dan het frontend coderen. Sonja kwam met een goede oplossing: Laat deze gegenereerde matching functie staan en maak een andere functie die minder ingewikkeld is. Ik heb toen met mijn team gesproken over eventuele andere mogelijkheden en daar kwam uit dat ik een review functie kon maken.
 
 # Verbeelden en Conceptualiseren
 
