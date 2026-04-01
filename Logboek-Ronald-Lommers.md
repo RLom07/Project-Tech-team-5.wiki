@@ -217,4 +217,15 @@ Uitendelijk na veel overleg met elkaar kwamen we tot dit stijlblad, over de oran
 
 Eliza was daarintegen van mening dat als we deze kleur zouden kiezen onze stijl teveel weg zou gaan hebben van dat van Netflix. Nu was ik van mening dat dit niet een heel groot probleem zou zijn, toch dachten mijn teamgenoten daar anders over. Na wat overleg met elkaar kwamen we gezamelijk tot de conclusie dat oranje de betere kleur is voor onze website, we zijn tot deze kleur gekomen omdat Match ook Lucifer betekent in het engels. 
 
+
+### Scherm schetsen
+
+Tijdens het maken van het stijlblad zijn we al bezig gegaan met wat schermschetsen, hierin zijn we aan het experimentere geweest met verschillende kleuren en layouts. 
+
+<img width="auto" height="auto" alt="MacBook Pro 14_ - Home screen" src="https://github.com/user-attachments/assets/4f827c83-6668-4354-aaa1-90cbae37256c" />
+
+<img width="auto" height="auto" alt="MacBook Pro 14_ - Home screen2 0" src="https://github.com/user-attachments/assets/55ccec82-4fc8-433c-9bc7-eaf3659615cf" />
+
+<img width="auto" height="auto" alt="MacBook Pro 14_ - Home screen3 0" src="https://github.com/user-attachments/assets/51272f41-f5c6-4758-a20f-c5a963edd0cc" />
+
 ## Evalueren
