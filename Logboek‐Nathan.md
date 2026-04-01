@@ -6,9 +6,17 @@ Is de eerste en fundamentele competentie binnen de CMD-opleiding. Het houdt in d
 
 Ook verder in het project ben ik bezig geweest met de competentie Oriënteren en begrijpen. Zo heb ik doorgaans verschillende technische analyse uitgevoerd die mij hebben geholpen in het beter begrijpen van de logica die ik nodig had voor de functie. 
 
-# Technische analyse (matching functie)
+# Technische analyse (Matching functie)
+
+Ik ben begonnen met onderzoek doen naar de logica van de matching functie om zo een beter beeld te kunnen krijgen van hoe ik het zou moeten coderen. 
+
+De gebruiker vult eerst de vragenlijst in met voorkeuren zoals genre, sfeer, taal en periode. Daarna gebruikt het systeem die antwoorden om films te zoeken die daarbij passen in de API. Voor elke gevonden film wordt gekeken hoe goed die aansluit op de ingevulde voorkeuren. Op basis daarvan krijgt elke film een matchscore. Vervolgens worden de films van beste naar minst goede match gesorteerd. De film met de hoogste score wordt bovenaan getoond als beste match, en de andere films komen daaronder als alternatieven. 
+
+
 
 <img width="300" height="auto" alt="Scherm­afbeelding 2026-04-01 om 12 35 14" src="https://github.com/user-attachments/assets/38d4fc4e-2967-4ae9-a755-7f20cefc4ab4" />
+
+ 
 
 
 
