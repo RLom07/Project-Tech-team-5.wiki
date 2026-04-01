@@ -27,10 +27,37 @@ Ik heb Sonja gesproken in de les en die heeft mij geholpen de logica te vertalen
 
 
 <strong>Local storage:</strong>
-Ik heb gekeken naar hoe ik de antwoorden kon opsparen in de frontend en dan als geheel naar de backend kon sturen. Dit is eigenlijk een vrij simpel concept. Je kiest een naam waaronder je iets wilt opslaan, bijvoorbeeld antwoorden. Je geeft daar een waarde aan, bijvoorbeeld een object. De browser bewaart dat lokaal op het apparaat. Later kun je die waarde weer ophalen met dezelfde naam. Als je iets wilt aanpassen dan overschrijf je de oude waarde gewoon. 
+Ik heb gekeken naar hoe ik de antwoorden kon opsparen in de frontend en dan als geheel naar de backend kon sturen. Dit is eigenlijk een vrij simpel concept. Je kiest een naam waaronder je iets wilt opslaan, bijvoorbeeld antwoorden. Je geeft daar een waarde aan, bijvoorbeeld een object. De browser bewaart dat lokaal op het apparaat. Later kun je die waarde weer ophalen met dezelfde naam. Als je iets wilt aanpassen dan overschrijf je de oude waarde gewoon. Ik kon mijn geschreven code niet vinden maar het heeft er ongeveer zo uitgezien:
 
+function slaAntwoordOp(vraag, antwoord) {
+    localStorage.setItem(vraag, antwoord)
+}
+
+function kiesGenre(genre) {
+
+if (vragenForm && antwoordenInput) {
+    vragenForm.addEventListener("submit", () => {
+        antwoordenInput.value = localStorage.getItem("vragenlijst") || "{}"
+        const antwoorden = {
+            genre: localStorage.getItem("genre"),
+            sfeer: localStorage.getItem("sfeer"),
+            belangrijk: localStorage.getItem("belangrijk"),
+            periode: localStorage.getItem("periode"),
+            doelgroep: localStorage.getItem("doelgroep"),
+            taal: localStorage.getItem("taal")
+        }
+
+        antwoordenInput.value = JSON.stringify(antwoorden)
+    })
+}
+
+<strong>Serverzijde matching via query parameters:</strong>
+
+Sonja heeft mij ook verteld tijdens ons feedback moment dat de logische manier om te zoeken in onze API door middel van een query parameter zou zijn. Hierbij worden de voorkeuren van de gebruiker in de URL gezet als query parameters. Dan gaat de browser naar de resultaten pagina met die url en op basis daarvan zoekt de backend passende films. 
 
 <img width="300" height="auto" alt="Scherm­afbeelding 2026-04-01 om 12 35 14" src="https://github.com/user-attachments/assets/38d4fc4e-2967-4ae9-a755-7f20cefc4ab4" />
+
+
 
  
 
