@@ -1,25 +1,9 @@
-# Het logboek van Nathan
-
 ## Eigen ontwikkeling
 
 
 # Verbeelden en Conceptualiseren
 
-Tijdens de week van 9 maart heeft Kevin een API gevonden die passend is voor ons project. Het probleem met deze API is dat we misschien niet alle vragen kunnen meenemen in de matching wegens data die ontbreekt in de API. Wij hebben bijvoorbeeld de vraag "Zijn er onderwerpen die je wilt vermijden?" terwijl de API geen data heeft over de onderwerpen van de film. Mijn plan is nu om de vragen nu aan te passen op de data van de API. Ik heb aan Sonja gevraagd of het belangrijker is dat de matching correct werkt of dat we de beste vragen stellen om een goede match te vinden, het antwoord was dat de matching correct moest werken met de data.
-
-<img width="50%" height="auto" alt="Scherm­afbeelding 2026-03-17 om 11 21 01" src="https://github.com/user-attachments/assets/5b62a12a-8f04-4c2b-9e82-ca9bffd61688" />
-
-![IMG_8932](https://github.com/user-attachments/assets/47cdbc18-baed-4977-b5b1-90abe586961b)
-
-![IMG_8932](https://github.com/user-attachments/assets/6c4060a7-0892-4604-82f2-872c85f6b822)
-
-# feedback 19 maart
-Ik heb vandaag met Sonja gesproken over mijn functie binnen ons team. Ook heb ik laten zien waar ik op dit moment mee bezig ben. IK heb nu de volledige frontend van de pagina's af en ga vandaag beginnen aan de back-end. Sonja gaf als tip om gebruik te maken van de local storage met gebruik van frontend javascript om vervolgens de opgespaarde data te posten. 
-
-# Verbeelden en Conceptualiseren
-
-# 02-25-2026:
-Vandaag zijn wij als team aan de slag met het visualiseren van de vormgeving van onze website. We hebben een gezamenlijk Figma bestand waarin wij als team te werk gaan. Ik heb 6 verschillende lo-fi schermen uitgewerkt om een goed beeld te kunnen creëren van hoe ons concept er uit zou zien. Het is de bedoeling dat we deze donderdag presenteren aan Sonja Rouwhorst. De schermen die ik gemaakt heb zijn hieronder te zien.
+Vandaag zijn wij als team aan de slag met het verder verbeelden van ons concept en het visualiseren van de vormgeving van onze website. We hebben een gezamenlijk Figma bestand waarin wij als team te werk gaan. Ik heb 6 verschillende lo-fi schermen uitgewerkt om een goed beeld te kunnen creëren van hoe ons concept er uit zou zien. De schermen die ik heb gemaakt zijn hieronder te zien. Het doel van de lo-fi schermen is om ons concept snel om te zetten in een visuele structuur. Mijn taak was om de matching functie waar onze site om draait goed in beeld te brengen. Bij de lo-fi wireframes ligt de focus op de gebruiksvriendelijkheid (UX), logische opbouw en de gebruikersflow. Wat ook handig is aan deze wireframes is dat we goed gerichte feedback kunnen verzamelen van Sonja Rauwhorst aanstaande donderdag.
 
 <img width="50%" height="auto" alt="project-tech-home" src="https://github.com/user-attachments/assets/f590ef22-cba2-4dcc-9f56-aac8ac283c44" />
 
@@ -32,6 +16,30 @@ Vandaag zijn wij als team aan de slag met het visualiseren van de vormgeving van
 <img width="50%" height="auto" alt="project-tech-detail" src="https://github.com/user-attachments/assets/a489e2e9-d047-4f60-a6e2-a4a72760655d" />
 
 <img width="50%" height="auto" alt="project-tech-profiel" src="https://github.com/user-attachments/assets/5870f711-5ef0-4b55-8ee3-774bdf599cbf" />
+
+Eerste feedback moment met Sonja (Week 3): 
+
+- De wireframes zien er goed en duidelijk uit.
+- Uitleggen hoe op gebruikersdoelen zijn gekomen
+- Uitleg over gekozen license
+- Uitleg over hoe we op onze doelgroep zijn gekomen (mensen die we kennen? Interviews?)
+- Goede verdeling maken tussen wie wat doet (front-end, back-end)
+- 1 iemand boilerplate maken, rest Git clone > npm install
+- Uitleg over handelen van mogelijke routes
+- Uitleg data modeling (welke gegevens worden verzameld en gehouden)
+
+
+Tijdens de week van 9 maart heeft Kevin een API gevonden die passend is voor ons project. Het probleem met deze API is dat we misschien niet alle vragen kunnen meenemen in de matching wegens data die ontbreekt in de API. Wij hebben bijvoorbeeld de vraag "Zijn er onderwerpen die je wilt vermijden?" terwijl de API geen data heeft over de onderwerpen van de film. Mijn plan is nu om de vragen nu aan te passen op de data van de API. Ik heb aan Sonja gevraagd of het belangrijker is dat de matching correct werkt of dat we de beste vragen stellen om een goede match te vinden, het antwoord was dat de matching correct moest werken met de data.
+
+<img width="50%" height="auto" alt="Scherm­afbeelding 2026-03-17 om 11 21 01" src="https://github.com/user-attachments/assets/5b62a12a-8f04-4c2b-9e82-ca9bffd61688" />
+
+![IMG_8932](https://github.com/user-attachments/assets/47cdbc18-baed-4977-b5b1-90abe586961b)
+
+![IMG_8932](https://github.com/user-attachments/assets/6c4060a7-0892-4604-82f2-872c85f6b822)
+
+# feedback 19 maart
+Ik heb vandaag met Sonja gesproken over mijn functie binnen ons team. Ook heb ik laten zien waar ik op dit moment mee bezig ben. IK heb nu de volledige frontend van de pagina's af en ga vandaag beginnen aan de back-end. Sonja gaf als tip om gebruik te maken van de local storage met gebruik van frontend javascript om vervolgens de opgespaarde data te posten. 
+
 
 # 03-02-2026:
 
