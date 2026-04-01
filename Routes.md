@@ -2,25 +2,35 @@ De routes die we nodig hebben voor de features zijn:
 
 /index
 
-/index/matchform
+/movie/:id
 
-/index/matchform/matches
-
-/index/popular/:titleID
+/register
 
 /login
 
-/signup
+/indexingelogd
 
-/profile/:userID
+/profile
 
-/profile/:userID/matchform
+/profielaanpassen
 
-/profile/:userID/matchform/matches
+/uitloggen
 
-/profile/:userID/settings
+/review
 
-/profile/:userID/recentlywatched/:titleID
+/vragenlijst
 
-/profile/:userID/watchlist/:titleID
+/vragenlijst-vraag1
+
+/vragenlijst-vraag2
+
+/vragenlijst-vraag3
+
+/vragenlijst-vraag4
+
+/vragenlijst-vraag5
+
+/vragenlijst-vraag6
+
+/matching
 
