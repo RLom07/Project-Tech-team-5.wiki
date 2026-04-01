@@ -318,8 +318,14 @@ Vervolgens was de volgende stap het implementeren van de JavaScript om de meldin
 
 <img width="auto" height="auto" alt="Screenshot 2026-04-01 160937" src="https://github.com/user-attachments/assets/568ae024-25ac-473d-837c-bdbdc06fafac" />
 
-Als er op nee geklikt word sluit het menu zich gewoon weer, als er op ja word geklikt word het menu verzonden en word de backend in actie gezet. 
+Als er op nee geklikt word sluit het menu zich gewoon weer, als er op ja word geklikt word het menu verzonden en word de backend in actie gezet. Na dit was de Front-end voor deze functie compleet.
 
+<img width="auto" height="auto" alt="Screenshot 2026-04-01 131004" src="https://github.com/user-attachments/assets/b2935080-a9c6-4a5b-8252-9153a1dffd76" />
 
+Hierna was de volgende stap om de backend van deze functie te implementeren:
+
+<img width="auto" height="auto" alt="Screenshot 2026-04-01 160818" src="https://github.com/user-attachments/assets/be1aab39-1fe0-4d16-b29d-75ef451affb5" />
+
+Als eerst word er weer dubbel gecheckt of de gebruiker wel echt is ingelogd nogmaals om errors te voorkomen. Vervolgens word de gebruiker opgehaald uit de database en word het bevel aan de server gegeven om deze te verwijderen. Vervolgens word er gezocht naar de profiel foto van de gebruiker, deze word namelijk niet in de database maar in de webserver opgeslagen. Er worden verschillende methodes gebruikt om zo ervoor te zorgen dat ECHT de profiel foto verwijderd word en niet perongeluk een ander bestand in de webserver, dit uiteraard voor de veiligheid. Vervolgens als de profiel foto gevonden is word deze van de webserver verwijderd. Hierna word de sessie vernietigd en word de cookie verwijderd waarna de gebruiker terug zal worden gestuurd naar de homepage
 
 ## Evalueren
