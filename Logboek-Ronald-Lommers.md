@@ -209,7 +209,7 @@ Nadat we de User stories, Concepten en features hadden uitwerkt zijn in teamverb
 
 Beide vond ik persoonlijk inspiratievol maar niet op dezelfde manier, IMDB vond ik een goedde donkere bioscoop stijl hebben die wij ook goed zouden kunnen toepassen in Cinematch. Rotten Tomatoes vond ik juist een goedde inspiratie van hoe we het vooral NIET moeten doen, ik vond de website verouderd en het kleuren pallet niet prettig. 
 
-<img width="5345" height="3642" alt="Stijlblad (1)" src="https://github.com/user-attachments/assets/78cd0a55-f0a4-4ebc-a9e9-9cc9ac46cece" />
+<img width="auto" height="auto" alt="Stijlblad (1)" src="https://github.com/user-attachments/assets/78cd0a55-f0a4-4ebc-a9e9-9cc9ac46cece" />
 
 Uitendelijk na veel overleg met elkaar kwamen we tot dit stijlblad, over de oranje knoppen hadden Eliza en ik nog een discussie. Ik wilde namelijk de knoppen "Bioscoop stoel rood" maken, dit vind ik leuk en passend voor cinematch omdat je dan een soort bios sfeer creeerd door het donkeren kleuren pallet samen met het rood van de stoelen. 
 
