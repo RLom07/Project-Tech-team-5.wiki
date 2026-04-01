@@ -310,6 +310,16 @@ Ook hier word eerst gekeken of de gebruiker wel echt is ingelogd om zo errors te
 
 Vervolgens als er een wachtwoord is opgegeven word deze versleuteld met bcrypt voordat deze naar de database verzonden word. Na dit alles worden de nieuwe gegevens geupdate in de database (updateOne).
 
+Hierna was het tijd voor de laatste stap, dit was dat een gebruiker definitief het account kan verwijderen. Ik begon met het implementeren van wat er gebeurd als er op de verwijderen knop geklikt word. Er moet dan namelijk een melding verschijnen dat de gebruiker vraagt of ze zeker weten dat ze hun account willen verwijderen en verteld dat dit niet meer ongedaan kan worden gemaakt. Ik maakt hier eerst de HTML voor.
+
+<img width="auto" height="auto" alt="Screenshot 2026-04-01 174300" src="https://github.com/user-attachments/assets/8b8008ac-4922-4bc2-8b11-e14484524ba2" />
+
+Vervolgens was de volgende stap het implementeren van de JavaScript om de melding te laten verschijnen: 
+
+<img width="auto" height="auto" alt="Screenshot 2026-04-01 160937" src="https://github.com/user-attachments/assets/568ae024-25ac-473d-837c-bdbdc06fafac" />
+
+Als er op nee geklikt word sluit het menu zich gewoon weer, als er op ja word geklikt word het menu verzonden en word de backend in actie gezet. 
+
 
 
 ## Evalueren
