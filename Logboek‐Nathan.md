@@ -53,13 +53,16 @@ if (vragenForm && antwoordenInput) {
 
 <strong>Serverzijde matching via query parameters:</strong>
 
-Sonja heeft mij ook verteld tijdens ons feedback moment dat de logische manier om te zoeken in onze API door middel van een query parameter zou zijn. Hierbij worden de voorkeuren van de gebruiker in de URL gezet als query parameters. Dan gaat de browser naar de resultaten pagina met die url en op basis daarvan zoekt de backend passende films. 
+Sonja heeft mij tijdens het feedbackmoment ook verteld dat een logische manier om in onze API te zoeken via query parameters zou zijn. Daarbij worden de voorkeuren van de gebruiker in de URL gezet als query parameters. Vervolgens gaat de browser naar de resultatenpagina met die URL, en op basis van die parameters zoekt de backend naar passende films. Op dat punt liep ik een beetje vast, omdat ik nog niet goed wist hoe ik in server.js een functie moest schrijven die deze gegevens goed uitleest en verwerkt. Ik had als oplossing bedacht om de code te laten genereren door Chatgpt en deze dan vervolgens te leren begrijpen om het vervolgens zelf opnieuw te maken.
 
 <img width="300" height="auto" alt="Scherm­afbeelding 2026-04-01 om 12 35 14" src="https://github.com/user-attachments/assets/38d4fc4e-2967-4ae9-a755-7f20cefc4ab4" />
 
 
-
+De gegenereerde matching functie van chatgpt kreeg deze opbouw: 
  
+<img width="500" height="auto" alt="Scherm­afbeelding 2026-04-01 om 14 33 20" src="https://github.com/user-attachments/assets/0aad5aa7-a099-494a-a590-ebb73a90e152" />
+
+<img width="500" height="auto" alt="Scherm­afbeelding 2026-04-01 om 14 34 21" src="https://github.com/user-attachments/assets/ba0b0281-f09a-42fa-8973-135cdfc41651" />
 
 
 
