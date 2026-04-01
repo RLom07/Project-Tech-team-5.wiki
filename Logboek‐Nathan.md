@@ -60,16 +60,20 @@ Sonja heeft mij tijdens het feedbackmoment ook verteld dat een logische manier o
 
 De gegenereerde matching functie van chatgpt kreeg deze opbouw: 
  
-Main.js
+Main.js:
+
 <img width="500" height="auto" alt="Scherm­afbeelding 2026-04-01 om 14 33 20" src="https://github.com/user-attachments/assets/0aad5aa7-a099-494a-a590-ebb73a90e152" />
 
-server.js
+server.js:
+
 <img width="500" height="auto" alt="Scherm­afbeelding 2026-04-01 om 14 34 21" src="https://github.com/user-attachments/assets/ba0b0281-f09a-42fa-8973-135cdfc41651" />
 
-matching.ejs
+matching.ejs:
+
 <img width="500" height="auto" alt="Scherm­afbeelding 2026-04-01 om 14 36 41" src="https://github.com/user-attachments/assets/2b33f1f8-e22c-4b80-ac21-f604d4adad98" />
 
-vragenlijst-vraag1 t/m 6
+vragenlijst-vraag1 t/m 6:
+
 <img width="500" height="auto" alt="Scherm­afbeelding 2026-04-01 om 14 36 10" src="https://github.com/user-attachments/assets/d40dd2c1-727c-4751-b60e-8d2d12dd642d" />
 
 
