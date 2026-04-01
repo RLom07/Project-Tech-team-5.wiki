@@ -79,6 +79,18 @@ vragenlijst-vraag1 t/m 6:
 # Een goed gesprek met Sonja
 In het voortgang gesprek van 19 maart als het goed is heb ik samen met Sonja gekeken naar deze code en plan van aanpak. Zij heeft mij verteld dat dit niet de juiste aanpak is. Dit was geen goed nieuws voor mij, met de deadline op komst en geen goed plan hoe ik dit aan ga pakken. Het backend coderen vind ik erg lastig en merk dat ik het ook een stuk minder leuk vind dan het frontend coderen. Sonja kwam met een goede oplossing: Laat deze gegenereerde matching functie staan en maak een andere functie die minder ingewikkeld is. Ik heb toen met mijn team gesproken over eventuele andere mogelijkheden en daar kwam uit dat ik een review functie kon maken.
 
+# Technische analyse (review functie)
+
+Ik ben begonnen met onderzoeken hoe de logica van de review functie eruit zou moeten zien. Eerst wilde ik goed begrijpen welke onderdelen daarvoor nodig waren in zowel de frontend als de backend. Het moest mogelijk zijn dat een gebruiker een review invult in een formulier, dat deze gegevens veilig naar de server worden gestuurd, en dat de review daarna weer zichtbaar wordt op de website. Later kwamen hier nog een aantal problemen mee met de /login omdat ik perse wilde dat een gebruiker ingelogd was als hij een review schreef.
+
+De basislogica van de reviewfunctie is als volgt. Een gebruiker vult een formulier in met zijn naam, een titel, tekst en rating van 1 tot en met 5. Daarna worden deze gegevens naar de backend gestuurd. In de backend wordt gecontroleerd of alle velden correct zijn ingevuld en of de gebruiker is ingelogd. Vervolgens wordt de review opgeslagen in onze mongodb database. Zodra de review is opgeslagen, kan deze weer worden opgehaald en getoond op de homepage. Als de review van de ingelogde gebruiker zelf is wil ik de mogelijk toevoegen om deze weer te kunnen verwijderen.
+
+Om dit goed op te zetten heb ik eerst gekeken naar hoe formulierdata vanuit de frontend naar de backend wordt gestuurd. Daarna heb ik onderzocht hoe ik die gegevens in MongoDB kon opslaan en later weer kon ophalen om te tonen in de views. Ook moest ik nadenken over validatie, zodat een review niet leeg kan zijn en een rating alleen binnen een geldige waarde ingevoerd kan worden.
+
+Ik ben op zoek gegaan naar een full-stack CRUD tutorial met formulier + API + database. Ik ben gestuit op de volgende bronnen: https://www.youtube.com/watch?v=4nKWREmCvsE, https://scrimba.com/fullstack-path-c0fullstack en https://scrimba.com/learn-nodejs-c00ho9qqh6. Om te beginnen heb ik een simpele html pagina gemaakt met een review formulier. In de img hieronder kan je het review form zien. 
+
+<img width="50%" height="auto" alt="Scherm­afbeelding 2026-03-27 om 18 00 51" src="https://github.com/user-attachments/assets/a8ba3ee8-636b-4d37-9d61-4e02efca34df" />
+
 # Verbeelden en Conceptualiseren
 
 Vandaag zijn wij als team aan de slag met het verder verbeelden van ons concept en het visualiseren van de vormgeving van onze website. We hebben een gezamenlijk Figma bestand waarin wij als team te werk gaan. Ik heb 6 verschillende lo-fi schermen uitgewerkt om een goed beeld te kunnen creëren van hoe ons concept er uit zou zien. De schermen die ik heb gemaakt zijn hieronder te zien. Het doel van de lo-fi schermen is om ons concept snel om te zetten in een visuele structuur. Mijn taak was om de matching functie waar onze site om draait goed in beeld te brengen. Bij de lo-fi wireframes ligt de focus op de gebruiksvriendelijkheid (UX), logische opbouw en de gebruikersflow. Wat ook handig is aan deze wireframes is dat we goed gerichte feedback kunnen verzamelen van Sonja Rauwhorst aanstaande donderdag.
@@ -166,11 +178,8 @@ Vandaag ben ik aan de slag gegaan met de breadcrumbs voor de vragenlijst. Het is
 
 Vandaag heb ik de matching functie van de website werkend gekregen door de code te laten genereren door chatgpt. Mijn idee was het om te kijken naar de logica en de code dan zelf op te bouwen. Na een feedback gesprek met Sonja is de conclusie getrokken dat het een vrij ingewikkelde functie is als ik vast wil houden aan het ontwerp. Het idee is nu om een andere functie uit te werken namelijk de review achter laten functie. 
 
-# 03-27-2026:  
 
-Ik heb vandaag onderzoek gedaan naar wat de meest logische manier is om een review pagina te maken. Ik ben op zoek gegaan naar een full-stack CRUD tutorial met formulier + API + database. Ik ben gestuit op de volgende bronnen: https://www.youtube.com/watch?v=4nKWREmCvsE, https://scrimba.com/fullstack-path-c0fullstack en https://scrimba.com/learn-nodejs-c00ho9qqh6. Om te beginnen heb ik een simpele html pagina gemaakt met een review formulier om te kijken of ik het werken zou kunnen krijgen. In de img hieronder kan je de pagina zien. 
 
-<img width="50%" height="auto" alt="Scherm­afbeelding 2026-03-27 om 18 00 51" src="https://github.com/user-attachments/assets/a8ba3ee8-636b-4d37-9d61-4e02efca34df" />
 
 
 ## User Interface Principes
