@@ -6,7 +6,7 @@ Is de eerste en fundamentele competentie binnen de CMD-opleiding. Het houdt in d
 
 Ook verder in het project ben ik bezig geweest met de competentie Oriënteren en begrijpen. Zo heb ik doorgaans verschillende technische analyse uitgevoerd die mij hebben geholpen in het beter begrijpen van de logica die ik nodig had voor de functie. 
 
-# Technische analyse (Matching functie)
+# Technische analyse en proces (Matching functie)
 
 Ik ben begonnen met onderzoek doen naar de logica van de matching functie om zo een beter beeld te kunnen krijgen van hoe ik het zou moeten coderen. 
 
@@ -79,7 +79,7 @@ vragenlijst-vraag1 t/m 6:
 # Een goed gesprek met Sonja
 In het voortgang gesprek van 19 maart als het goed is heb ik samen met Sonja gekeken naar deze code en plan van aanpak. Zij heeft mij verteld dat dit niet de juiste aanpak is. Dit was geen goed nieuws voor mij, met de deadline op komst en geen goed plan hoe ik dit aan ga pakken. Het backend coderen vind ik erg lastig en merk dat ik het ook een stuk minder leuk vind dan het frontend coderen. Sonja kwam met een goede oplossing: Laat deze gegenereerde matching functie staan en maak een andere functie die minder ingewikkeld is. Ik heb toen met mijn team gesproken over eventuele andere mogelijkheden en daar kwam uit dat ik een review functie kon maken.
 
-# Technische analyse (review functie)
+# Technische analyse en proces (review functie)
 
 Ik ben begonnen met onderzoeken hoe de logica van de review functie eruit zou moeten zien. Eerst wilde ik goed begrijpen welke onderdelen daarvoor nodig waren in zowel de frontend als de backend. Het moest mogelijk zijn dat een gebruiker een review invult in een formulier, dat deze gegevens veilig naar de server worden gestuurd, en dat de review daarna weer zichtbaar wordt op de website. Later kwamen hier nog een aantal problemen mee met de /login omdat ik perse wilde dat een gebruiker ingelogd was als hij een review schreef.
 
