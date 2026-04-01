@@ -199,4 +199,17 @@ Ik was blij om zelf de Login / Registratie en de CRUD op mij te mogen nemen. Zoa
 
 ## Prototype en Uitwerken
 
+### Stijlblad
+
+Nadat we de User stories, Concepten en features hadden uitwerkt zijn in teamverband aan de slag gegaan met het stijl blad. Hier begonnen we mee door te kijken naar al bestaande platforms met films als IMDB en Rotten Tomatoes.
+
+<img width="1898" height="924" alt="Screenshot 2026-04-01 120743" src="https://github.com/user-attachments/assets/e60f286d-d1b2-44aa-89a6-dfdbe58c4a58" />
+
+<img width="1098" height="838" alt="Screenshot 2026-04-01 120828" src="https://github.com/user-attachments/assets/99b81417-6df6-4544-9072-1f47456e63db" />
+
+
+<img width="5345" height="3642" alt="Stijlblad (1)" src="https://github.com/user-attachments/assets/78cd0a55-f0a4-4ebc-a9e9-9cc9ac46cece" />
+
+
+
 ## Evalueren
