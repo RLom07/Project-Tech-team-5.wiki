@@ -1,5 +1,16 @@
 ## Eigen ontwikkeling
 
+# Oriënteren en begrijpen
+
+Is de eerste en fundamentele competentie binnen de CMD-opleiding. Het houdt in dat de ontwerper de context van een ontwerpvraagstuk grondig onderzoekt, de behoeften van de gebruiker begrijpt en de belangen van belanghebbenden (stakeholders) in kaart brengt voordat er oplossingen worden bedacht. Dit hebben wij gedaan door middel van brainstorming, onderzoek naar de gebruikersbelangen en doelgroep en Job stories & Requirements uit te werken. 
+
+Ook verder in het project ben ik bezig geweest met de competentie Oriënteren en begrijpen. Zo heb ik doorgaans verschillende technische analyse uitgevoerd die mij hebben geholpen in het beter begrijpen van de logica die ik nodig had voor de functie. 
+
+# Technische analyse (matching functie)
+
+<img width="300" height="auto" alt="Scherm­afbeelding 2026-04-01 om 12 35 14" src="https://github.com/user-attachments/assets/38d4fc4e-2967-4ae9-a755-7f20cefc4ab4" />
+
+
 
 # Verbeelden en Conceptualiseren
 
