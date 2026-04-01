@@ -187,3 +187,8 @@ We hebben eerst alle schermen als hi-fi in Figma uitgewerkt zodat we allemaal pr
 ### film detail
 <img width="300" height="auto" alt="MacBook Pro 14_ - Detailpagina" src="https://github.com/user-attachments/assets/fa5b286c-2f44-4b15-8d74-4d902d6f1d08" />
 
+### Site review
+
+<img width="300" height="auto" alt="Scherm­afbeelding 2026-04-01 om 11 41 28" src="https://github.com/user-attachments/assets/22f46894-6df9-4fcb-96f5-e30a958c657b" />
+
+
