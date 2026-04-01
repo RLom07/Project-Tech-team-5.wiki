@@ -12,6 +12,20 @@ Ik ben begonnen met onderzoek doen naar de logica van de matching functie om zo 
 
 De gebruiker vult eerst de vragenlijst in met voorkeuren zoals genre, sfeer, taal en periode. Daarna gebruikt het systeem die antwoorden om films te zoeken die daarbij passen in de API. Voor elke gevonden film wordt gekeken hoe goed die aansluit op de ingevulde voorkeuren. Op basis daarvan krijgt elke film een matchscore. Vervolgens worden de films van beste naar minst goede match gesorteerd. De film met de hoogste score wordt bovenaan getoond als beste match, en de andere films komen daaronder als alternatieven. 
 
+Al snel kwam in erachter dat er weinig specifieke informatie te vinden was maar dat ik eerder zou moeten kijken naar tutorials (zoals NestJS matchmaking),artikelen over matching algoritmes, backend development guides. Ik heb een scrimba cursus een kans gegeven maar kwam al snel tot de conclusie dat het te brede informatie was waarvan alleen bepaalde delen mij verder zouden helpen met mijn matching functie.
+Ik heb Sonja gesproken in de les en die heeft mij geholpen de logica te vertalen naar code. Ik heb een lijstje gemaakt van hoe de functie zou moeten werken:
+
+1. De gebruiker vult de vragenlijst in.
+2. Elke keuze wordt in de browser opgeslagen in localStorage via frontend JavaScript.
+3. Bij de laatste vraag wordt dit antwoordenobject via een POST verstuurd naar de resultatenpagina.
+4. In de backend wordt een functie gebruikt om de antwoorden uit te lezen.
+5. Daarna worden de antwoorden omgezet naar filters, zoals genre, taal, periode en doelgroep.
+6. Met die filters haalt de backend een lijst films op uit de API.
+7. Voor elke film haalt de backend extra informatie op, zoals poster, titel en beschrijving.
+8. Vervolgens wordt per film een matchpercentage berekend op basis van hoe goed de film aansluit op de ingevulde voorkeuren.
+9. De film met de hoogste match wordt bovenaan getoond als beste match, en de overige matches worden daaronder weergegeven.
+
+
 
 
 <img width="300" height="auto" alt="Scherm­afbeelding 2026-04-01 om 12 35 14" src="https://github.com/user-attachments/assets/38d4fc4e-2967-4ae9-a755-7f20cefc4ab4" />
