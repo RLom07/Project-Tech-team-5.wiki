@@ -283,4 +283,33 @@ Hierna was het tijd om de backend van het login formulier te implementeren, hier
 
 Hoe de logica van het login formulier kort gezegd werkt is als volgt: Wanneer er op de update knop geklikt word worden de gegevens uit het formulier opgehaald en gesanitized. Vervolgens word er aan de hand van de email in de database gezocht (findOne) naar de bijbehorende gebruiker, mocht deze er niet zijn word er een error 401 terug gegeven. Mocht de user wel gevonden worden word het ingevoerde wachtwoord vergeleken (compare) met het wachtwoord in de database, als deze niet exact gelijk is word er een error 401 terug gegeven. Mocht deze wel gelijk zijn word er een sessie aangemaakt en word de gebruiker naar de indexingelogd gestuurd of naar next wat een pagina is wat een gebruiker eerder probeerde te bezoeken maar niet kon omdat deze niet ingelogd is. 
 
+Na deze dingen geimplementeerd te hebben was het tijd voor de CRUD oftueel de profiel aanpassen feature. Als aller eerste begon ik met de Front-end op de zelfde manier als de eerdere 2 features:
+
+<img width="auto" height="auto" alt="FireShot Capture 021 - Profiel aanpassen -  localhost" src="https://github.com/user-attachments/assets/653851e8-46a9-4af4-b265-35335f9be487" />
+
+Hierna was de volgende stap om de backend van het formulier in orde te gaan maken, de eerste stap was om de huidige gegevens op te halen uit de database en in het formulier te tonen. Alle gebruikers krijgen als ze een account aanmaken een default profiel foto, deze word hier ook mee gegeven:
+
+<img width="auto" height="auto" alt="Screenshot 2026-04-01 160657" src="https://github.com/user-attachments/assets/6d5499c2-1543-4cb8-ad28-09f4bd968147" />
+
+Hoe deze code simpel gezegd werkt is als volgt: als aller eerst word er gecheckt of de gebruiker wel is ingelogd, dit gebeurd aan de hand van te checken of er wel een sessie is. Zo niet dan word de gebruiker terug gestuurd naar de login pagina maar krijgt deze wel een next mee zodat als er word ingelogd ze meteen terug belanden op de profiel aanpassen pagina. Vervolgens word er in de database gezocht naar de voornaam, achternaam, email en profiel foto van de gebruiker. Als de profiel foto niet kan worden gevonden word er terug gevallen op de default profiel foto. 
+
+Vervolgens kwam een erg lastig onderdeel, dit was het kunnen uploaden van de profiel foto. Dit probeerde ik te gaan doen met Multer, alleen was dit absoluut geen eenvoudig iets. Tekens ging er iets verkeerd en kreeg ik verschillende errors waarna mijn server crashte, helaas ben ik tijdens dit process in de ban van de hyperfocus en frustratie vergeten hier foto's van te nemen. Uiteindelijk is het met behulp van Codex alsnog gelukt om deze feature werkend te krijgen:
+
+<img width="auto" height="auto" alt="Screenshot 2026-04-01 160728" src="https://github.com/user-attachments/assets/3928f905-6e4d-492e-9988-36afd0aadf57" />
+
+
+<img width="auto" height="auto" alt="Screenshot 2026-04-01 170550" src="https://github.com/user-attachments/assets/e48014e1-0b8d-4795-896e-91b7e7bb8a55" />
+
+Nadat dit uiteindelijk gelukt was was de volgende stap om de update functie te implementeren, dit ging eenvoudiger maar niet zonder slag of stoot:
+
+<img width="auto" height="auto" alt="Screenshot 2026-04-01 160757" src="https://github.com/user-attachments/assets/14139493-9732-4819-85e4-35d2c1008aea" />
+
+Ook hier word eerst gekeken of de gebruiker wel echt is ingelogd om zo errors te voorkomen. Vervolgens worden de inputs opgehaald vanuit het formulier en opgeslagen in de updates const, dit zodat als er velden leeg zijn deze gewoon niet worden meegenomen. Nadat de inputs zijn opgehaald worden de wel ingevoerde inputs verder verwerkt, eerst worden deze gesanitized, word de email daarnast ook gevalideerd, dit gebeurd trouwens door te checken of de gegeven email provider in de lijst met email providers staat, zo niet is deze niet geldig:
+
+<img width="auto" height="auto" alt="Screenshot 2026-04-01 172400" src="https://github.com/user-attachments/assets/3db8d3e5-bc20-42ed-9e6a-c0a6b30befa1" />
+
+Vervolgens als er een wachtwoord is opgegeven word deze versleuteld met bcrypt voordat deze naar de database verzonden word. Na dit alles worden de nieuwe gegevens geupdate in de database (updateOne).
+
+
+
 ## Evalueren
