@@ -273,4 +273,14 @@ Zie hier een klein testje:
 
 <img width="616" height="195" alt="Screenshot 2026-04-01 134726" src="https://github.com/user-attachments/assets/3f7f52d1-ae8f-469b-aa71-96906219f3b7" />
 
+Na dit te hebben geimplementeerd was het tijd voor het developen van de login feature. Ik begon net als registreren met het opzetten van de Front-End door wat code te hergebruiken van de registratie feature en de layout goed te maken met grid.
+
+<img width="auto" height="auto" alt="FireShot Capture 019 - Login -  localhost" src="https://github.com/user-attachments/assets/6e664ee1-bdc0-407d-9ac1-da13e2d6bfa2" />
+
+Hierna was het tijd om de backend van het login formulier te implementeren, hierbij gebruikte ik voor de veiligheid opnieuw de sanitizeTextInput functie om zo vijandige input onschadelijk te maken. 
+
+<img width="auto" height="auto" alt="Screenshot 2026-04-01 153640" src="https://github.com/user-attachments/assets/71f0ba9f-349a-4f9d-820a-0521a3ca491d" />
+
+Hoe de logica van het login formulier kort gezegd werkt is als volgt: Wanneer er op de update knop geklikt word worden de gegevens uit het formulier opgehaald en gesanitized. Vervolgens word er aan de hand van de email in de database gezocht (findOne) naar de bijbehorende gebruiker, mocht deze er niet zijn word er een error 401 terug gegeven. Mocht de user wel gevonden worden word het ingevoerde wachtwoord vergeleken (compare) met het wachtwoord in de database, als deze niet exact gelijk is word er een error 401 terug gegeven. Mocht deze wel gelijk zijn word er een sessie aangemaakt en word de gebruiker naar de indexingelogd gestuurd of naar next wat een pagina is wat een gebruiker eerder probeerde te bezoeken maar niet kon omdat deze niet ingelogd is. 
+
 ## Evalueren
