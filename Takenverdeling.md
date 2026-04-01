@@ -1,6 +1,6 @@
 # Home pagina
 - Eliza
-> features: dynamische 'most populair' sectie bij homepagina
+> Features: dynamische 'most populair' sectie bij homepagina
 
 # CRUD (Profiel)
 - Ronald
@@ -8,17 +8,9 @@
 # Login / Registreren
 - Ronald
 
-# Profielpagina
+# Profielpagina met Favorites, Recently watched en Watchlist
 - Kevin
-
-# Carousel
-- Kevin
-
-# Zoekfunctie
-- Kevin
-
-# Sorteren/Lijstweergave
-- Kevin
+> Features: Carousel(s), lijstweergaves, zoekfunctie, sorteerfunctie, film verwijderen uit lijst(en)
 
 # Vragenlijst
 - Nathan
@@ -28,16 +20,13 @@
 
 # Film detailpagina
 - Eliza
-> feautures: Uit API opgehaalde filmgegevens, ratings, credits, streamingdiensten en trailers.
+> Features: Uit API opgehaalde filmgegevens, ratings, credits, streamingdiensten en trailers.
 
 # Styling
 - Eliza
 - Ronald
 - Kevin
 - Nathan
-
-# Watchlist
-- Undefined
 
 # Review
 - Nathan
