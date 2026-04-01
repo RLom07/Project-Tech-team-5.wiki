@@ -26,6 +26,8 @@ Ik heb Sonja gesproken in de les en die heeft mij geholpen de logica te vertalen
 9. De film met de hoogste match wordt bovenaan getoond als beste match, en de overige matches worden daaronder weergegeven.
 
 
+<strong>Local storage:</strong>
+Ik heb gekeken naar hoe ik de antwoorden kon opsparen in de frontend en dan als geheel naar de backend kon sturen. Dit is eigenlijk een vrij simpel concept. Je kiest een naam waaronder je iets wilt opslaan, bijvoorbeeld antwoorden. Je geeft daar een waarde aan, bijvoorbeeld een object. De browser bewaart dat lokaal op het apparaat. Later kun je die waarde weer ophalen met dezelfde naam. Als je iets wilt aanpassen dan overschrijf je de oude waarde gewoon. 
 
 
 <img width="300" height="auto" alt="Scherm­afbeelding 2026-04-01 om 12 35 14" src="https://github.com/user-attachments/assets/38d4fc4e-2967-4ae9-a755-7f20cefc4ab4" />
