@@ -228,4 +228,21 @@ Tijdens het maken van het stijlblad zijn we al bezig gegaan met wat schermschets
 
 <img width="auto" height="auto" alt="MacBook Pro 14_ - Home screen3 0" src="https://github.com/user-attachments/assets/51272f41-f5c6-4758-a20f-c5a963edd0cc" />
 
+Nadat we gezamelijk het stijlblad hadden opgezet en een algemene stijling hadden ontworpen was het voor mij tijd om mijn eigen features vorm te geven. 
+Dit zijn mijn eerste versies:
+
+<img width="auto" height="auto" alt="MacBook Pro 14_ - registreren" src="https://github.com/user-attachments/assets/5027218e-a934-4912-94c5-eea1dbd4075f" />
+
+<img width="1512" height="1963" alt="MacBook Pro 14_ - inloggen" src="https://github.com/user-attachments/assets/498bbb26-a4c0-4cd6-afa4-5d5733c2d4eb" />
+
+Deze versies gingen echter al snel de prullenbak in. Na met het team eens goed overlegt te hebben over welke data we van eem gebruiker precies willen opslaan heb ik deze features herontworpen en de andere feature ook meteen ontworpen:
+
+<img width="auto" height="auto" alt="MacBook Pro 14_ - Registreer" src="https://github.com/user-attachments/assets/af45920b-c205-48fc-a438-88778fa1fe1c" />
+
+<img width="auto" height="auto" alt="MacBook Pro 14_ - Login" src="https://github.com/user-attachments/assets/39b6e35f-b8df-4efa-998f-b5d2367542fe" />
+
+<img width="auto" height="auto" alt="MacBook Pro 14_ - Profiel aanpassen" src="https://github.com/user-attachments/assets/83af7a61-2959-419a-86fd-b15d477f8b14" />
+
+<img width="auto" height="auto" alt="MacBook Pro 14_ - Profiel aanpassen2 0" src="https://github.com/user-attachments/assets/d0c1e04c-97bd-42d3-8009-fd7507016d5d" />
+
 ## Evalueren
