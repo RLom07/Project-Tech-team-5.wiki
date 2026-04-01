@@ -2,6 +2,6 @@
 
 # Verbeelden en conceptualiseren
 
-# Uitwerken en prototypen
+# Prototype en uitwerken
 
-# evalueren
+# Evalueren
