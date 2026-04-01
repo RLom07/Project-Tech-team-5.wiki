@@ -207,9 +207,14 @@ Nadat we de User stories, Concepten en features hadden uitwerkt zijn in teamverb
 
 <img width="1098" height="838" alt="Screenshot 2026-04-01 120828" src="https://github.com/user-attachments/assets/99b81417-6df6-4544-9072-1f47456e63db" />
 
+Beide vond ik persoonlijk inspiratievol maar niet op dezelfde manier, IMDB vond ik een goedde donkere bioscoop stijl hebben die wij ook goed zouden kunnen toepassen in Cinematch. Rotten Tomatoes vond ik juist een goedde inspiratie van hoe we het vooral NIET moeten doen, ik vond de website verouderd en het kleuren pallet niet prettig. 
 
 <img width="5345" height="3642" alt="Stijlblad (1)" src="https://github.com/user-attachments/assets/78cd0a55-f0a4-4ebc-a9e9-9cc9ac46cece" />
 
+Uitendelijk na veel overleg met elkaar kwamen we tot dit stijlblad, over de oranje knoppen hadden Eliza en ik nog een discussie. Ik wilde namelijk de knoppen "Bioscoop stoel rood" maken, dit vind ik leuk en passend voor cinematch omdat je dan een soort bios sfeer creeerd door het donkeren kleuren pallet samen met het rood van de stoelen. 
 
+<img width="398" height="90" alt="Frame 12" src="https://github.com/user-attachments/assets/074b28cb-cbcd-463b-bc55-bc296ab13c08" />
+
+Eliza was daarintegen van mening dat als we deze kleur zouden kiezen onze stijl teveel weg zou gaan hebben van dat van Netflix. Nu was ik van mening dat dit niet een heel groot probleem zou zijn, toch dachten mijn teamgenoten daar anders over. Na wat overleg met elkaar kwamen we gezamelijk tot de conclusie dat oranje de betere kleur is voor onze website, we zijn tot deze kleur gekomen omdat Match ook Lucifer betekent in het engels. 
 
 ## Evalueren
