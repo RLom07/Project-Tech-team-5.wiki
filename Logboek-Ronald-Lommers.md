@@ -245,6 +245,10 @@ Deze versies gingen echter al snel de prullenbak in. Na met het team eens goed o
 
 <img width="auto" height="auto" alt="MacBook Pro 14_ - Profiel aanpassen2 0" src="https://github.com/user-attachments/assets/d0c1e04c-97bd-42d3-8009-fd7507016d5d" />
 
-In de eerste instantie wilde we gebruikers in laten loggen aan de hand van een gebruikersnaam, echter hebben we uiteindelijk besloten om in plaats van een gebruikersnaam gebruikers in te laten loggen met een Email. Dit omdat naast dat een email uniek is voor alleen een specifieke gebruiker deze ook kan worden gebruikt voor communicatie.
+In de eerste instantie wilde we gebruikers in laten loggen aan de hand van een gebruikersnaam, echter hebben we uiteindelijk besloten om in plaats van een gebruikersnaam gebruikers in te laten loggen met een Email. Dit omdat naast dat een email uniek is voor alleen een specifieke gebruiker deze ook kan worden gebruikt voor communicatie. Ook heb ik stiekem hier het "Bioscoop stoel rood" alsnog in verwerkt voor de account verwijderen knop.
+
+### Werkend Prototype
+
+<img width="auto" height="auto" alt="FireShot Capture 020 - Register -  localhost" src="https://github.com/user-attachments/assets/31a7fe13-f39a-461f-982d-e01cad4828f4" />
 
 ## Evalueren
