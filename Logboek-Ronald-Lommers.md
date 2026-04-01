@@ -9,33 +9,33 @@ Vandaag hebben we de website gezamelijk meer vormgegeven, we hebben een algemene
 ## 10 - 03 - 2026
 Vandaag heb ik verder gewerkt aan de Front End van het registreer formulier, het was nog een behoorlijke uitdaging om alles op de grid goed te krijgen. Uiteindelijk is dit gelukt, volgende les zal ik verder werken aan het stylen van de elementen in het formulier.
 
-<img width="auto" height="956" alt="Screenshot 2026-03-12 144421" src="https://github.com/user-attachments/assets/d10f87b8-59f7-4bec-ab5c-2b39b4ca94cc" />
-<img width="auto" height="962" alt="Screenshot 2026-03-12 144448" src="https://github.com/user-attachments/assets/ba38a0b6-42d9-4ab4-9fbf-8e41e0967bc5" />
-<img width="auto" height="939" alt="Screenshot 2026-03-12 144510" src="https://github.com/user-attachments/assets/0a92a514-9070-4ca5-9426-43cc811f5d21" />
-<img width="auto" height="938" alt="Screenshot 2026-03-12 144546" src="https://github.com/user-attachments/assets/a335c0d2-5e68-47d2-94b3-d7e9ccc6b273" />
+<img width="auto" height="auto" alt="Screenshot 2026-03-12 144421" src="https://github.com/user-attachments/assets/d10f87b8-59f7-4bec-ab5c-2b39b4ca94cc" />
+<img width="auto" height="auto" alt="Screenshot 2026-03-12 144448" src="https://github.com/user-attachments/assets/ba38a0b6-42d9-4ab4-9fbf-8e41e0967bc5" />
+<img width="auto" height="auto" alt="Screenshot 2026-03-12 144510" src="https://github.com/user-attachments/assets/0a92a514-9070-4ca5-9426-43cc811f5d21" />
+<img width="auto" height="auto" alt="Screenshot 2026-03-12 144546" src="https://github.com/user-attachments/assets/a335c0d2-5e68-47d2-94b3-d7e9ccc6b273" />
 
 ## 12 - 03 - 2026
 Vandaag ben ik verder gegaan met de Front End van de registreer pagina, nadat ik deze afgemaakt had ben ik verder gegaan met de login pagina. Dit ging heel veel sneller omdat ik de code kon hergebruiken. 
 
-<img width="auto" height="954" alt="Screenshot 2026-03-12 150022" src="https://github.com/user-attachments/assets/4522910e-00e8-4140-a1ef-902a10af3aa9" />
-<img width="auto" height="1233" alt="Screenshot 2026-03-12 151229" src="https://github.com/user-attachments/assets/4985ef88-0a4b-464f-ae28-6e1130eb5172" />
-<img width="auto" height="1013" alt="Screenshot 2026-03-12 151105" src="https://github.com/user-attachments/assets/c4adc0a8-d2d3-43c9-b778-02d39b2291ad" />
-<img width="auto" height="972" alt="Screenshot 2026-03-12 151118" src="https://github.com/user-attachments/assets/cc8c788d-dcd0-4a11-9c78-38aa4c330563" />
-<img width="auto" height="957" alt="Screenshot 2026-03-12 151129" src="https://github.com/user-attachments/assets/dee8a541-dca5-4fcb-9184-878632703100" />
-<img width="auto" height="954" alt="Screenshot 2026-03-12 151139" src="https://github.com/user-attachments/assets/ee3fde24-cb3f-4684-89ce-6625b5a77675" />
-<img width="auto" height="871" alt="Screenshot 2026-03-12 151151" src="https://github.com/user-attachments/assets/2297de27-3191-4759-8d85-39190cc2120e" />
-<img width="auto" height="865" alt="Screenshot 2026-03-12 151203" src="https://github.com/user-attachments/assets/c5d406a5-c416-43ab-9afc-a764db82dfb6" />
-<img width="auto" height="850" alt="Screenshot 2026-03-12 151212" src="https://github.com/user-attachments/assets/d3224527-034a-48e1-a260-812c690e728d" />
-<img width="auto" height="1229" alt="Screenshot 2026-03-12 151222" src="https://github.com/user-attachments/assets/de96674e-2388-4c02-b655-921ce539bcde" />
+<img width="auto" height="auto" alt="Screenshot 2026-03-12 150022" src="https://github.com/user-attachments/assets/4522910e-00e8-4140-a1ef-902a10af3aa9" />
+<img width="auto" height="auto" alt="Screenshot 2026-03-12 151229" src="https://github.com/user-attachments/assets/4985ef88-0a4b-464f-ae28-6e1130eb5172" />
+<img width="auto" height="auto" alt="Screenshot 2026-03-12 151105" src="https://github.com/user-attachments/assets/c4adc0a8-d2d3-43c9-b778-02d39b2291ad" />
+<img width="auto" height="auto" alt="Screenshot 2026-03-12 151118" src="https://github.com/user-attachments/assets/cc8c788d-dcd0-4a11-9c78-38aa4c330563" />
+<img width="auto" height="auto" alt="Screenshot 2026-03-12 151129" src="https://github.com/user-attachments/assets/dee8a541-dca5-4fcb-9184-878632703100" />
+<img width="auto" height="auto" alt="Screenshot 2026-03-12 151139" src="https://github.com/user-attachments/assets/ee3fde24-cb3f-4684-89ce-6625b5a77675" />
+<img width="auto" height="auto" alt="Screenshot 2026-03-12 151151" src="https://github.com/user-attachments/assets/2297de27-3191-4759-8d85-39190cc2120e" />
+<img width="auto" height="auto" alt="Screenshot 2026-03-12 151203" src="https://github.com/user-attachments/assets/c5d406a5-c416-43ab-9afc-a764db82dfb6" />
+<img width="auto" height="auto" alt="Screenshot 2026-03-12 151212" src="https://github.com/user-attachments/assets/d3224527-034a-48e1-a260-812c690e728d" />
+<img width="auto" height="auto" alt="Screenshot 2026-03-12 151222" src="https://github.com/user-attachments/assets/de96674e-2388-4c02-b655-921ce539bcde" />
 
 ## 16 - 03 - 2026
 Vandaag begon met het debuggen van een probleem in de code, na een half uurtje onderzoek doen naar het probleem kwam ik erachter dat in de style.css er een } niet was afgesloten. Terrible i know. Daarna begon ik met het implementeren van de login en registratie. Dit ging bijzonder goed omdat ik de code kon hergebruiken die ik bij eerdere opdrachten al had geschreven. Hier hoefte ik alleen wat dingen bij toe te voegen zoals Watchlist en Recently watched.
 
-<img width="auto" height="776" alt="Screenshot 2026-03-16 105124" src="https://github.com/user-attachments/assets/0bf8d70f-9251-4a41-a5e6-3968bb937f53" />
+<img width="auto" height="auto" alt="Screenshot 2026-03-16 105124" src="https://github.com/user-attachments/assets/0bf8d70f-9251-4a41-a5e6-3968bb937f53" />
 
 Bij de login kon ik ook hergebruiken en deze was daarom ik snel geimplementeerd. 
 
-<img width="auto" height="747" alt="Screenshot 2026-03-16 105614" src="https://github.com/user-attachments/assets/d51ccb69-cfce-4ec9-9fa2-f023f8292b79" />
+<img width="auto" height="auto" alt="Screenshot 2026-03-16 105614" src="https://github.com/user-attachments/assets/d51ccb69-cfce-4ec9-9fa2-f023f8292b79" />
 
 Uiteindelijk heb ik aan het login en registreren veiliger gemaakt door de inputs van de users te 'sanitizen', de wachtwoorden te versleutelen met bcrypt (dit had ik al gedaan maar wilde ik toch nog benoemen), en heb ik een lijst gemaakt met gelidige email providers zoals Proton en Gmail. Dit zodat gebruikers geen onzin emails kunnen gebruiken zoals hallo@hoimail.com.
 
@@ -167,11 +167,11 @@ Wikipedia contributors. (2025, 12 augustus). Password hashing competition. Wikip
 ### Jobstories
 Samen met de rest van het team hebben we in de eerste nadat de teams waren samengesteld en we begonnen aan het project Jobstories opgezet. Nadat we ons concept en doelgroep rond hadden zijn we samen gaan zitten om deze Jobstories uit te denken. 
 
-<img width="963" height="852" alt="Screenshot 2026-03-31 152357" src="https://github.com/user-attachments/assets/6182e400-2ef7-4eaf-bc6f-0ca0631d680a" />
+<img width="auto" height="auto" alt="Screenshot 2026-03-31 152357" src="https://github.com/user-attachments/assets/6182e400-2ef7-4eaf-bc6f-0ca0631d680a" />
 
 De 2 specifieke Job stories die ik op mij genomen heb zijn de 2 over het verwijderen van het account en het wijzigen van de gebruikers data
 
-<img width="880" height="123" alt="Screenshot 2026-03-31 152418" src="https://github.com/user-attachments/assets/80e656d2-4c4f-4df8-a334-15a39bae9e84" />
+<img width="auto" height="auto" alt="Screenshot 2026-03-31 152418" src="https://github.com/user-attachments/assets/80e656d2-4c4f-4df8-a334-15a39bae9e84" />
 
 In de laatste paar maanden ben ik erg bewust geworden van hoe belangrijk cyberveiligheid is. Zo heb ik eerder verhalen gehoord over de website Ashley Madison, een website voor mensen die zochten naar een afaire. Deze website was een grove leuge, en behield de gebruikers data zelfs wanneer zei betaalde om alle data te verwijderen. Uiteindelijk werden de servers van Ashley Madison gebreached en kwamen alle gebruikers gegevens op straat terecht. Of laatst met de ODIDO breach waaruit ook is gebleken dat ODIDO veelste lang gegevens van gebruikers bewaarden. Daarom vind ik het belangrijk dat gebruikers de optie moeten hebben om in een keer alle hun data te verwijderen van de servers als zei niet langer willen dat deze zich op die servers bevinden. Of als ze hun gegevens willen veranderen omdat ze online onder een alias willen gaan met een alias email adres.
 
@@ -181,19 +181,19 @@ In de laatste paar maanden ben ik erg bewust geworden van hoe belangrijk cyberve
 Nadat we Jobstories hadden uitgewerkt gingen we verder met deze omzetten in concepten. Hierna deelde we de concepten in op basis van hoe belangrijk deze zijn met de MoSCoW methode: 
 
 
-<img width="916" height="748" alt="Screenshot 2026-03-31 152500" src="https://github.com/user-attachments/assets/f9e4e3fa-ea4f-4c4d-aa42-bfeb51db5924" />
+<img width="auto" height="auto" alt="Screenshot 2026-03-31 152500" src="https://github.com/user-attachments/assets/f9e4e3fa-ea4f-4c4d-aa42-bfeb51db5924" />
 
 De twee concepten wat betreft het verwijderen en updaten van de accounts zijn hier gerankt in de must haves:
-<img width="695" height="50" alt="Screenshot 2026-03-31 152510" src="https://github.com/user-attachments/assets/d5615132-2632-412a-9aa2-483d174cd2bb" />
+<img width="auto" height="auto" alt="Screenshot 2026-03-31 152510" src="https://github.com/user-attachments/assets/d5615132-2632-412a-9aa2-483d174cd2bb" />
 
 
 ### Features en taakverdeling
 
 Nadat we de concepten hadden uitgedacht en gerankt met MoSCoW was het tijd om deze om te zetten naar features en deze te verdelen onder alle teamleden.
 
-<img width="943" height="875" alt="Screenshot 2026-03-31 153011" src="https://github.com/user-attachments/assets/1aff9cb6-9605-4129-9221-a0b3420a1357" />
+<img width="auto" height="auto" alt="Screenshot 2026-03-31 153011" src="https://github.com/user-attachments/assets/1aff9cb6-9605-4129-9221-a0b3420a1357" />
 
-<img width="906" height="805" alt="Screenshot 2026-03-31 153025" src="https://github.com/user-attachments/assets/7de3829d-b54a-41e6-b41d-479db216446a" />
+<img width="auto" height="auto" alt="Screenshot 2026-03-31 153025" src="https://github.com/user-attachments/assets/7de3829d-b54a-41e6-b41d-479db216446a" />
 
 Ik was blij om zelf de Login / Registratie en de CRUD op mij te mogen nemen. Zoals ik eerder schreef is cyberveiligheid voor mij een grootte prioriteit en dit zijn exact de twee features waar ik de cyberveiligheid van Cinematch mee kan opschroeven.
 
@@ -203,9 +203,9 @@ Ik was blij om zelf de Login / Registratie en de CRUD op mij te mogen nemen. Zoa
 
 Nadat we de User stories, Concepten en features hadden uitwerkt zijn in teamverband aan de slag gegaan met het stijl blad. Hier begonnen we mee door te kijken naar al bestaande platforms met films als IMDB en Rotten Tomatoes.
 
-<img width="1898" height="924" alt="Screenshot 2026-04-01 120743" src="https://github.com/user-attachments/assets/e60f286d-d1b2-44aa-89a6-dfdbe58c4a58" />
+<img width="auto" height="auto" alt="Screenshot 2026-04-01 120743" src="https://github.com/user-attachments/assets/e60f286d-d1b2-44aa-89a6-dfdbe58c4a58" />
 
-<img width="1098" height="838" alt="Screenshot 2026-04-01 120828" src="https://github.com/user-attachments/assets/99b81417-6df6-4544-9072-1f47456e63db" />
+<img width="auto" height="auto" alt="Screenshot 2026-04-01 120828" src="https://github.com/user-attachments/assets/99b81417-6df6-4544-9072-1f47456e63db" />
 
 Beide vond ik persoonlijk inspiratievol maar niet op dezelfde manier, IMDB vond ik een goedde donkere bioscoop stijl hebben die wij ook goed zouden kunnen toepassen in Cinematch. Rotten Tomatoes vond ik juist een goedde inspiratie van hoe we het vooral NIET moeten doen, ik vond de website verouderd en het kleuren pallet niet prettig. 
 
@@ -213,7 +213,7 @@ Beide vond ik persoonlijk inspiratievol maar niet op dezelfde manier, IMDB vond 
 
 Uitendelijk na veel overleg met elkaar kwamen we tot dit stijlblad, over de oranje knoppen hadden Eliza en ik nog een discussie. Ik wilde namelijk de knoppen "Bioscoop stoel rood" maken, dit vind ik leuk en passend voor cinematch omdat je dan een soort bios sfeer creeerd door het donkeren kleuren pallet samen met het rood van de stoelen. 
 
-<img width="398" height="90" alt="Frame 12" src="https://github.com/user-attachments/assets/074b28cb-cbcd-463b-bc55-bc296ab13c08" />
+<img width="auto" height="auto" alt="Frame 12" src="https://github.com/user-attachments/assets/074b28cb-cbcd-463b-bc55-bc296ab13c08" />
 
 Eliza was daarintegen van mening dat als we deze kleur zouden kiezen onze stijl teveel weg zou gaan hebben van dat van Netflix. Nu was ik van mening dat dit niet een heel groot probleem zou zijn, toch dachten mijn teamgenoten daar anders over. Na wat overleg met elkaar kwamen we gezamelijk tot de conclusie dat oranje de betere kleur is voor onze website, we zijn tot deze kleur gekomen omdat Match ook Lucifer betekent in het engels. 
 
