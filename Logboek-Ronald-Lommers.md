@@ -233,7 +233,7 @@ Dit zijn mijn eerste versies:
 
 <img width="auto" height="auto" alt="MacBook Pro 14_ - registreren" src="https://github.com/user-attachments/assets/5027218e-a934-4912-94c5-eea1dbd4075f" />
 
-<img width="1512" height="1963" alt="MacBook Pro 14_ - inloggen" src="https://github.com/user-attachments/assets/498bbb26-a4c0-4cd6-afa4-5d5733c2d4eb" />
+<img width="auto" height="auto" alt="MacBook Pro 14_ - inloggen" src="https://github.com/user-attachments/assets/498bbb26-a4c0-4cd6-afa4-5d5733c2d4eb" />
 
 Deze versies gingen echter al snel de prullenbak in. Na met het team eens goed overlegt te hebben over welke data we van eem gebruiker precies willen opslaan heb ik deze features herontworpen en de andere feature ook meteen ontworpen:
 
