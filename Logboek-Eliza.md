@@ -73,6 +73,16 @@ De populariteit van de film berekend de API zelf. Ik gebruik hiervoor in de serv
 **API code in server.js**<br>
 <img width="683" height="211" alt="populaire films server.js" src="https://github.com/user-attachments/assets/8f5c2d2f-a207-4e8f-9d77-5b42d366ac66" />
 
+**styling**
+<img width="350" height="auto" alt="populair movies" src="https://github.com/user-attachments/assets/c8e29d43-0221-435c-badd-3a1e7f421f6a" />
+
+Ik heb 
+
+
+**Klein conflict**<br>
+Enige probleem waar ik hier tegen aanliep was dat iemand anders uit het team dezelfde const had gebruikt voor populaire films, hierdoor werd mijn code overschreden. We moesten toen goed even kijken hoe we het slimst het conflict konden oplossen. Uiteindelijk hebben we mijn code gehouden en hergebruikt bij een ander stukje op de website.
+
+
 ### coderen detailpagina
 Omdat ik nu al klaar ben met de index pagina heb ik een nieuwe taak op mij genomen. Ik zal nu ook de detailpagina van de film maken, in ieder geval de front-end. De back-end is een stuk meer werk, dus daar moeten wij nog even kijken of we dat kunnen verdelen of dat ik dit zelf af kan maken.
 
@@ -187,6 +197,49 @@ Ik heb ook nog een beetje naar de accesibility van de hele website gekeken en de
 
 Ik heb bij elke img gecontroleerd of er een goede alt tag opstaat en bij img's die niet nuttig waren een aria-hidden="true" toegevoegd. Verder heb ik bij sommige buttons een aria-label toegevoegd en een aira-pressed. Als laatst heb ik nog wat dingetjes aangepast waarvan lighthouse zei dat het beter kon. Ik heb de score omhoog kunnen brengen naar een 98!
 <img width="400" height="240" alt="Accessibility score 98" src="https://github.com/user-attachments/assets/9e23ac2e-344a-448b-bed9-a5f48b579a2e" />
+
+### Laatste debugging
+We hebben onze laatste push gedaan naar de main branch. Daarna hebben we nog een laatste check gedaan of alles goed gemerched was. Helaas kwam ik hier toch nog een paar foutjes tegen die er eerst niet waren.
+
+
+**Socials icoontjes in footer** <br>
+Op de detailpagina werden de afbeeldingen in de footer niet geladen, terwijl dit op andere pagina’s wel werkte. 
+
+Ik heb dit opgelost door absolute paden te gebruiken (/images/...). Hierdoor werken de afbeeldingen nu op elke pagina goed.
+<img width="400" height="auto" alt="detailpagina footer" src="https://github.com/user-attachments/assets/4cd64d4a-9f1b-4a2e-97b4-594a5243cf8e" />
+Dit was volgensmij eerst niet zo. Ik heb gekeken naar mijn code en kwam erachter dat in de hmtl van de footer een foutje stond in de src van de img. 
+
+<img width="400" height="auto" alt="footer-img-fout" src="https://github.com/user-attachments/assets/edbb3be9-3785-47b4-b760-de8ec756c137" />
+
+Er werden relatieve paden gebruikte (../images/...) en omdat de detailpagina een andere route heeft (/movie/:id), klopte dit pad niet meer.
+
+Ik heb dit opgelost door absolute paden te gebruiken (/images/...). Hierdoor werken de afbeeldingen nu op elke pagina goed.
+
+**Header op detailpagina** <br>
+Ik kwam erachter dat ik nog iets kleins vergeten was bij de detailpagina header. Op de detailpagina werd de verkeerde header getoond. Ook als je niet ingelogd was, zag je knoppen die alleen voor ingelogde gebruikers bedoeld zijn.
+<img width="362" height="56" alt="oude html code" src="https://github.com/user-attachments/assets/bf0026c1-cbf0-4c56-bba3-f837d3fd4c6b" />
+
+<img width="350" height="auto" alt="header-fout" src="https://github.com/user-attachments/assets/b175d3ed-b29e-476a-a4fc-8c06cc75db30" />
+
+
+Dit heb ik opgelost door een check te doen of er een gebruiker is ingelogd. Op basis daarvan laad ik de juiste header in.
+<img width="353" height="124" alt="nieuwe html code" src="https://github.com/user-attachments/assets/61848b0b-31e0-4840-acc9-dcccc4aea800" />
+
+
+Nu ziet een ingelogde gebruiker de juiste header en een niet-ingelogde gebruiker ook. 
+
+**Probleem redirect na inloggen detailpagina** <br>
+Ik had een redirect gemaakt waardoor je na het inloggen weer terugkomt op de detailpagina van de film waar je vandaan kwam. Tijdens het mergen is deze code al twee keer per ongeluk verwijderd, waardoor dit stteds niet meer werkte.
+
+<img width="350" height="auto" alt="Screenshot 2026-04-02 at 12 00 38" src="https://github.com/user-attachments/assets/501040f5-7ec1-499f-aaa6-7667b4ba8992" />
+
+Ik heb de code opnieuw toegevoegd, waardoor de gebruiker nu weer correct wordt teruggestuurd naar dezelfde pagina.
+
+<img width="350" height="auto" alt="Screenshot 2026-04-02 at 12 01 18" src="https://github.com/user-attachments/assets/ed12f48f-1941-4f04-b8cc-c69c93a57158" />
+
+**background-dots niet meer gecentreerd**
+Een klein styling puntje waar ik al hele tijd problemen mee heb. Ik heb achter dit info section "background-dots" staan om de puntejs te highlighten, deze worden ingeladen door een img in de html. Doordat Nathan de reviews heeft aangepast op de index, verplaatsen deze af en toe. Dat is geen probleem, maar moet wel weer gefixt worden. Ik heb dit al meerdere keren moeten doen. Ik heb deze nu ook weer aangepast en hopelijk blijft het nu gewoon goed staan.
+
 
 
 
