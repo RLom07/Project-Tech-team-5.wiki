@@ -74,9 +74,11 @@ De populariteit van de film berekend de API zelf. Ik gebruik hiervoor in de serv
 <img width="683" height="211" alt="populaire films server.js" src="https://github.com/user-attachments/assets/8f5c2d2f-a207-4e8f-9d77-5b42d366ac66" />
 
 **styling** <br>
-<img width="350" height="auto" alt="populair movies" src="https://github.com/user-attachments/assets/c8e29d43-0221-435c-badd-3a1e7f421f6a" />
+<img width="400" height="auto" alt="populair movies" src="https://github.com/user-attachments/assets/c8e29d43-0221-435c-badd-3a1e7f421f6a" />
 
-
+**Trustpilot**
+Het trustpilot stukje van de pagina was erg lastig. Dit kwam door alle elementen die in dat stukje staan. 
+<img width="531" height="494" alt="Screenshot 2026-04-02 at 14 33 24" src="https://github.com/user-attachments/assets/1962192c-4a47-42d5-9efe-0df2b4bc7cea" />
 
 **Klein conflict**<br>
 Enige probleem waar ik hier tegen aanliep was dat iemand anders uit het team dezelfde const had gebruikt voor populaire films, hierdoor werd mijn code overschreden. We moesten toen goed even kijken hoe we het slimst het conflict konden oplossen. Uiteindelijk hebben we mijn code gehouden en hergebruikt bij een ander stukje op de website.
