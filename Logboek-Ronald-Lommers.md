@@ -397,4 +397,45 @@ Wanneer Sammy uitkomt bij haar matches klinkt ze enthousiast over de match die z
 
 Nadat Sammy een beetje door de detail pagina is gegaan schotel ik haar een mini scenario voor "Je wilt de film gaan kijken en wilt deze toevoegen aan je later bekijken, alleen heb je hiervoor een account nodig". Bijna meteen hover Sammy richting registreren en klikt ze erop, waarna ze zonder problemen een account aanmaakt. Hierna logt ze ook zonder problemen in. 
 
-Vervolgens schotel ik Sammy nog een scenario voor "Je hebt bij het aanmaken van je account een email ingevoerd, alleen heb je nu een nieuwe email
+Vervolgens schotel ik Sammy nog een scenario voor "Je hebt bij het aanmaken van je account een email ingevoerd, alleen heb je nu een nieuwe email". Vrijwel meteen hoverde Sammy richting de instellingen knop en klikte op deze. Deze functie was op dit moment nog in development maar ze gaf aan dat het duidelijk genoeg was. Vervolgens vroeg ik wat ze zou doen als ze haar account wilde verwijderen en meteen ging ze naar de rode knop voor account verwijderen. Vervolgens ging ik met Sammy de 4 vragen af die ik vooraf aan het interview had uitgeschreven.
+
+Was de website gemakkelijk te gebruiken?
+Sammy gaf aan de ze de website duidelijk vind, vooral dat ze snel zag waar ze een match kon vinden. Daarnaast vond Sammy het erg fijn dat ze naast 1 hoofdmatch ook nog een paar andere matches krijgt. 
+
+Waren de vragen duidelijk?
+Sammy gaf aan dat ze de vragen duidelijk vond, ze zegt dat als ze een avondje aan het ontspannen is en snel een match wilt vinden zijn de vragen prima en kosten niet veel denkvermogen.
+
+Zijn er nog vragen die we mogelijk kunnen toevoegen om zo een beter resultaat te krijgen?
+Sammy gaf aan dat ze denkt dat de belangrijkste vragen er al in zaten, er hoeven dus geen nieuwe vragen erbij worden toegoevoegd.
+
+Zou deze website een oplossing zijn als je een film of serie wilt gaan kijken maar niet weet waar je zin in hebt?
+Sammy gaf aan dat de website zeker een oplossing zou kunnen bieden, vooral omdat ze het probleem vaak zelf ervaart dat ze een film wilt kijken maar ze weet niet wat en dat door gematch te worden aan films dit voor haar echt als oplossing kan dienen.
+
+Samengevat:
+De website is over het algemeen duidelijk en gemakkelijk te gebruiken
+Bij de match pagina is het belangrijk dat de foto van de film klikbaar word
+Ook is het bij de match pagina belangrijk dat de "Bekijk details" knop duidelijk word gemaakt, omdat deze nu snel als nog in zijn geheel over het hoofd word gezien. 
+
+
+### Blackbox ethical hacking test Tyler VDS
+
+Omdat ik het onderdeel security op mij genomen heb wilde ik dit graag laten testen door iemand die hier meer verstand van had. Mijn goede vriend en eerste jaars Cybersecurity student aan de HVA wilde mij hier graag mee helpen. Hij heeft de website op een paar manieren onder de loep genomen en heeft kort een mini rapport getypt van zijn bevindingen.
+
+### bevindingen
+
+#### login/registratie
+
+#### input sanitazation
+er word een goede input sanitazation gedaan op de input tijdens login, hierdoor kan een threat actor niet het systeem ongeautorizeerd binnen komen
+
+##### domain name manipulation
+bij het registreren word er goed gekeken of de domain van een email [@gmail] of [@protonmail] is, zelf na het versturen kijkt de server of de email binnen de requirements valt, en stuurd een json foutmelding terug als dat niet zo is
+
+
+#### review
+
+##### XSS
+er word goed gekeken of er speciale characters binnen een review staan voor en na het versturen van de review, hierdoor kan er geen malicious javascript code uitgevoerd worden wanneer een review inlaad
+
+##### rating manipulation
+er word goed gekeken of de rating binnen 1 en 5 zit, zelfs na het versturen van de review geeft de server een json response als het buiten die requirements valt
