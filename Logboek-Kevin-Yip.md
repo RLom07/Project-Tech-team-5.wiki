@@ -117,12 +117,12 @@ Bij het ontwerp keek ik ook kritisch naar wat gebruikers van onze applicatie kun
 Met deze competentie had ik met meer plezier mezelf in ontwikkeld. 
 
 ### Moodboard
-Ik werkte gezamenlijk met de team aan de opzet/opmaak/layout van de homepage en stijlblad. Zo heb ik bijvoorbeeld samen met Eliza een Moodboard gemaakt om wat inspiraties te zoeken die de look en feel reflecteert van onze applicatie.
+Ik werkte gezamenlijk met de team aan de opzet/opmaak/layout van de homepage en stijlblad. Zo heb ik bijvoorbeeld samen met Eliza een Moodboard gemaakt om wat inspiraties te zoeken die de look en feel reflecteert van onze applicatie. In de moodboard hadden we wat inspiraties en voorbeelden gezet van verglijkbare applicaties die dezelfde service aanbieden. Ook hadden we verschillende lettertypes gekozen die we mogelijk kunnen gebruiken voor de onze applicatie.
 
 <img width="882" height="auto" alt="image" src="https://github.com/user-attachments/assets/1891765a-74fa-495d-852c-aa2dfceb635d" />
 
 ### Homepagina ontwerp
-Samen met Eliza en Ronald hadden wij wat eerste iteraties gemaakt voor de homepagina met betrekking tot visuals, kleurgebruik, buttons, lettertype etc.
+Samen met Eliza en Ronald hadden wij wat eerste iteraties gemaakt voor de homepagina met betrekking tot visuals, kleurgebruik, buttons, lettertype etc. We dachten aan een homepagina
 
 <img width="1256" height="auto" alt="image" src="https://github.com/user-attachments/assets/0bbe422e-31bc-413c-9fae-c4a5dda8ffb6" />
 
