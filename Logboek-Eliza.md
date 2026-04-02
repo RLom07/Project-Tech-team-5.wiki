@@ -222,13 +222,13 @@ Ik heb dit opgelost door absolute paden te gebruiken (/images/...). Hierdoor wer
 **Header op detailpagina** <br>
 Ik kwam erachter dat ik nog iets kleins vergeten was bij de detailpagina header. Op de detailpagina werd de verkeerde header getoond. Ook als je niet ingelogd was, zag je knoppen die alleen voor ingelogde gebruikers bedoeld zijn.
 
-<img width="362" height="56" alt="oude html code" src="https://github.com/user-attachments/assets/bf0026c1-cbf0-4c56-bba3-f837d3fd4c6b" />
-<img width="350" height="auto" alt="header-fout" src="https://github.com/user-attachments/assets/b175d3ed-b29e-476a-a4fc-8c06cc75db30" />
+<img width="auto" height="350" alt="oude html code" src="https://github.com/user-attachments/assets/bf0026c1-cbf0-4c56-bba3-f837d3fd4c6b" />
+<img width="auto" height="350" alt="header-fout" src="https://github.com/user-attachments/assets/b175d3ed-b29e-476a-a4fc-8c06cc75db30" />
 
 
 Dit heb ik opgelost door een check te doen of er een gebruiker is ingelogd. Op basis daarvan laad ik de juiste header in.
 
-<img width="348" height="126" alt="header fix" src="https://github.com/user-attachments/assets/2b7ace1c-fe23-4ade-80e6-c2959c7a59c5" />
+<img width="auto" height="350" alt="header fix" src="https://github.com/user-attachments/assets/2b7ace1c-fe23-4ade-80e6-c2959c7a59c5" />
 
 
 
@@ -237,11 +237,11 @@ Nu ziet een ingelogde gebruiker de juiste header en een niet-ingelogde gebruiker
 **Probleem redirect na inloggen detailpagina** <br>
 Ik had een redirect gemaakt waardoor je na het inloggen weer terugkomt op de detailpagina van de film waar je vandaan kwam. Tijdens het mergen is deze code al twee keer per ongeluk verwijderd, waardoor dit stteds niet meer werkte.
 
-<img width="350" height="auto" alt="Screenshot 2026-04-02 at 12 00 38" src="https://github.com/user-attachments/assets/501040f5-7ec1-499f-aaa6-7667b4ba8992" />
+<img width="auto" height="350" alt="Screenshot 2026-04-02 at 12 00 38" src="https://github.com/user-attachments/assets/501040f5-7ec1-499f-aaa6-7667b4ba8992" />
 
 Ik heb de code opnieuw toegevoegd, waardoor de gebruiker nu weer correct wordt teruggestuurd naar dezelfde pagina.
 
-<img width="350" height="auto" alt="Screenshot 2026-04-02 at 12 01 18" src="https://github.com/user-attachments/assets/ed12f48f-1941-4f04-b8cc-c69c93a57158" />
+<img width="auto" height="350" alt="Screenshot 2026-04-02 at 12 01 18" src="https://github.com/user-attachments/assets/ed12f48f-1941-4f04-b8cc-c69c93a57158" />
 
 **background-dots niet meer gecentreerd**
 Een klein styling puntje waar ik al hele tijd problemen mee heb. Ik heb achter dit info section "background-dots" staan om de puntejs te highlighten, deze worden ingeladen door een img in de html. Doordat Nathan de reviews heeft aangepast op de index, verplaatsen deze af en toe. Dat is geen probleem, maar moet wel weer gefixt worden. Ik heb dit al meerdere keren moeten doen. Ik heb deze nu ook weer aangepast en hopelijk blijft het nu gewoon goed staan.
