@@ -92,7 +92,7 @@ Verder wil ik nog proberen om de trailer van de film erin te laden zodat de gebr
 **API code in server.js**<br>
 <img width="783" height="454" alt="detail pagina server.js" src="https://github.com/user-attachments/assets/4e61a522-b8f5-4f18-93d0-34e36b63e234" />
 
-**Styling**
+**Styling** <br>
 <img width="783" height="auto" alt="movie info styling" src="https://github.com/user-attachments/assets/1d2a5f25-714f-464a-8889-508ae64785f5" />
 
 
