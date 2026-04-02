@@ -97,11 +97,12 @@ _* **Wanneer ik** een film heel goed vond **wil ik** het kunnen scoren op de web
 
 #### Should haves:
 * Gebruikers moeten kunnen zien waar een film of serie beschikbaar is (bijv. Netflix, Prime Video) zodat zij direct weten waar ze deze kunnen bekijken.
-* Gebruikers moeten film kunnen opslaan als favoriet of om later te bekijken.
+* Gebruikers moeten film kunnen opslaan bij hun favorieten, recently watched, watchlist.
 * Het systeem kan de gemiddelde score en populariteit van een film via de IMDB API tonen op de detailpagina.
-* Gebruikers moeten hun opgeslagen films kunnen terugzien op hun profielpagina.
-* Gebruikers moeten zoekresultaten kunnen filteren op basis van criteria (bijv. genre, jaar, beoordeling).
-* Gebruikers moeten films en series kunnen opzoeken via een zoekbalk.
+* Gebruikers moeten hun favorites, recently watched en watchlist kunnen terugzien op hun profielpagina.
+* Gebruikers moeten films uit de watchlist kunnen zoeken op naam.
+* Gebruikers moeten films uit de watchlist kunnen sorteren op naam (A-Z/Z-A).
+* Gebruikers moeten de mogelijkheid hebben om de weergave van de watchlist naar eigen voorkeur te schakelen tussen lijst- en gridweergave.
 
 #### Could haves:
 * Twee of meer gebruikers moeten samen een vragenlijst kunnen invullen om tot een gezamenlijke aanbeveling te komen.
