@@ -360,17 +360,13 @@ Dit is wat ik uitgeschreven heb voordat de test begon:
 Scenario:
 Het is vrijdag avond, bent thuis na een hele week werken of studeren en je wilt een avondje ontspannen. Je besluit om een film te gaan kijken, alleen heb je alle leuke films al gezien en wil je iets nieuws proberen alleen heb je geen idee wat. Je klapt je laptop open en komt uit bij Cinematch.
 
-Opdracht 1:
-Je beland op de homepage van Cinematch, wat is het eerste dat je gaat doen?
-
-Opdracht 2:
-Je wilt een goedde passende film vinden op basis van waar je op dit moment zin in hebt, wat ga je doen?
-
 Vragen:
 Was de website gemakkelijk te gebruiken?
 Waren de vragen duidelijk?
 Zijn er nog vragen die we mogelijk kunnen toevoegen om zo een beter resultaat te krijgen?
 Zou deze website een oplossing zijn als je een film of serie wilt gaan kijken maar niet weet waar je zin in hebt?
+
+Tijdens de test zal ik Sammy waar nodig wat meer scenario's voorschotelen om haar de juiste kant in te sturen.
 
 De test:
 
@@ -379,5 +375,26 @@ Het is vrijdag avond, bent thuis na een hele week werken of studeren en je wilt 
 
 Het eerste dat Sammy doet is een beetje rondkijken wat er allemaal te vinden is op de website, meteen zegt ze dat ze zich enorm getrokken voelt naar de vind je match knop. Na het klein beetje gescrolled te hebben door de website klikt ze op vind je match. 
 
-Vraag 1 
-Bij de eerste vraag selecteert Sammy horror en bij de volgende vraag spannend omdat ze dat zoekt in een goedde horrorfilm. Bij wat vind je belangrijk twijfelt ze voor een paar seconde maar klikt vervolgens op populair. Bij de volgende vraag is ze nog iets langer aan het twijfelen maar ze klikt vervolgens op
+Vraag 1 (Welk genre heb je zin in?)
+Bij de eerste vraag selecteert Sammy horror. 
+
+Vraag 2 (Wat voor sfeer zoek je?)
+Bij deze volgende vraag selecteert Sammy al vrij snel de sfeer spannend omdat ze dat zoekt in een goedde horrorfilm.
+
+Vraag 3 (Wat vind je belangrijk?)
+Bij deze vraag twijfelt Sammy voor een paar seconde maar klikt vervolgens op populair. 
+
+Vraag 4 (Welke filmperiode spreekt je aan?)
+Bij de volgende vraag is ze nog iets langer aan het twijfelen maar ze klikt vervolgens op geen voorkeur.
+
+Vraag 5 (Voor welke doelgroep zoek je een film?)
+Bij deze vraag twijfelt Sammy een seconde maar kiest uiteindelijk voor volwassenen, ook omdat dit aansluit bij een goedde horrorfilm
+
+Vraag 6 (Welke taal heeft je voorkeur?)
+Bij deze vraag selecteerd Sammy al bijna direct engels.
+
+Wanneer Sammy uitkomt bij haar matches klinkt ze enthousiast over de match die ze gekregen heeft, ook kijkt ze erg positief naar de andere matches die ze gekregen heeft. Vervolgens gebeurd er iets interesants, Sammy wilt graag haar bovenste match selecteren alleen doet ze dit door op de foto van de film te klikken. Deze is niet klikbaar en ze is duidelijk in de war en blijft er kort overheen hoveren. Ik vraag haar vervolgens of ze er vanuit gaat dat deze klikbaar is en ze geeft aan dat ze daar inderdaad vanuit gaat. Vervolgens loopt Sammy vast bij dit onderdeel en zie ik haar voor een paar seconde verward hoveren. Ik vraag haar waar ze precies vast loopt en ze geeft aan de ze nu niet weet wat ze moet doen om de details van de film in te zien, ik vertel haar dat ze op de knop "Bekijk details" moet klikken. Uiteindelijk ziet ze deze en ze bevestigt dat deze knop bijna niet te zien is. 
+
+Nadat Sammy een beetje door de detail pagina is gegaan schotel ik haar een mini scenario voor "Je wilt de film gaan kijken en wilt deze toevoegen aan je later bekijken, alleen heb je hiervoor een account nodig". Bijna meteen hover Sammy richting registreren en klikt ze erop, waarna ze zonder problemen een account aanmaakt. Hierna logt ze ook zonder problemen in. 
+
+Vervolgens schotel ik Sammy nog een scenario voor "Je hebt bij het aanmaken van je account een email ingevoerd, alleen heb je nu een nieuwe email
