@@ -200,6 +200,53 @@ app.get("/", async (req, res) => {
 })
 
 
+<strong>Sanitizing input</strong>
+
+Ronald heeft voor gekeken naar de security van onze webpagina en heeft hiervoor een sanitizing functie gebouwd. Hij heeft op donderdag 2 april een security breach test uitgevoerd met een vriend die doet aan ethical hacking. Om ook mijn review formulier goed te beschermen tegen eventuele aanvallen heb ik samen met Ronald mijn code aangepast naar sanitized output. 
+
+function sanitizeTextInput(value) {
+  if (typeof value !== "string") return ""
+
+  return xss(value, {
+    whiteList: {},
+    stripIgnoreTag: true,
+    stripIgnoreTagBody: ["script"]
+  }).trim()
+}
+
+
+app.post("/reviews", async (req, res) => {
+
+    if (!req.session.userId) {
+    return res.redirect("/login?next=/review")
+  }
+  
+  const { voornaam, name, text, rating } = req.body
+
+  const sanitizedVoornaam = sanitizeTextInput(voornaam)
+  const sanitizedname = sanitizeTextInput(name)
+  const sanitizedtext = sanitizeTextInput(text)
+  const nummerRating = Number(rating)
+
+  if (!sanitizedVoornaam || !sanitizedname || !sanitizedtext || !rating) {
+    return res.status(400).json({error:"vul alle velden in."})
+  }
+
+  if (isNaN(nummerRating) || nummerRating < 1 || nummerRating > 5) {
+  return res.status(400).json({ error: "vul een getal tussen 1 en 5 in." })
+  }
+  
+  const newReview = {
+    userId: req.session.userId,
+    voornaam: sanitizedVoornaam,
+    name: sanitizedname,
+    text: sanitizedtext,
+    rating: nummerRating,
+  }
+
+  await db.collection(REVIEWS_COLLECTION).insertOne(newReview)
+  res.redirect('/');
+}); 
 
 
 
