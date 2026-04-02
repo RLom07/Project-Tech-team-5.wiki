@@ -80,8 +80,8 @@ De populariteit van de film berekend de API zelf. Ik gebruik hiervoor in de serv
 Het trustpilot stukje van de pagina was erg lastig. Dit kwam door alle elementen die in dat stukje staan. 
 <img width="531" height="494" alt="hifi trustpilot" src="https://github.com/user-attachments/assets/1962192c-4a47-42d5-9efe-0df2b4bc7cea" />
 
-<img width="auto" height="500" alt="1e helft trustpilot code" src="https://github.com/user-attachments/assets/a4edc31d-0feb-44c2-820a-d1ff6e1f22f2" />
-<img width="auto" height="500" alt="2e helft trustpilot code" src="https://github.com/user-attachments/assets/db371074-10ce-4fd0-8ec7-1179887543a6" />
+<img width="auto" height="350" alt="1e helft trustpilot code" src="https://github.com/user-attachments/assets/a4edc31d-0feb-44c2-820a-d1ff6e1f22f2" />
+<img width="auto" height="350" alt="2e helft trustpilot code" src="https://github.com/user-attachments/assets/db371074-10ce-4fd0-8ec7-1179887543a6" />
 
 Deze code is uiteindelijk niet gebruikt, omdat we ervoor hebben gekozen om de optie te hebben dat de gebruiker een review kan plaatsen op de website gemaakt door Nathan. Dit verving de trustpilot sectie.
 
