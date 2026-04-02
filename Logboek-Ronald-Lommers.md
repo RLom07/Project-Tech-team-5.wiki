@@ -47,9 +47,10 @@ Uiteindelijk heb ik aan het login en registreren veiliger gemaakt door de inputs
 ## Mijn onderdelen
 
 ### Registreren
-Het registreren opzich was niet een heel inspannende taak voor mij, dit had ik immers in de eerste week al gedaan en het was mij gelukt om een registratie te maken met Bycrypt. Ik wilde dit wel zo veilig mogenlijk maken en had in de les van Meneer Ivo gehoord dat het mogelijk was om de gegevens die worden ingevoerd bij het registreren te 'Sanitizen' zodat er geen schadelijk code kan worden ingevoerd. Na het doen van een technische analyse kwam ik erachter dat ik dit kon doen door middel van de XSS package, na deze te hebben geimplementeerd en de sanitizeTextImput te hebben gekregen van Codex paste ik het registreren aan door de input te door de sanitize functie te halen en daarna op te slaan in een variabelen en die uiteindelijk te gebruiken. Na dit gedaan te hebben zat mij nog een ding niet lekker, iets wat ik graag wel opgelost wilde hebben. Gebruikers konden namelijk met alle soorten emails registreren, bijvoorbeeld Ronald@hallomail.nl, of zelfs Ronald@Lommers.com. Ik wilde mij graag uitdagen en wilde dit probleem oplossen. Ik dacht in de eerste dit te kunnen doen met Validator.js maar ik kwam er snel genoeg achter dat deze voor
+Tijdens het project is een van de functies die ik op mij nam de registreren functie. Deze functie spreekt redelijk voor zich, hier kan de gebruiker een account aanmaken doormiddel van hun naam, achternaam, email en wachtwoord in te voeren. Vervolgens word dit opgeslagen in de database. Hier heb ik 
 
 ### Login
+
 
 ### Profiel aanpassen / verwijderen
 
@@ -60,9 +61,29 @@ Naast mijn onderdelen heb ik gezamelijk met mijn teamgenoten gewerkt aan het sti
 
 ### Github management
 Ik heb de taak op mij mogen nemen van het managen van de github repository en het uitvoeren van pull requests van de individuele branches naar de main branch en visa versa. Dit is voor mij een enorm waardevolle vaardigheid. Ik heb al eens eerder in een team gewerkt in Github, dit deden we toen allemaal in de main branch met alle moeilijkheden van dien. Dankzei het uitvoeren van de pull requests ben ik ook comfortabeler met het oplossen van merge conflicten, ik dacht altijd dat dit hele applicaties kon breken, iets wat na het een paar keer gedaan te hebben enorm meevalt.
+Helaas ging dit onderdeel niet altijd goed, er zijn namelijk vaak gevallen geweest dat er code van mijn teamnoten overschreven werd en ik niet wist waardoor dit kon omdat hier geen merge conflict was, en als deze er wel was ik deze altijd samen met mijn teamgenoten oplostte. Ook is er een geval geweest waar ik mindblown over was, ik heb dat geval eerder gedocumenteerd, dit zijn mijn aantekeningen: 
+
+Mindblown over GitHub:
+
+Ik ben vandaag mindblown over GitHub, pullrequests doen is iets nieuws voor mij en ik dacht dat ik het wel aardig onder de knie had. Alleen vandaag had ik iets waar ik behoorlijk mind blown over ben. Eliza had een bug op haar pagina die ze vandaag pas had gefixt en had deze nog niet gepushed. Als ik deze pagina opende had ik ook gewoon de bug alleen toen Nathan deze opende had hij de bug niet en hadden mijn pagina's wel een bug. Afgelopen donderdag heb ik naar iedereen de nieuwst versie gepulled dus iedereen zou dezelfde versie moeten hebben en Nathan werkt daarnaast ook niet aan de pagina van Eliza. Ik dacht dat hij niet de laatste versie had en pullde zijn changes naar de main en vervolgens de main terug naar zijn branch. Opnieuw deed de pagina het bij hem gewoon. Toen gingen we testen of zijn changes dan niet perongeluk overwritten worden. Ik pushte mijn code en pullde deze naar de main branch en de main terug naar mijn branch. Ik had Nathan zijn changes gewoon alleen nu ook de bug die ik eerder niet had op mijn pagina, daarnaast deed Eliza's pagina het op mijn versie ook gewoon. Ik weet niet hoe dit kan en ben er een beetje in de war van. 
+
+Update: Inmiddels een dag later en ik ben op onderzoek uit gegaan, in van de dingen die ik heb ontdekt is dat ik een enorme fout gemaakt hebt met het mergen van Server.js. Ik weet niet precies hoe dit gebeurd is maar ik had een enorm oude versie van server.js. Ik heb hoogstwaarschijnlijk tijdens het mergen een fout gemaakt waardoor dit nu is gebeurd. 
+
+Wat heb ik hiervan geleerd?:
+2 dingen:
+
+1. Ik moet voortaan veel voorzichtiger zijn met het mergen van de branches, hoewel ik nog steeds niet zeker ben van hoe dit gebeurd kan zijn wil ik het ten aller tijden voorkomen. 
+
+2. Hoe ik in de history van een bepaald bestand kan kijken om vervolgens de perongeluk overgeschreven code terug te krijgen. Nu snap ik ook waarom duidelijk Git Commit Messages zo belangrijk zijn, als je oude code terug wilt halen is het belangrijk dat je weet waar. 
 
 
-# Eigen ontwikkeling
+## Extra onderdeel
+
+### Security
+Zoals ik eerder hierboven vermeld had heb ik als extra onderdeel bijgedragen aan het beveiliging van de website. Ik heb hier meerdere technische analyses naar gedaan om zo mijn kennis wat dit betreft te vergroten om dit vervolgens toe te passen in het project. Ik heb de website vooral beveiligd tegen cyber aanvallen door alle inputs uit alle formulieren te sanitizen door middel van xss. Ook heb ik de wachtwoorden van de gebruikers versluiteld met bcrypt voor het geval dat de servers ooit zouden worden gebreached de hackers niet zomaar toegang zouden hebben tot de accounts van de gebruikers. Ik vond dit eerlijk gezegd een van de leukste dingen om te doen en hier ben ik dan ook met meest trots op. 
+
+
+# Eigen ontwikkeling / ontwerp process
 
 ## Orienteren & Begrijpen
 
