@@ -179,7 +179,8 @@ Ik kwam erachter dat we best veel png's hebben met transparante achtergrond, dit
 Als volgende zal ik de img's die groter zijn dan ze hoeven te zijn kleiner maken, dit doe ik door ze te compressen in Photoshop
 
 De icoontjes voor social media waren eerst 512px, terwijl ze op de website maar als 28px worden ingeladen. Ik heb ze in Photoshop zoveel mogelijk verkleind, maar niet teveel want anders werd het te pixelig. Daarna heb ik er een AVIF van gemaakt.
-<img width="350" height="auto" alt="Screenshot 2026-03-30 at 12 07 36" src="https://github.com/user-attachments/assets/d030646d-e6b4-4ea8-9357-c6ae7b093a0c" />
+
+<img width="350" height="auto" alt="foto compressie" src="https://github.com/user-attachments/assets/d030646d-e6b4-4ea8-9357-c6ae7b093a0c" />
 
 Dit heb ik ook gedaan met de ingeladen API img's voor de films. In de img src heb ik dit aangepast door de width, die eerst op w750 stond, te veranderen naar w300.
 
