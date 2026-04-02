@@ -223,7 +223,9 @@ Ik kwam erachter dat ik nog iets kleins vergeten was bij de detailpagina header.
 
 
 Dit heb ik opgelost door een check te doen of er een gebruiker is ingelogd. Op basis daarvan laad ik de juiste header in.
-<img width="353" height="124" alt="nieuwe html code" src="https://github.com/user-attachments/assets/61848b0b-31e0-4840-acc9-dcccc4aea800" />
+
+<img width="348" height="126" alt="header fix" src="https://github.com/user-attachments/assets/2b7ace1c-fe23-4ade-80e6-c2959c7a59c5" />
+
 
 
 Nu ziet een ingelogde gebruiker de juiste header en een niet-ingelogde gebruiker ook. 
