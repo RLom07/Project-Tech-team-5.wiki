@@ -217,8 +217,8 @@ Ik heb dit opgelost door absolute paden te gebruiken (/images/...). Hierdoor wer
 
 **Header op detailpagina** <br>
 Ik kwam erachter dat ik nog iets kleins vergeten was bij de detailpagina header. Op de detailpagina werd de verkeerde header getoond. Ook als je niet ingelogd was, zag je knoppen die alleen voor ingelogde gebruikers bedoeld zijn.
-<img width="362" height="56" alt="oude html code" src="https://github.com/user-attachments/assets/bf0026c1-cbf0-4c56-bba3-f837d3fd4c6b" />
 
+<img width="362" height="56" alt="oude html code" src="https://github.com/user-attachments/assets/bf0026c1-cbf0-4c56-bba3-f837d3fd4c6b" />
 <img width="350" height="auto" alt="header-fout" src="https://github.com/user-attachments/assets/b175d3ed-b29e-476a-a4fc-8c06cc75db30" />
 
 
@@ -240,7 +240,8 @@ Ik heb de code opnieuw toegevoegd, waardoor de gebruiker nu weer correct wordt t
 **background-dots niet meer gecentreerd**
 Een klein styling puntje waar ik al hele tijd problemen mee heb. Ik heb achter dit info section "background-dots" staan om de puntejs te highlighten, deze worden ingeladen door een img in de html. Doordat Nathan de reviews heeft aangepast op de index, verplaatsen deze af en toe. Dat is geen probleem, maar moet wel weer gefixt worden. Ik heb dit al meerdere keren moeten doen. Ik heb deze nu ook weer aangepast en hopelijk blijft het nu gewoon goed staan.
 
-
+**Domme fout** <br>
+Ik kwam er tijdens het debuggen achter dat ik waarschijnlijk voor de laatste push daarna nog dingen heb aangepast en niet nog een keer gepusht heb. Daarom stonden weer een paar dignen verkeerd zoals de background-dots. Hierdoor zijn ook alle aanpassingen die ik heb gemaakt voor het verbeteren van de Accessibility verdwenen. Dit moest ik dus allemaal opnieuw doen, daardoor kan het zijn dat ik een paar dingen die ik eerst wel had aangepast ben vergeten nu.
 
 
 ## Evalueren
