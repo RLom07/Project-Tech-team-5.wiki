@@ -47,12 +47,13 @@ Uiteindelijk heb ik aan het login en registreren veiliger gemaakt door de inputs
 ## Mijn onderdelen
 
 ### Registreren
-Tijdens het project is een van de functies die ik op mij nam de registreren functie. Deze functie spreekt redelijk voor zich, hier kan de gebruiker een account aanmaken doormiddel van hun naam, achternaam, email en wachtwoord in te voeren. Vervolgens word dit opgeslagen in de database. Hier heb ik 
+Tijdens het project is een van de functies die ik op mij nam de registreren functie. Deze functie spreekt redelijk voor zich, hier kan de gebruiker een account aanmaken doormiddel van hun naam, achternaam, email en wachtwoord in te voeren. Vervolgens word dit opgeslagen in de database. Hier heb ik ook gefocust op beveiliging. Het gehele proces bij mijn ontwikkeling / ontwerp process te lezen.
 
 ### Login
-
+Nog een van de functies die ik tijdens het project op mij nam was de login functie. Ook deze functie spreekt voor zich. Ook hier heb ik gefocust op beveiliging, dit ging echter veel makkelijker want ik kon de beveilging's methodes die ik eerder bij registreren had ontwikkeld hier hergebruiken. Ook hier is het process te vinden bij ontwikkeling / ontwerp process.
 
 ### Profiel aanpassen / verwijderen
+Nog een van de functies die ik op mij genomen heb is de CRUD voor het aanpassen van de profiel van de gebruiker. Dit bleek nog een behoorlijke uitdaging. Het ophalen en updaten van de gebruikers gegevens was redelijk eenvoudig, ik had hier genoeg technische analyse naar MongoDB voor gedaan om er achter te zijn gekomen welke command's ik hiervoor moest gebruiken (findOne, updateOne, deleteOne). De grootste uitdaging was het regelen van de profiel foto's van de gebruikers. Dit was voor mij de grootste uitdaging tot nu toe. Ook hier is het gehele process te vinden bij eigen ontwikkeling / ontwerp process
 
 ## Andere taken
 
