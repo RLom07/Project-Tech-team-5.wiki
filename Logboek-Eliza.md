@@ -197,7 +197,10 @@ Om mijn proces en individuele gedeelte te verbeteren heb ik de volgende feedback
 * Kopjes eigen wiki veranderen van datum naar duidelijke onderdelen (misschien op basis van competenties)
 * Precies uitleggen wat ik zelf allemaal heb gedaan in mijn eigen wiki
 * Teruggaan naar orienteren en conceptualiseren en kijken of het nog kloppend is met wat we nu hebben
-* Job Storie voor eigen pagina’s aanvullen
+* Job Stories voor eigen pagina’s aanvullen
 * Performance op me nemen voor competentie vakkundig en onderzoekend ontwerpen
+
+## Peer feedback
+
 
 
