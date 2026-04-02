@@ -210,7 +210,8 @@ We hebben onze laatste push gedaan naar de main branch. Daarna hebben we nog een
 Op de detailpagina werden de afbeeldingen in de footer niet geladen, terwijl dit op andere pagina’s wel werkte. 
 
 Ik heb dit opgelost door absolute paden te gebruiken (/images/...). Hierdoor werken de afbeeldingen nu op elke pagina goed.
-<img width="400" height="auto" alt="detailpagina footer" src="https://github.com/user-attachments/assets/4cd64d4a-9f1b-4a2e-97b4-594a5243cf8e" />
+
+<img width="500" height="auto" alt="detailpagina footer" src="https://github.com/user-attachments/assets/4cd64d4a-9f1b-4a2e-97b4-594a5243cf8e" />
 Dit was volgensmij eerst niet zo. Ik heb gekeken naar mijn code en kwam erachter dat in de hmtl van de footer een foutje stond in de src van de img. 
 
 <img width="400" height="auto" alt="footer-img-fout" src="https://github.com/user-attachments/assets/edbb3be9-3785-47b4-b760-de8ec756c137" />
