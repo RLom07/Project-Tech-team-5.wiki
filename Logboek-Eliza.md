@@ -3,8 +3,9 @@
 Voor deze competentie heb ik meegewerkt aan het opstellen van de gebruikersbelangen. Dit hebben we vooral als team gedaan, maar ik heb later zelf nog elke gebruikersbelang onderbouwt waarom het een belang is. Verder heb ik gekeken of ze nog aansluiten met de features die we uiteindelijk hebben gebouwd, omdat sommige dingen uiteindelijk toch wat afweken van het originele plan.
 
 Daarnaast heb ik gekeken naar wat er technisch mogelijk is met de TMDB API. Via deze link: https://developer.themoviedb.org/reference/intro/getting-started heb ik uitgezocht welke data ik kon gebruiken van de TMDB api voor de detailpagina van de film zoals filminformatie, cast, trailers en waar je een film kunt kijken. Op basis daarvan heb ik keuzes gemaakt voor wat we op deze pagina laten zien. Uiteindelijk heb ik deze mogelijkheden ook toegepast, bijvoorbeeld door de streaming providers te tonen, de trailer in te laden en extra informatie zoals cast en rating weer te geven op de detailpagina.
-<img width="350" height="auto" alt="Populair movies" src="https://github.com/user-attachments/assets/d1447192-f315-4edb-9ec6-20399b2b3638" />
-<img width="350" height="auto" alt="Credits movies" src="https://github.com/user-attachments/assets/a3ad1d33-667d-4e1f-894c-72084c1e81c5" />
+
+<img width="400" height="auto" alt="Populair movies" src="https://github.com/user-attachments/assets/d1447192-f315-4edb-9ec6-20399b2b3638" />
+<img width="400" height="auto" alt="Credits movies" src="https://github.com/user-attachments/assets/a3ad1d33-667d-4e1f-894c-72084c1e81c5" />
 
 
 
