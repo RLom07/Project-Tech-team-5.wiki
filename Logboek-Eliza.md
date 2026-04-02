@@ -186,7 +186,7 @@ Ik heb bij elke img gecontroleerd of er een goede alt tag opstaat en bij img's d
 
 
 ## Evalueren
-
+Ik denk dat we als team een mooi resultaat hebben geleverd. Tijdens het maken van ons werk hebben wij continu ook gecontroleerd of het voldoet aan de randvoorwaarde van het project, door veel te bespreken met de docenten en af en toe de rubric erbij te houden. De docenten waren een grote hulp om ons op het juiste pad te houden. Soms gingen we een beetje de verkeerde kant op door te hoge verwachtingen te stellen en dignente complex te maken, de docenten stelde ons vaak gerust dat het niet zo moeilijk allemaal hoeft en herrinerde ons ook goed dat we ons logboek moeten bijhouden.  
 
 ## Samen ontwerpen
 
@@ -201,16 +201,16 @@ Om mijn proces en individuele gedeelte te verbeteren heb ik de volgende feedback
 
 ### Peer feedback
 **Ronald** <br>
-Top:
-Tip:
+[!IMPORTANT]
+[!TIP]
 
 **Kevin** <br>
-Top: Veel discipline en doorzettingsvermogen zoals altijd. Heeft altijd een sterke drang om iets beter/mooier te maken dan het was. Ze neemt consistentie heel serieus en weet het ook af te dwingen m.b.t. tot het aanhouden van het ontwerp.
-Tip: Verwachtingen over de oplevering iets temperen. Ze moet meer trots zijn op hoe ver ze is gekomen, en minder focussen op wat er nog ontbreekt.
+[!IMPORTANT] Veel discipline en doorzettingsvermogen zoals altijd. Heeft altijd een sterke drang om iets beter/mooier te maken dan het was. Ze neemt consistentie heel serieus en weet het ook af te dwingen m.b.t. tot het aanhouden van het ontwerp.
+[!TIP] Verwachtingen over de oplevering iets temperen. Ze moet meer trots zijn op hoe ver ze is gekomen, en minder focussen op wat er nog ontbreekt.
 
 **Nathan** <br>
-Top: Enorm goed gewerkt en fijn om je in mijn team te hebben! mooi hoe je voor zowel de front-end als back-end veel betekend hebt voor ons prototype.
-Tip: Hetzelfde als bij kevin misschien meer updates geven over waar je staat met je huidige werk.
+[!IMPORTANT] Enorm goed gewerkt en fijn om je in mijn team te hebben! mooi hoe je voor zowel de front-end als back-end veel betekend hebt voor ons prototype.
+[!TIP] Hetzelfde als bij kevin misschien meer updates geven over waar je staat met je huidige werk.
 
 
 
