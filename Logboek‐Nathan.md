@@ -248,3 +248,16 @@ We hebben gekozen voor een vaste visuele stijl met terugkerende kleuren, knoppen
 
 De user interface van Cinematch is ontworpen op basis van principes die zowel gebruiksvriendelijkheid als beleving ondersteunen. Door consistente styling, duidelijke visuele hiërarchie, persoonlijke elementen, eenvoudige navigatie en herkenbare interactiepatronen helpt de website gebruikers om snel en prettig een film te kiezen. Tegelijk zorgt de filmische vormgeving ervoor dat de site past bij het onderwerp en aantrekkelijk blijft om te gebruiken.
 
+# Feedback teamgenoten 
+
+Feedback van Ronald: Top: Enorm goed bijgedragen aan het project, ondanks alle dingen die je naast het project moest regelen zoals het regelen van dingen voor je nieuwe woning en het passie project zette jij je optimaal in en draaide je leuk en enthousiast mee in het team. Tip: De communicatie zou bij jou af en toe wat beter kunnen, vooral als het je niet lukt om bij de les te zijn of niet op tijd bij de les te zijn. Als je dit via app laat weten scheelt dat al enorm, dan weten je teamgenoten hoe en wat.
+
+Feedback van Eliza:
+Top: Werkt hard met mooi resultaat, zelfs terwijl je ander vak tegelijkertijd had
+Tip: Kan iets beter logboek van begin bijhouden ofzo
+
+Feedback van Kevin:
+Top: Ondanks dat hij in het begin het heel erg druk had met de herkansing van het passieproject die overlapt met het project en niet 100% erbij was, weet hij zich nog steeds erg betrokken mee te doen met het project. Ik heb veel respect voor iemand die kan multi-tasken, vooral als het om projecten gaat die veel aandacht, moeite en tijd vereist.
+ 
+Tip: Bij het committen van zijn wijzigingen naar de main branch kan hij zijn commit messages een stuk uitgebreider en professioneler formuleren. Misschien ook meer aandacht besteden waar hij zijn waterfles kan positioneren. Er was veel water geknoeid op mijn laptop, dat kon grote gevolgen hebben.
+
