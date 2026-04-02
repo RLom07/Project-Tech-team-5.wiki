@@ -187,6 +187,9 @@ Ik heb bij elke img gecontroleerd of er een goede alt tag opstaat en bij img's d
 
 ## Evalueren
 
+
+## Samen ontwerpen
+
 ### Feedback competenties
 Om mijn proces en individuele gedeelte te verbeteren heb ik de volgende feedback ontvangen
 * Gebruikersbelangen onderbouwen
@@ -197,15 +200,15 @@ Om mijn proces en individuele gedeelte te verbeteren heb ik de volgende feedback
 * Performance op me nemen voor competentie vakkundig en onderzoekend ontwerpen
 
 ### Peer feedback
-**Ronald**
+**Ronald** <br>
 Top:
 Tip:
-**Kevin**
-Top:
-Tip:
-**Nathan**
-Top:
-Tip:
+**Kevin** <br>
+Top: Veel discipline en doorzettingsvermogen zoals altijd. Heeft altijd een sterke drang om iets beter/mooier te maken dan het was. Ze neemt consistentie heel serieus en weet het ook af te dwingen m.b.t. tot het aanhouden van het ontwerp.
+Tip: Verwachtingen over de oplevering iets temperen. Ze moet meer trots zijn op hoe ver ze is gekomen, en minder focussen op wat er nog ontbreekt.
+**Nathan** <br>
+Top: Enorm goed gewerkt en fijn om je in mijn team te hebben! mooi hoe je voor zowel de front-end als back-end veel betekend hebt voor ons prototype.
+Tip: Hetzelfde als bij kevin misschien meer updates geven over waar je staat met je huidige werk.
 
 
 
