@@ -186,7 +186,13 @@ Ik heb bij elke img gecontroleerd of er een goede alt tag opstaat en bij img's d
 
 
 ## Evalueren
-Ik denk dat we als team een mooi resultaat hebben geleverd. Tijdens het maken van ons werk hebben wij continu ook gecontroleerd of het voldoet aan de randvoorwaarde van het project, door veel te bespreken met de docenten en af en toe de rubric erbij te houden. De docenten waren een grote hulp om ons op het juiste pad te houden. Soms gingen we een beetje de verkeerde kant op door te hoge verwachtingen te stellen en dignente complex te maken, de docenten stelde ons vaak gerust dat het niet zo moeilijk allemaal hoeft en herrinerde ons ook goed dat we ons logboek moeten bijhouden.  
+Ik denk dat we als team een mooi resultaat hebben neergezet. Tijdens het maken van de website hebben we regelmatig gecheckt of we nog op de goede weg zaten. Dit deden we vooral door feedback te vragen aan docenten en af en toe de rubric erbij te pakken. Daardoor konden we steeds controleren of wat we maakten ook echt aansloot bij de eisen.
+
+We hebben de website ook zelf getest en aan anderen laten zien. Daarbij keken we vooral of alles logisch werkt, zoals het opslaan van films in de watchlist en favorieten en of de navigatie duidelijk is. Op basis daarvan hebben we nog kleine dingen aangepast, zoals de feedback van knoppen duidelijker maken.
+
+Wat we merkten tijdens het proces, is dat we dingen soms te moeilijk maakten voor onszelf. Door feedback van docenten werden we daar weer een beetje in teruggetrokken, waardoor we het simpeler en duidelijker konden houden. Dat heeft uiteindelijk geholpen om een beter werkend eindresultaat te krijgen.
+
+Als we nog een volgende versie zouden maken, zou ik meer testen met echte gebruikers. Bijvoorbeeld door iemand de website te laten gebruiken en te kijken waar die vastloopt. Op basis daarvan kun je de website nog duidelijker en gebruiksvriendelijker maken.
 
 ## Samen ontwerpen
 
