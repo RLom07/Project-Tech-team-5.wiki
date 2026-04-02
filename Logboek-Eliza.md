@@ -1,5 +1,5 @@
-# Eigen ontwikkeling
-## Orienteren & begrijpen
+
+# Orienteren & begrijpen
 Voor deze competentie heb ik meegewerkt aan het opstellen van de gebruikersbelangen. Dit hebben we vooral als team gedaan, maar ik heb later zelf nog elke gebruikersbelang onderbouwt waarom het een belang is. Verder heb ik gekeken of ze nog aansluiten met de features die we uiteindelijk hebben gebouwd, omdat sommige dingen uiteindelijk toch wat afweken van het originele plan.
 
 Daarnaast heb ik gekeken naar wat er technisch mogelijk is met de TMDB API. Via deze link: https://developer.themoviedb.org/reference/intro/getting-started heb ik uitgezocht welke data ik kon gebruiken van de TMDB api voor de detailpagina van de film zoals filminformatie, cast, trailers en waar je een film kunt kijken. Op basis daarvan heb ik keuzes gemaakt voor wat we op deze pagina laten zien. Uiteindelijk heb ik deze mogelijkheden ook toegepast, bijvoorbeeld door de streaming providers te tonen, de trailer in te laden en extra informatie zoals cast en rating weer te geven op de detailpagina.
@@ -12,7 +12,7 @@ Daarnaast heb ik gekeken naar wat er technisch mogelijk is met de TMDB API. Via 
 Door zowel naar de gebruiker als naar de techniek te kijken, heb ik beter inzicht gekregen in hoe we onze ideeën kunnen onderbouwen en omzetten naar een werkende website.
 
 
-## Conceptualiseren & verbeelden
+# Conceptualiseren & verbeelden
 Voor deze competentie heb ik niet zelf de job stories opgesteld, maar wel later aangepast en aangevuld zodat ze beter aansloten bij wat we uiteindelijk hebben gebouwd. Hierdoor bleven de job stories up-to-date met de features van onze website en sloten ze beter aan op de uiteindelijke functionaliteiten.
 
 Daarnaast hebben we meerdere stappen ondernomen om ons concept verder uit te werken. Ik heb samen met Kevin een moodboard gemaakt om een gezamenlijke visuele richting te bepalen. Dit hielp ons om keuzes te maken in stijl en uitstraling.
@@ -29,12 +29,12 @@ Ook heb ik meegedacht over hoe bepaalde onderdelen eruit moesten komen te zien, 
 
 Door deze stappen te nemen hebben we het concept concreter gemaakt en gezorgd voor een duidelijke basis waar het hele team op kon verder bouwen. Dit zorgde ervoor dat we als team beter op één lijn zaten en gerichter konden werken.
 
-## Prototype & uitwerken
+# Prototype & uitwerken
 Voor deze competentie heb ik verschillende onderdelen van het ontwerp uitgewerkt. Ik ben begonnen met het maken van schetsen op papier voor de homepage, de vragenlijst en de profielpagina. Dit hielp mij om sneller ideeën te visualiseren en na te denken over de indeling van de pagina’s voordat ik iets digitaal ging maken.
 
 <img width="300" height="auto" alt="lofi" src="https://github.com/user-attachments/assets/0833bd5f-b861-4ebe-a8c6-ca598d044bda" /> 
 
-### stijlblad
+## stijlblad
 Ik heb het stijlblad gemaakt voor het team. Dit is een goede houvast voor ons allemaal om de juiste stijl aan te houden. Maar vooral belangrijk voor dat we allemaal de juiste spacing, grootte van lettertype, border-radius van knoppen etc. gebruiken. Het is namelijk lastig om als team precies dezelfde stijl aan te houden omdat iedereen zijn eigen manier van werken heeft. Hopelijk is het stijlblad hiervoor een goede ondersteuning zodat we later niet veel hoeven te veranderen.
 
 <img width="300" height="auto" alt="Stijlblad compressed" src="https://github.com/user-attachments/assets/179bd03c-28cd-4520-a79f-e9fbfde47464" />
@@ -46,7 +46,7 @@ We hebben met zijn allen gewerkt aan het vormgeven van de website. Hierbij hebbe
 <img width="auto" height="150" alt="hero2" src="https://github.com/user-attachments/assets/ea3e0711-319e-4558-a55e-7ddea171bb09" />
 <img width="auto" height="150" alt="hero3" src="https://github.com/user-attachments/assets/0a5cb237-898f-409d-bc2b-4a5e701e9d0d" />
 
-### Hi-fi prototype
+## Hi-fi prototype
 Vervolgens heb ik een hi-fi prototype gemaakt van een deel van de homepage en de volledige detailpagina. Hierbij heb ik geleerd om mijn ideeën verder uit te werken naar een realistisch ontwerp en beter na te denken over hoe een gebruiker door de pagina navigeert en informatie leest. Daarnaast moest ik ook in gedachte houden dat dit uiteindelijk ook gecodeerd moet worden, dus het moest niet te ingewikkeld worden om het ons niet te moeilijk te maken.
 
 <img width="auto" height="500" alt="Home screen" src="https://github.com/user-attachments/assets/0bbfc87b-da0a-40ca-8bc3-82a1f2f2c9ff" />
@@ -58,7 +58,7 @@ Daarnaast heb ik Nathan geholpen met het maken van de schermen voor de vragenlij
 
 Door deze stappen heb ik geleerd om van snelle schetsen naar een uitgewerkt ontwerp te werken en bewuster keuzes te maken in zowel layout als design.
 
-### Coderen index pagina
+## Coderen index pagina
 De indeling van wie welke component gaat doen staat nu officieel vast. Ik zal de Homepagina coderen als front-end onderdeel en zal voor de back-end data uit onze API halen welke films die week of maand populair zijn en die tonen op de homepagina. Nu kunnen we echt aan de slag gaan!
 
 In de week van 8 maart heb ik vooral gewerkt aan de front-end van de homepagina. Ik heb verschillende onderdelen van de pagina opgebouwd met HTML en CSS, zoals de hero-sectie, filmkaarten en het reviewgedeelte. Dit ging vrij soepel omdat ik me comfortabel voel met CSS en het opmaken van layouts.
@@ -70,13 +70,13 @@ In de week van 16 maart heb ik de thuispagina volledig afgemaakt, ik heb ook de 
 
 De populariteit van de film berekend de API zelf. Ik gebruik hiervoor in de server.js de endpoint "/trending/movie/week", met een return data.results.slice(0,5). Zo pakt die de eerste 5 films die in die week het meest populair zijn.
 
-**API code in server.js**<br>
+### API code in server.js
 <img width="683" height="211" alt="populaire films server.js" src="https://github.com/user-attachments/assets/8f5c2d2f-a207-4e8f-9d77-5b42d366ac66" />
 
-**styling** <br>
+### styling
 <img width="400" height="auto" alt="populair movies" src="https://github.com/user-attachments/assets/c8e29d43-0221-435c-badd-3a1e7f421f6a" />
 
-**Trustpilot**
+### Trustpilot
 Het trustpilot stukje van de pagina was erg lastig. Dit kwam door alle elementen die in dat stukje staan. 
 <img width="531" height="494" alt="hifi trustpilot" src="https://github.com/user-attachments/assets/1962192c-4a47-42d5-9efe-0df2b4bc7cea" />
 
@@ -85,27 +85,26 @@ Het trustpilot stukje van de pagina was erg lastig. Dit kwam door alle elementen
 
 Deze code is uiteindelijk niet gebruikt, omdat we ervoor hebben gekozen om de optie te hebben dat de gebruiker een review kan plaatsen op de website gemaakt door Nathan. Dit verving de trustpilot sectie.
 
-**Klein conflict**<br>
+### Klein conflict
 Enige probleem waar ik hier tegen aanliep was dat iemand anders uit het team dezelfde const had gebruikt voor populaire films, hierdoor werd mijn code overschreden. We moesten toen goed even kijken hoe we het slimst het conflict konden oplossen. Uiteindelijk hebben we mijn code gehouden en hergebruikt bij een ander stukje op de website.
 
-
-### coderen detailpagina
+## coderen detailpagina
 Omdat ik nu al klaar ben met de index pagina heb ik een nieuwe taak op mij genomen. Ik zal nu ook de detailpagina van de film maken, in ieder geval de front-end. De back-end is een stuk meer werk, dus daar moeten wij nog even kijken of we dat kunnen verdelen of dat ik dit zelf af kan maken.
 
 Voor de film detail pagina moet de data van de gekozen film opgehaald worden, deze data bestaat uit de filmposter, titel, releasedate,duur van de film, genre en beschrijving van de film
 Daarnaast laat de detail pagina de rating en populariteit, en de cast zien.
 Verder wil ik nog proberen om de trailer van de film erin te laden zodat de gebruiker een beter idee krijgt van de film en om te laten zien op welke platforms je de film kan bekijken. Voor de platforms moet ik een extra API op te roepen dus hier heb ik een nieuw stukje code voor nodig .
 
-**API code in server.js**<br>
+### API code in server.js
 <img width="783" height="454" alt="detail pagina server.js" src="https://github.com/user-attachments/assets/4e61a522-b8f5-4f18-93d0-34e36b63e234" />
 
-**Styling** <br>
+### Styling
 <img width="783" height="auto" alt="movie info styling" src="https://github.com/user-attachments/assets/1d2a5f25-714f-464a-8889-508ae64785f5" />
 
-**Klein conflict**<br>
+### Klein conflict
 We hadden na het mergen en pullen van onze branches een conflict waarbij een deel van onze groep niet meer de pagina op de browser kon openen. We wisten niet zo goed wat het probleem was. We dachten een probleem met het ophalen van de CSS. Ronald is gelijk in actie gekomen om het probleem op te zoeken, ondertussen konden we niet aan de slag totdat het opgelost was. Uiteindelijk bleek het een heel klein simpel foutje te zijn in de CSS, namelijk een open bracket. Makkelijk opgelost!
 
-**Film providers inladen**<br>
+### Film providers inladen
 Op dit moment ben ik bezig met de back-end code te maken voor de providers die de film beheert. Dit is een veel grotere taak dan ik dacht. Er zitten namelijk providers tussen die niet zo boeiend zijn zoals de provider meJane. Die wil ik eigenlijk wegfilteren uit de lijst. Daarnaast worden providers dubbel getoont als ze zowel als huur al koop de film aanbieden, deze wil ik ook samenvoegen tot 1. Verder wil ik eigenlijk ook dat sommige platforms prioriteit krijgen zoals Netflix, dat de meeste gebruikers hebben. Dit is een flink stuk code dat ik niet zelf kan schrijven dus voor dit schakel ik de hukp van Chatgpt in om het werkend te krijgen zoals ik wil.
 Dankzij ChatGPT had ik een werkende code die precies deed wat ik wou:
 <img width="auto" height="350" alt="Screenshot 2026-03-26 at 11 08 21" src="https://github.com/user-attachments/assets/53214fee-c355-4875-888d-055f53a7475a" />
@@ -120,12 +119,12 @@ In plaats van providers te combineren en uitgebreid te filteren, haal ik nu simp
 <img width="596" height="238" alt="provider styling" src="https://github.com/user-attachments/assets/75891600-bdd6-444c-a5b7-72be64e60f24" />
 
 
-**Grote merge conflict** <br>
+### Grote merge conflict
 Er was wat misgegaan tijdens het mergen, waardoor mijn code verdwenen was en ook andere delen van de code miste. Dit was even schrikken, maar gelukkig had ik een screenshot van mijn code in mijn wiki staan waardoor ik die weer makkelijk terug in de server.js kon zetten. Helaas miste er nogsteeds kleine stukjes code zoals "const session = require('express-session');" die allemaal wel heel belangrijk zijn om alles geod te laten werken. Dit maakte het weer lastig om dat allemaal terug te zetten. Uiteindelijk heb ik mijn code en Kevin's code in ChatGPT gegooit en gevraagd wat ik allemaal miste wat hij wel had. Dit werkte uiteindelijk goed waardoor de code weer hersteld was.
 
 Ik heb hier wel gelijk veel van geleerd, vooral dat het dus super handig is als je je wiki van het begin bijhoud. Anders was het wat moeilijker om die code terug te vinden.
 
-**favorieten en watchlist** <br>
+### favorieten en watchlist
 De volgende stap is om de detailpagina te verbinden met de profielpagina. Deze connectie word gelegd door de favorieten knop, de watchtlist knop en de recent bekeken knop. Deze moeten, als je erop klikt, data doorsturen naar MongoDB dat de gebruiker de film heeft opgeslagen, daarna moet deze te zien zijn op de profielpagina.
 
 Ik had een paar eisen opgesteld voordat ik hier aan begon, een soort checklist:
@@ -151,16 +150,16 @@ Volledige stukje code:
 <img width="400" height="auto" alt="post-route watchlist" src="https://github.com/user-attachments/assets/9c95597d-6ff2-4348-905b-77c91ee42ce4" />
 
 
-### Kleine bijdrages
+## Kleine bijdrages
 - Algemene button gemaakt met hover voor iedereen
 - favicon toegevoegd
 - logo klikbaar gemaakt om naar snel naar home te kunnen
 - background videos loop gemaakt bij hero sectie
 
-### Responsiveness
+## Responsiveness
 Voor de laatste competentie heb ik de taak performance op me genomen. Ik zal hierbij voor de hele website ervoor zorgen dat de pagina optimaal presteerd. Ik gebruik hiervoor Lighthouse in de browser om de performance te controleren en waar de performance omlaag word gehaald. Ik zal sowiezo voor elke img die niet gelijk te zien is een loading lazy geven.
 
-**Lighthouse check** <br>
+### Lighthouse check
 Onze website heeft een performance score van 76, dit is nog wel oke maar kan zeker beter.
 
 <img width="350" height="auto" alt="performance" src="https://github.com/user-attachments/assets/bce7877e-7db2-45c0-9472-3dec038e6fd3" /> <br>
@@ -175,7 +174,7 @@ Daarna zal ik al onze eigen img omzetten naar een AVIF, dit werd ook aangeraden 
 
 Als laatst zal ik de taak op me nemen om de CSS op het eind na te checken en te kijken wat samengeveogd kan worden en wat overbodig is. Ik ga dit doen omdat ik goed ben in CSS, maar ook omdat het de performance flink omlaag haalt. Dit zal de performance een stuk verbeteren.
 
-**Improve image delivery** <br>
+### Improve image delivery
 Om de download tijd van de ingeladen img te verminderen zet ik ze dus over naar een AVIF. Hiervoor zal ik de website Convertio gebruiken. 
 
 <img width="350" height="auto" alt="Convertio" src="https://github.com/user-attachments/assets/4bd2075f-ef6b-4df3-9209-3e0f009be7b4" />
@@ -201,7 +200,7 @@ Ik zal de achtergrond video bij de hero op de index ook compressen. Op dit momen
 Al deze stappen zorgde er al voor dat we van een performance van 76 uiteindelijk zijn beland op een performance van 100!
 <img width="399" height="611" alt="performance 100" src="https://github.com/user-attachments/assets/9b536725-e5a4-4f96-9b37-6590f51cb618" />
 
-### Accessibility
+## Accessibility
 Ik heb ook nog een beetje naar de accesibility van de hele website gekeken en de score een beetje proberen te verbeteren. We hadden eerst een score van rond de 85 
 
 <img width="350" height="auto" alt="Accessibility score 85" src="https://github.com/user-attachments/assets/35c37829-601c-4f1b-b60a-d9dfe735febf" />
@@ -209,11 +208,11 @@ Ik heb ook nog een beetje naar de accesibility van de hele website gekeken en de
 Ik heb bij elke img gecontroleerd of er een goede alt tag opstaat en bij img's die niet nuttig waren een aria-hidden="true" toegevoegd. Verder heb ik bij sommige buttons een aria-label toegevoegd en een aira-pressed. Als laatst heb ik nog wat dingetjes aangepast waarvan lighthouse zei dat het beter kon. Ik heb de score omhoog kunnen brengen naar een 98!
 <img width="400" height="240" alt="Accessibility score 98" src="https://github.com/user-attachments/assets/9e23ac2e-344a-448b-bed9-a5f48b579a2e" />
 
-### Laatste debugging
+## Laatste debugging
 We hebben onze laatste push gedaan naar de main branch. Daarna hebben we nog een laatste check gedaan of alles goed gemerched was. Helaas kwam ik hier toch nog een paar foutjes tegen die er eerst niet waren.
 
 
-**Socials icoontjes in footer** <br>
+### Socials icoontjes in footer
 Op de detailpagina werden de afbeeldingen in de footer niet geladen, terwijl dit op andere pagina’s wel werkte. 
 
 Ik heb dit opgelost door absolute paden te gebruiken (/images/...). Hierdoor werken de afbeeldingen nu op elke pagina goed.
@@ -228,7 +227,7 @@ Er werden relatieve paden gebruikte (../images/...) en omdat de detailpagina een
 
 Ik heb dit opgelost door absolute paden te gebruiken (/images/...). Hierdoor werken de afbeeldingen nu op elke pagina goed.
 
-**Header op detailpagina** <br>
+### Header op detailpagina
 Ik kwam erachter dat ik nog iets kleins vergeten was bij de detailpagina header. Op de detailpagina werd de verkeerde header getoond. Ook als je niet ingelogd was, zag je knoppen die alleen voor ingelogde gebruikers bedoeld zijn.
 
 <img width="450" height="auto" alt="oude html code" src="https://github.com/user-attachments/assets/bf0026c1-cbf0-4c56-bba3-f837d3fd4c6b" />
@@ -243,7 +242,7 @@ Dit heb ik opgelost door een check te doen of er een gebruiker is ingelogd. Op b
 
 Nu ziet een ingelogde gebruiker de juiste header en een niet-ingelogde gebruiker ook. 
 
-**Probleem redirect na inloggen detailpagina** <br>
+Probleem redirect na inloggen detailpagina
 Ik had een redirect gemaakt waardoor je na het inloggen weer terugkomt op de detailpagina van de film waar je vandaan kwam. Tijdens het mergen is deze code al twee keer per ongeluk verwijderd, waardoor dit steeds niet meer werkte.
 
 <img width="450" height="auto" alt="code weggehaald" src="https://github.com/user-attachments/assets/501040f5-7ec1-499f-aaa6-7667b4ba8992" />
@@ -252,16 +251,16 @@ Ik heb de code opnieuw toegevoegd, waardoor de gebruiker nu weer correct wordt t
 
 <img width="450" height="auto" alt="Screenshot 2026-04-02 at 12 01 18" src="https://github.com/user-attachments/assets/ed12f48f-1941-4f04-b8cc-c69c93a57158" />
 
-**background-dots niet meer gecentreerd**
+### background-dots niet meer gecentreerd
 Een klein styling puntje waar ik al hele tijd problemen mee heb. Ik heb achter dit info section "background-dots" staan om de puntejs te highlighten, deze worden ingeladen door een img in de html. Doordat Nathan de reviews heeft aangepast op de index, verplaatsen deze af en toe. Dat is geen probleem, maar moet wel weer gefixt worden. Ik heb dit al meerdere keren moeten doen. Ik heb deze nu ook weer aangepast en hopelijk blijft het nu gewoon goed staan.
 
-**Domme fout** <br>
+### Domme fout
 Ik kwam er tijdens het debuggen achter dat ik waarschijnlijk voor de laatste push daarna nog dingen heb aangepast en niet nog een keer gepusht heb. Daarom stonden weer een paar dignen verkeerd zoals de background-dots. Hierdoor zijn ook alle aanpassingen die ik heb gemaakt voor het verbeteren van de Accessibility verdwenen. Dit moest ik dus allemaal opnieuw doen, daardoor kan het zijn dat ik een paar dingen die ik eerst wel had aangepast ben vergeten nu.
 
-**Performance detailpagina** <br>
+### Performance detailpagina
 Na de laatste merge is de performance score van de detailpagaina naar 78 gegaan. Dit is opeens veel lager dan het eerst was. Ik weet niet hoe dit komt en heb ook geen tijd meer om dit te fixen. Ik heb snel even, om de score nog iets omhoog te halen, de ingeladen afbeeldingen iets kleiner gemaakt, maar helaas heeft dat niet veel gedaan en zal deze pagina een wat lagere performance houden dan de rest van de website.
 
-## Evalueren
+# Evalueren
 Ik denk dat we als team een mooi resultaat hebben neergezet. Tijdens het maken van de website hebben we regelmatig gecheckt of we nog op de goede weg zaten. Dit deden we vooral door feedback te vragen aan docenten en af en toe de rubric erbij te pakken. Daardoor konden we steeds controleren of wat we maakten ook echt aansloot bij de eisen.
 
 We hebben de website ook zelf getest en aan anderen laten zien. Daarbij keken we vooral of alles logisch werkt, zoals het opslaan van films in de watchlist en favorieten en of de navigatie duidelijk is. Op basis daarvan hebben we nog kleine dingen aangepast, zoals de feedback van knoppen duidelijker maken.
@@ -270,9 +269,9 @@ Wat we merkten tijdens het proces, is dat we dingen soms te moeilijk maakten voo
 
 Als we nog een volgende versie zouden maken, zou ik meer testen met echte gebruikers. Bijvoorbeeld door iemand de website te laten gebruiken en te kijken waar die vastloopt. Op basis daarvan kun je de website nog duidelijker en gebruiksvriendelijker maken.
 
-## Samen ontwerpen
+# Samen ontwerpen
 
-### Feedback competenties
+## Feedback competenties
 Om mijn proces en individuele gedeelte te verbeteren heb ik de volgende feedback ontvangen
 * Gebruikersbelangen onderbouwen
 * Kopjes eigen wiki veranderen van datum naar duidelijke onderdelen (misschien op basis van competenties)
@@ -281,19 +280,19 @@ Om mijn proces en individuele gedeelte te verbeteren heb ik de volgende feedback
 * Job Stories voor eigen pagina’s aanvullen
 * Performance op me nemen voor competentie vakkundig en onderzoekend ontwerpen
 
-### Peer feedback
-**Ronald** <br>
+## Peer feedback
+### Ronald
 [!IMPORTANT]
 [!TIP]
 
-**Kevin** <br>
+### Kevin
 > [!IMPORTANT] 
 > Veel discipline en doorzettingsvermogen zoals altijd. Heeft altijd een sterke drang om iets beter/mooier te maken dan het was. Ze neemt consistentie heel serieus en weet het ook af te dwingen m.b.t. tot het aanhouden van het ontwerp.
 
 > [!TIP] 
 > Verwachtingen over de oplevering iets temperen. Ze moet meer trots zijn op hoe ver ze is gekomen, en minder focussen op wat er nog ontbreekt.
 
-**Nathan** <br>
+### Nathan
 > [!IMPORTANT] 
 
 > Enorm goed gewerkt en fijn om je in mijn team te hebben! mooi hoe je voor zowel de front-end als back-end veel betekend hebt voor ons prototype.
