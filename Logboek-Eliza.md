@@ -218,7 +218,7 @@ Enorm goed gewerkt en fijn om je in mijn team te hebben! mooi hoe je voor zowel 
 Hetzelfde als bij kevin misschien meer updates geven over waar je staat met je huidige werk.
 
 
-
+[!TIP]
 
 
 
