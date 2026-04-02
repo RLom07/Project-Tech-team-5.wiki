@@ -111,6 +111,8 @@ Na de console.log zie ik een hele lijst aan populaire movies met daarin alle dat
 
 Bij het ontwerp keek ik ook kritisch naar wat gebruikers van onze applicatie kunnen verwachten, dit en ook vergelijken met andere (mogelijke) concurrenties die bijna dezelfde service bieden. Hier had ik de Job Stories uitgewerkt en het vertaald in concrete User requirements gerangschikt op prioriteit (MSCW).
 
+---
+
 ## **Verbeelden & Conceptualiseren**
 Met deze competentie had ik met meer plezier mezelf in ontwikkeld. 
 
@@ -127,6 +129,8 @@ Samen met Eliza en Ronald hadden wij wat eerste iteraties gemaakt voor de homepa
 Na de laatste iteratie gingen Eliza en ik verder met het aanvullen van de Homepagina, dit wordt het fundament voor de rest van de applicatie m.b.t. de overall look en feel. Voor de aanvulling van de Homepagina had ik de secties voor uitgelichte/populaire films, social proof en Tripadvisor reviews ontworpen voor een moderne sfeer. Dit had ik in 1 iteratie gemaakt en vond verder zelf dat het best wel goed genoeg is om van daaruit verder te gaan.  
 
 <img width="auto" height="1279" alt="image" src="https://github.com/user-attachments/assets/2c28b5af-3ab9-4e00-978a-c3cdbe4d64bd" />
+
+---
 
 ## **Prototype en Uitwerken**
 Voordat wij aan de slag gingen aan het project, hield ik mij vooral zelfstandig bezig met de basis aanleggen voor iedereen. 
@@ -218,6 +222,7 @@ Ook is het natuurlijk zo dat de films uit de recentelijk bekeken lijst de laatst
 
 <img width="2879" height="auto" alt="image" src="https://github.com/user-attachments/assets/e4ba9e53-0df3-4f7e-87a8-058ac7d21bca" />
 
+---
 
 ## **Evalueren**
 Beginaand het project had ik vrij weinig motivatie omdat dit profileringsproject mijn laatste keuze was. Ik begrijp het vak maar ik doe dit niet graag en ik ben ook niet heel handig met coderen (vooral backend). Maar door de weken heen had ik doorgezet en enthiusiast meegedaan ondanks hoe erg ik er tegenop keek. Ik was erg verward op bepaalde momenten hoe ik backend logica kon schrijven, al was er veel lesmateriaal uitgereikt voor ons om te bestuderen. Maar gelukkig met wat lokale (docenten), externe (internet) hulp en zelfstudie had ik ervoor gezorgd dat ik mijn features met weinig problemen kon maken. Ik ben voornamelijk trots op de watchlist. Het was een gelijke combinatie van kennis aantoning tussen frontend en backend. Met frontend had ik met listJS heel mooi de lijstweergaves gemaakt, ervoor gezorgd dat je kan zoeken en sorteren. En met backend had ik ervoor gezorgd dat de lijst natuurlijk wordt weergeven maar ook dat je direct een film kan verwijderen uit de lijst (en database) die met frontend feedback gelijk aan de gebruiker laat zien dat het uit de lijst "verdwijnt". Er zijn geen geen onderdelen waarvan ik denk "het hoort er iets anders uit te zien" of "het hoorde er zo uit te zien maar het lukte niet". Ik ben nogal houvast als het om een ontwerp/layout/idee gaat. Er wordt met aandacht in het begin eraan besteedt en verder met doorzettingsvermogen zo veel mogelijk ervoor gezorgd dat het eindproduct op het ontwerp lijkt.  
