@@ -106,7 +106,7 @@ Ik ben op zoek gegaan naar een full-stack CRUD tutorial met formulier + API + da
 
 <img width="50%" height="auto" alt="Scherm­afbeelding 2026-03-27 om 18 00 51" src="https://github.com/user-attachments/assets/a8ba3ee8-636b-4d37-9d61-4e02efca34df"/>
 
-Ik ben begonnen met een oefening waarbij ik statische data naar de backend stuur om die op de /index te tonen. vanuit hier ben ik eigenlijk steeds gaan uitbreiden. Ik heb alles zelf geschreven maar ben geholpen door codex. Dit was de eerste geschreven code voor de review sectie:  
+Ik ben begonnen met een oefening waarbij ik statische data vanuit de backend haal om die op de /index te tonen. vanuit hier ben ik eigenlijk steeds gaan uitbreiden. Ik heb alles zelf geschreven maar ben geholpen door codex. Dit was de eerste geschreven code voor de review sectie:  
 
 const reviews = [
   {
@@ -128,6 +128,78 @@ app.get("/", (req, res) => {
     <p>Rating: <%= review.rating %></p>
   </article>
 <% }) %>
+
+Hierna heb ik een create toegevoegd met formulier + POST  die er ongeveer zo uitzag:
+
+app.post("/reviews", (req, res) => {
+  const { name, text, rating } = req.body
+
+  const newReview = {
+    id: reviews.length + 1,
+    name,
+    text,
+    rating: Number(rating)
+  }
+
+  reviews.push(newReview)
+  res.redirect("/")
+})
+
+Het volgende doel was om de review functie om te zetten van statische review data dei getoond wordt op de /index naar reviews die opgeslagen worden in onze database en vervolgens worden opgehaald en getoond op de /index.
+
+
+Kevin had de database connectie al opgezet en die ziet er zo uit:
+
+const { MongoClient, ServerApiVersion } = require("mongodb")
+const uri = `mongodb+srv://${process.env.DB_USERNAME}:${process.env.DB_PASSWORD}@${process.env.DB_HOST}/?appName=${process.env.APP_NAME}`
+
+const client = new MongoClient(uri, {
+  serverSelectionTimeoutMS: 5000,
+  connectTimeoutMS: 5000,
+  serverApi: {
+    version: ServerApiVersion.v1,
+    strict: true,
+    deprecationErrors: true,
+  }
+})
+
+const REVIEWS_COLLECTION = "reviews"
+let db
+
+async function connectToMongo() {
+  await client.connect()
+  await client.db("admin").command({ ping: 1 })
+  db = client.db(process.env.DB_NAME)
+
+  console.log(`Connected to MongoDB database: ${process.env.DB_NAME}`)
+}
+
+Ik hoefde vervolgens alleen de MongoDB-connectie te gebruiken en een collectie voor de reviews aan te maken. Daarna heb ik een POST-route gemaakt om nieuwe reviews vanuit het formulier op te slaan met insertOne(). Vervolgens heb ik in de homepage-route de reviews weer opgehaald met find().toArray() en via res.render() naar de EJS-pagina gestuurd, zodat ze op de website zichtbaar werden:
+
+const REVIEWS_COLLECTION = "reviews"
+
+await db.collection(REVIEWS_COLLECTION).insertOne(newReview)
+
+app.post("/reviews", async (req, res) => {
+  const { voornaam, name, text, rating } = req.body
+
+  const newReview = {
+    voornaam,
+    name,
+    text,
+    rating: Number(rating)
+  }
+
+  await db.collection(REVIEWS_COLLECTION).insertOne(newReview)
+  res.redirect("/")
+})
+
+app.get("/", async (req, res) => {
+  const reviews = await db.collection(REVIEWS_COLLECTION).find().toArray()
+  res.render("index", { reviews })
+})
+
+
 
 
 
