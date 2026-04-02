@@ -425,7 +425,7 @@ Omdat ik het onderdeel security op mij genomen heb wilde ik dit graag laten test
 
 #### login/registratie
 
-#### input sanitazation
+##### input sanitazation
 er word een goede input sanitazation gedaan op de input tijdens login, hierdoor kan een threat actor niet het systeem ongeautorizeerd binnen komen
 
 ##### domain name manipulation
@@ -439,3 +439,5 @@ er word goed gekeken of er speciale characters binnen een review staan voor en n
 
 ##### rating manipulation
 er word goed gekeken of de rating binnen 1 en 5 zit, zelfs na het versturen van de review geeft de server een json response als het buiten die requirements valt
+
+Na de test vroeg ik aan Tyler wat hij van de security op de website vond, hij stelde hierop mij de vraag "Hoe interessant denk je dat de website is voor hackers op een schaal van 1 tot 10?". Ik antwoordde hierop met 1, omdat de website voor hackers niet echt interessante data bevat. Tyler antwoorde hierop maar dat de website hier duidelijk op gebouwd is. Op basis van wat de website is en hoe interessant deze is voor hackers is deze zoals deze nu is prima beveiligd tegen hacking en vooral tegen cross site scripting. Tyler heeft tijdens het doen van de test niet kunnen inbreken of vijandige scrips naar de webserver kunnen sturen.
