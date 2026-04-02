@@ -187,11 +187,7 @@ Ik heb bij elke img gecontroleerd of er een goede alt tag opstaat en bij img's d
 
 ## Evalueren
 
-
-
-
-
-## Feedback competenties
+### Feedback competenties
 Om mijn proces en individuele gedeelte te verbeteren heb ik de volgende feedback ontvangen
 * Gebruikersbelangen onderbouwen
 * Kopjes eigen wiki veranderen van datum naar duidelijke onderdelen (misschien op basis van competenties)
@@ -200,7 +196,19 @@ Om mijn proces en individuele gedeelte te verbeteren heb ik de volgende feedback
 * Job Stories voor eigen pagina’s aanvullen
 * Performance op me nemen voor competentie vakkundig en onderzoekend ontwerpen
 
-## Peer feedback
+### Peer feedback
+**Ronald**
+Top:
+Tip:
+**Kevin**
+Top:
+Tip:
+**Nathan**
+Top:
+Tip:
+
+
+
 
 
 
