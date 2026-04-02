@@ -73,10 +73,9 @@ De populariteit van de film berekend de API zelf. Ik gebruik hiervoor in de serv
 **API code in server.js**<br>
 <img width="683" height="211" alt="populaire films server.js" src="https://github.com/user-attachments/assets/8f5c2d2f-a207-4e8f-9d77-5b42d366ac66" />
 
-**styling**
+**styling** <br>
 <img width="350" height="auto" alt="populair movies" src="https://github.com/user-attachments/assets/c8e29d43-0221-435c-badd-3a1e7f421f6a" />
 
-Ik heb 
 
 
 **Klein conflict**<br>
