@@ -245,6 +245,8 @@ Een klein styling puntje waar ik al hele tijd problemen mee heb. Ik heb achter d
 **Domme fout** <br>
 Ik kwam er tijdens het debuggen achter dat ik waarschijnlijk voor de laatste push daarna nog dingen heb aangepast en niet nog een keer gepusht heb. Daarom stonden weer een paar dignen verkeerd zoals de background-dots. Hierdoor zijn ook alle aanpassingen die ik heb gemaakt voor het verbeteren van de Accessibility verdwenen. Dit moest ik dus allemaal opnieuw doen, daardoor kan het zijn dat ik een paar dingen die ik eerst wel had aangepast ben vergeten nu.
 
+**Performance detailpagina**
+Na de laatste merge is de performance score van de detailpagaina naar 78 gegaan. Dit is opeens veel lager dan het eerst was. Ik weet niet hoe dit komt en heb ook geen tijd meer om dit te fixen. Ik heb snel even, om de score nog iets omhoog te halen, de ingeladen afbeeldingen iets kleiner gemaakt, maar helaas heeft dat niet veel gedaan en zal deze pagina een wat lagere performance houden dan de rest van de website.
 
 ## Evalueren
 Ik denk dat we als team een mooi resultaat hebben neergezet. Tijdens het maken van de website hebben we regelmatig gecheckt of we nog op de goede weg zaten. Dit deden we vooral door feedback te vragen aan docenten en af en toe de rubric erbij te pakken. Daardoor konden we steeds controleren of wat we maakten ook echt aansloot bij de eisen.
