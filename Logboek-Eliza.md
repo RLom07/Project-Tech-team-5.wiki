@@ -205,20 +205,20 @@ Om mijn proces en individuele gedeelte te verbeteren heb ik de volgende feedback
 [!TIP]
 
 **Kevin** <br>
-[!IMPORTANT] 
-Veel discipline en doorzettingsvermogen zoals altijd. Heeft altijd een sterke drang om iets beter/mooier te maken dan het was. Ze neemt consistentie heel serieus en weet het ook af te dwingen m.b.t. tot het aanhouden van het ontwerp.
-[!TIP] 
-Verwachtingen over de oplevering iets temperen. Ze moet meer trots zijn op hoe ver ze is gekomen, en minder focussen op wat er nog ontbreekt.
+> [!IMPORTANT] 
+> Veel discipline en doorzettingsvermogen zoals altijd. Heeft altijd een sterke drang om iets beter/mooier te maken dan het was. Ze neemt consistentie heel serieus en weet het ook af te dwingen m.b.t. tot het aanhouden van het ontwerp.
+> [!TIP] 
+> Verwachtingen over de oplevering iets temperen. Ze moet meer trots zijn op hoe ver ze is gekomen, en minder focussen op wat er nog ontbreekt.
 
 **Nathan** <br>
-[!IMPORTANT] 
+> [!IMPORTANT] 
 
-Enorm goed gewerkt en fijn om je in mijn team te hebben! mooi hoe je voor zowel de front-end als back-end veel betekend hebt voor ons prototype.
-[!TIP] 
-Hetzelfde als bij kevin misschien meer updates geven over waar je staat met je huidige werk.
+> Enorm goed gewerkt en fijn om je in mijn team te hebben! mooi hoe je voor zowel de front-end als back-end veel betekend hebt voor ons prototype.
+> [!TIP] 
+> Hetzelfde als bij kevin misschien meer updates geven over waar je staat met je huidige werk.
 
 
-[!TIP]
+> [!TIP]
 
 
 
