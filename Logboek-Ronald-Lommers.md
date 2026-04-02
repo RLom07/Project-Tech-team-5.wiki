@@ -351,3 +351,33 @@ Hierna was de volgende stap om de backend van deze functie te implementeren:
 Als eerst word er weer dubbel gecheckt of de gebruiker wel echt is ingelogd nogmaals om errors te voorkomen. Vervolgens word de gebruiker opgehaald uit de database en word het bevel aan de server gegeven om deze te verwijderen. Vervolgens word er gezocht naar de profiel foto van de gebruiker, deze word namelijk niet in de database maar in de webserver opgeslagen. Er worden verschillende methodes gebruikt om zo ervoor te zorgen dat ECHT de profiel foto verwijderd word en niet perongeluk een ander bestand in de webserver, dit uiteraard voor de veiligheid. Vervolgens als de profiel foto gevonden is word deze van de webserver verwijderd. Hierna word de sessie vernietigd en word de cookie verwijderd waarna de gebruiker terug zal worden gestuurd naar de homepage
 
 ## Evalueren
+
+### Usability test Sammy Ligthart
+Nadat de development grotendeels klaar was heb ik cinematch getest op de doelgroep, dit heb ik gedaan met mijn vriendin Sammy. Zei is 21 jaar oud en houd van films kijken, s'avonds na het werk zet zei vaak als ontspanning een filmpje aan. Maar omdat ze zo vaak films kijkt heeft ze regelmatig het probleem dat ze niet weet wat ze moet gaan kijken. Hierdoor is Sammy een zeer geschikte kandidaat voor deze usability test. De video van de Usability test zal ik meesturen tijdens het inleveren. 
+
+Dit is wat ik uitgeschreven heb voordat de test begon: 
+
+Scenario:
+Het is vrijdag avond, bent thuis na een hele week werken of studeren en je wilt een avondje ontspannen. Je besluit om een film te gaan kijken, alleen heb je alle leuke films al gezien en wil je iets nieuws proberen alleen heb je geen idee wat. Je klapt je laptop open en komt uit bij Cinematch.
+
+Opdracht 1:
+Je beland op de homepage van Cinematch, wat is het eerste dat je gaat doen?
+
+Opdracht 2:
+Je wilt een goedde passende film vinden op basis van waar je op dit moment zin in hebt, wat ga je doen?
+
+Vragen:
+Was de website gemakkelijk te gebruiken?
+Waren de vragen duidelijk?
+Zijn er nog vragen die we mogelijk kunnen toevoegen om zo een beter resultaat te krijgen?
+Zou deze website een oplossing zijn als je een film of serie wilt gaan kijken maar niet weet waar je zin in hebt?
+
+De test:
+
+Scenario:
+Het is vrijdag avond, bent thuis na een hele week werken of studeren en je wilt een avondje ontspannen. Je besluit om een film te gaan kijken, alleen heb je alle leuke films al gezien en wil je iets nieuws proberen alleen heb je geen idee wat. Je klapt je laptop open en komt uit bij Cinematch.
+
+Het eerste dat Sammy doet is een beetje rondkijken wat er allemaal te vinden is op de website, meteen zegt ze dat ze zich enorm getrokken voelt naar de vind je match knop. Na het klein beetje gescrolled te hebben door de website klikt ze op vind je match. 
+
+Vraag 1 
+Bij de eerste vraag selecteert Sammy horror en bij de volgende vraag spannend omdat ze dat zoekt in een goedde horrorfilm. Bij wat vind je belangrijk twijfelt ze voor een paar seconde maar klikt vervolgens op populair. Bij de volgende vraag is ze nog iets langer aan het twijfelen maar ze klikt vervolgens op
