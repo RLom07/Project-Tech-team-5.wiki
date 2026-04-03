@@ -123,7 +123,7 @@ app.get("/", (req, res) => {
 
 <% reviews.forEach(review => { %>
   <article>
-    <h2><%= review.name %></h2>
+    <h><%= review.name %></h>
     <p><%= review.text %></p>
     <p>Rating: <%= review.rating %></p>
   </article>
