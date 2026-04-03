@@ -274,9 +274,11 @@ app.post("/reviews/:id/delete", async (req, res) => {
   res.redirect("/indexingelogd")
 })
 
-een probleem waar ik tijdens het maken van deze functie tegen aan liep was dat er geen ingelogde /index route was. dus als de gebruiker ingelogde werd hij/zij gedirect naar /profile waar de geschreven reviews niet zichtbaar zijn. Ik heb toen een volledig nieuwe route gemaakt genaamd /indexingelod. 
+Een probleem waar ik tijdens het maken van deze functie tegen aan liep was dat er geen ingelogde /index route bestond. dus als de gebruiker ingelogde werd hij/zij gedirect naar /profile waar de geschreven reviews niet zichtbaar zijn. Ik heb toen een volledig nieuwe route gemaakt genaamd /indexingelod. In de afbeelding hieronder kan je het probleem goed zien:
 
 <img width="800" height="auto" alt="indexprobleem" src="https://github.com/user-attachments/assets/5fc3fae0-5062-418a-b4cf-2ab075c8dd00" />
+
+Eigenlijk werkt de /indexingelogd precies hetzelfde als je /index alleen is de header/profileheader toegevoegd en kan de gebruiker via de homepage naar zijn/haar overzicht. 
 
 
 
