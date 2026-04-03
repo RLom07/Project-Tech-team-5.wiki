@@ -199,6 +199,80 @@ app.get("/", async (req, res) => {
   res.render("index", { reviews })
 })
 
+Hierna was ik begonnen met het maken van een delete knop die de review uit de database verwijderd en die gebruiker gebonden was omdat ik niet wilde dat je andere gebruikers hun review kan verwijderen. Eerst werkte de deletefunctie door de review simpelweg uit de array te verwijderen en daarna de bijgewerkte array opnieuw te tonen. Dat zag er ongeveer zo uit:
+
+app.post('/reviews/:id/delete', (req, res) => {
+  const id = Number(req.params.id);
+  reviews = reviews.filter((review) => review.id !== id);
+  res.redirect('/');
+});
+
+<form action="/reviews/<%= review.id %>/delete" method="POST">
+  <button type="submit">verwijder review</button>
+</form>
+
+
+Toen ik de review functie gekoppeld had aan de database moest de logica van de delete functie natuurlijk ook aangepast worden. Ik moest nu ipv de array filteren de database filteren en verwijderen door .deleteOne te gebruiken. In de ejs hoefde ik alleen de naam van het review property te veranderen. Die ging van review.id naar review._id.
+
+app.post('/reviews/:id/delete', async (req, res) =>{
+  const { ObjectId } = require("mongodb")  
+
+  console.log("Delete id:", req.params.id)
+  
+  await db.collection(REVIEWS_COLLECTION).deleteOne({
+    _id: new ObjectId(req.params.id)
+  })
+
+  res.redirect('/indexingelogd')
+})
+
+<form action="/reviews/<%= review._id %>/delete" method="POST">
+    <button type="submit" class="verwijder-button" aria-label="Verwijder review">
+        ...
+    </button>
+</form>
+
+De volgende stap was om de reviewfunctie gebruiker-gebonden te maken, zodat gebruikers niet elkaars reviews konden verwijderen. Kevin had voor zijn functie al een usersession geprogrammeerd. Door express-session te gebruiken, krijgt elke ingelogde gebruiker een eigen session-object. In die session konden we onder andere de userId van de ingelogde gebruiker opslaan. Daardoor kon ik later controleren of een review daadwerkelijk hoorde bij de gebruiker die op de deleteknop drukte. 
+
+De code van Kevin:
+app.use(session({
+  secret: "ditistest",
+  resave: false,
+  saveUninitialized: false,
+  cookie: {
+    maxAge: 60000 * 60
+  }
+}))
+
+req.session.userId = user._id.toString()
+
+Er zaten voor deze uiteindelijke delete functie nog een aantal stappen tussen maar die kan ik mij niet meer herinneren. De code werkt nu in ieder geval als volgt: 
+
+app.post("/reviews/:id/delete", async (req, res) => {
+  const { ObjectId } = require("mongodb")
+
+  if (!req.session || !req.session.userId) {
+    return res.redirect("/login")
+  }
+
+  const review = await db.collection(REVIEWS_COLLECTION).findOne({
+    _id: new ObjectId(req.params.id)
+  })
+
+  if (!review) {
+    return res.redirect("/indexingelogd")
+  }
+
+  if (review.userId !== req.session.userId) {
+    return res.status(403).send("Niet toegestaan")
+  }
+
+  await db.collection(REVIEWS_COLLECTION).deleteOne({
+    _id: new ObjectId(req.params.id)
+  })
+
+  res.redirect("/indexingelogd")
+})
 
 <strong>Sanitizing input</strong>
 
@@ -249,6 +323,187 @@ app.post("/reviews", async (req, res) => {
 }); 
 
 
+De volledige code van mijn review functie: 
+
+app.get("/", async (req, res) => {
+
+  if (req.session && req.session.userId) {
+    return res.redirect("/indexingelogd")
+  }
+
+  const movies = await getPopularMovies()
+  const reviews = await db.collection(REVIEWS_COLLECTION).find().toArray()
+  res.render("index", { movies, reviews, currentUserId: null })
+})
+
+//oefenen review pagina
+//read- haalt de reviews op
+
+//Create- nieuwe review toevoegen
+app.post("/reviews", async (req, res) => {
+
+    if (!req.session.userId) {
+    return res.redirect("/login?next=/review")
+  }
+  
+  const { voornaam, name, text, rating } = req.body
+
+  const sanitizedVoornaam = sanitizeTextInput(voornaam)
+  const sanitizedname = sanitizeTextInput(name)
+  const sanitizedtext = sanitizeTextInput(text)
+  const nummerRating = Number(rating)
+
+  if (!sanitizedVoornaam || !sanitizedname || !sanitizedtext || !rating) {
+    return res.status(400).json({error:"vul alle velden in."})
+  }
+
+  if (isNaN(nummerRating) || nummerRating < 1 || nummerRating > 5) {
+  return res.status(400).json({ error: "vul een getal tussen 1 en 5 in." })
+  }
+  
+  const newReview = {
+    userId: req.session.userId,
+    voornaam: sanitizedVoornaam,
+    name: sanitizedname,
+    text: sanitizedtext,
+    rating: nummerRating,
+  }
+
+  await db.collection(REVIEWS_COLLECTION).insertOne(newReview)
+  res.redirect("/")
+}) 
+
+//delete van een review
+
+app.post("/reviews/:id/delete", async (req, res) => {
+  const { ObjectId } = require("mongodb")
+
+  if (!req.session || !req.session.userId) {
+    return res.redirect("/login")
+  }
+
+  const review = await db.collection(REVIEWS_COLLECTION).findOne({
+    _id: new ObjectId(req.params.id)
+  })
+
+  if (!review) {
+    return res.redirect("/indexingelogd")
+  }
+
+  if (review.userId !== req.session.userId) {
+    return res.status(403).send("Niet toegestaan")
+  }
+
+  await db.collection(REVIEWS_COLLECTION).deleteOne({
+    _id: new ObjectId(req.params.id)
+  })
+
+  res.redirect("/indexingelogd")
+})
+
+app.get("/indexingelogd", async (req, res) => {
+  const { ObjectId } = require("mongodb")
+
+  if (!req.session || !req.session.userId) {
+    return res.redirect("/login")
+  }
+
+  const gebruiker = await db.collection(USERS_COLLECTION).findOne({
+    _id: new ObjectId(req.session.userId)
+  })
+
+  const movies = await getPopularMovies()
+  const reviews = await db.collection(REVIEWS_COLLECTION).find().toArray()
+  res.render("indexingelogd", { movies, reviews, gebruiker, currentUserId: req.session.userId })
+})
+
+app.get("/review", (req, res) => { 
+    if (!req.session.userId) {
+      return res.redirect("/login?next=/review")
+  }
+
+  res.render("review")
+})
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Review</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="review">
+    <form action="/reviews" method="POST" id="reviewForm">  
+        <h1>schrijf een review</h1>
+        <h2>Jouw naam</h2>
+        <textarea required name="voornaam" id="voornaam"></textarea>
+        <h2>titel van review</h2>
+        <textarea required name="name" id="name"></textarea>
+        <h2>Deel je ervaring</h2>
+        <textarea required name="text" id="text"></textarea>
+        <h2>rating</h2>
+        <label for="rating">rating (1 t/m 5)</label>
+        <input required name="rating" type="number" id="rating" min="1" max="5">
+        <div><button class="primary-button" type="submit">Schrijf review</button></div>
+    </form>
+</body>
+</html>
+
+<section id="review-box">
+    <% if (reviews.length > 0) { %>
+    <% reviews.forEach(review => { %>
+    <article>
+        <h2>Geschreven door <strong><%= review.voornaam  %></strong></h2>
+        <p><%= review.name %></p>
+        <p><%= review.text %></p>
+        <p>Rating: <%= review.rating %></p>
+        <% if (currentUserId && review.userId === currentUserId) { %>
+            <form action="/reviews/<%= review._id %>/delete" method="POST">
+            <div>
+                <button type="submit" class="verwijder-button" aria-label="Verwijder review">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M9 3h6l1 2h4v2H4V5h4l1-2zm-1 6h2v8H8V9zm6 0h2v8h-2V9zM7 9h10l-1 11H8L7 9z"/>
+                </svg>
+                </button>
+            </div>
+        </form>
+       <% } %>
+    </article>
+    <% }) %>
+    <% } else { %>
+    <p>Er zijn nog geen reviews.</p>
+    <% } %>
+</section>
+<a href="/review" class="primary-button">Schrijf zelf een review!</a>
+
+<section id="review-box">
+    <% if (reviews.length > 0) { %>
+    <% reviews.forEach(review => { %>
+    <article>
+        <h2>Geschreven door <strong><%= review.voornaam %></strong></h2>
+        <p><%= review.name %></p>
+        <p><%= review.text %></p>
+        <p>Rating: <%= review.rating %></p>
+        <% if (review.userId === currentUserId) { %>
+            <form action="/reviews/<%= review._id %>/delete" method="POST">
+            <div>
+                <button type="submit" class="verwijder-button" aria-label="Verwijder review">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M9 3h6l1 2h4v2H4V5h4l1-2zm-1 6h2v8H8V9zm6 0h2v8h-2V9zM7 9h10l-1 11H8L7 9z"/>
+                </svg>
+                </button>
+            </div>
+        </form>
+       <% } %>
+    </article>
+    <% }) %>
+    <% } else { %>
+    <p>Er zijn nog geen reviews.</p>
+    <% } %>
+</section>
+<a href="/review" class="primary-button">Schrijf zelf een review!</a>
 
 
 # Verbeelden en Conceptualiseren
