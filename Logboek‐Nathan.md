@@ -591,21 +591,9 @@ Deze week stond voor mij eigenlijk vooral in het teken van het volledig programm
 
 Vandaag ben ik aan de slag gegaan met de breadcrumbs voor de vragenlijst. Het is namelijk belangrijk dat de gebruiker een goed overzicht krijgt van hoe ver hij is in de vragenlijst. Bron voor de breadcrumbs: https://www.youtube.com/watch?v=xzaJGUtaWa0.
 
-# 03-17-2026: 
+## Prototype en Uitwerken
 
-# 03-19-2026: 
-
-# 03-23-2026:
-
-# 03-24-2026: 
-
-# 03-26-2026:  
-
-Vandaag heb ik de matching functie van de website werkend gekregen door de code te laten genereren door chatgpt. Mijn idee was het om te kijken naar de logica en de code dan zelf op te bouwen. Na een feedback gesprek met Sonja is de conclusie getrokken dat het een vrij ingewikkelde functie is als ik vast wil houden aan het ontwerp. Het idee is nu om een andere functie uit te werken namelijk de review achter laten functie. 
-
-
-
-
+## Evalueren 
 
 ## User Interface Principes
 
