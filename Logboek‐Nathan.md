@@ -436,14 +436,14 @@ app.get("/review", (req, res) => {
 </head>
 <body class="review">
     <form action="/reviews" method="POST" id="reviewForm">  
-        <h1>schrijf een review</h1>
-        <h2>Jouw naam</h2>
+        <h>schrijf een review</h>
+        <h>Jouw naam</h>
         <textarea required name="voornaam" id="voornaam"></textarea>
-        <h2>titel van review</h2>
+        <h>titel van review</h>
         <textarea required name="name" id="name"></textarea>
-        <h2>Deel je ervaring</h2>
+        <h>Deel je ervaring</h>
         <textarea required name="text" id="text"></textarea>
-        <h2>rating</h2>
+        <h>rating</h>
         <label for="rating">rating (1 t/m 5)</label>
         <input required name="rating" type="number" id="rating" min="1" max="5">
         <div><button class="primary-button" type="submit">Schrijf review</button></div>
@@ -455,7 +455,7 @@ app.get("/review", (req, res) => {
     <% if (reviews.length > 0) { %>
     <% reviews.forEach(review => { %>
     <article>
-        <h2>Geschreven door <strong><%= review.voornaam  %></strong></h2>
+        <h>Geschreven door <strong><%= review.voornaam  %></strong></h>
         <p><%= review.name %></p>
         <p><%= review.text %></p>
         <p>Rating: <%= review.rating %></p>
@@ -482,7 +482,7 @@ app.get("/review", (req, res) => {
     <% if (reviews.length > 0) { %>
     <% reviews.forEach(review => { %>
     <article>
-        <h2>Geschreven door <strong><%= review.voornaam %></strong></h2>
+        <h>Geschreven door <strong><%= review.voornaam %></strong></h>
         <p><%= review.name %></p>
         <p><%= review.text %></p>
         <p>Rating: <%= review.rating %></p>
