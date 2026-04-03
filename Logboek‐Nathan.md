@@ -274,6 +274,12 @@ app.post("/reviews/:id/delete", async (req, res) => {
   res.redirect("/indexingelogd")
 })
 
+een probleem waar ik tijdens het maken van deze functie tegen aan liep was dat er geen ingelogde /index route was. dus als de gebruiker ingelogde werd hij/zij gedirect naar /profile waar de geschreven reviews niet zichtbaar zijn. Ik heb toen een volledig nieuwe route gemaakt genaamd /indexingelod. 
+
+<img width="800" height="auto" alt="indexprobleem" src="https://github.com/user-attachments/assets/5fc3fae0-5062-418a-b4cf-2ab075c8dd00" />
+
+
+
 <strong>Sanitizing input</strong>
 
 Ronald heeft voor gekeken naar de security van onze webpagina en heeft hiervoor een sanitizing functie gebouwd. Hij heeft op donderdag 2 april een security breach test uitgevoerd met een vriend die doet aan ethical hacking. Om ook mijn review formulier goed te beschermen tegen eventuele aanvallen heb ik samen met Ronald mijn code aangepast naar sanitized output. 
