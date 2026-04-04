@@ -108,8 +108,8 @@ We hadden na het mergen en pullen van onze branches een conflict waarbij een dee
 ### Film providers inladen
 Op dit moment ben ik bezig met de back-end code te maken voor de providers die de film beheert. Dit is een veel grotere taak dan ik dacht. Er zitten namelijk providers tussen die niet zo boeiend zijn zoals de provider meJane. Die wil ik eigenlijk wegfilteren uit de lijst. Daarnaast worden providers dubbel getoont als ze zowel als huur al koop de film aanbieden, deze wil ik ook samenvoegen tot 1. Verder wil ik eigenlijk ook dat sommige platforms prioriteit krijgen zoals Netflix, dat de meeste gebruikers hebben. Dit is een flink stuk code dat ik niet zelf kan schrijven dus voor dit schakel ik de hukp van Chatgpt in om het werkend te krijgen zoals ik wil.
 Dankzij ChatGPT had ik een werkende code die precies deed wat ik wou:
-<img width="auto" height="350" alt="1e helft code provider" src="https://github.com/user-attachments/assets/53214fee-c355-4875-888d-055f53a7475a" />
-<img width="auto" height="350" alt="2e helft code provider" src="https://github.com/user-attachments/assets/42cbc11b-2b34-4ced-8298-c19ac30dbfd2" />
+<img width="auto" height="450" alt="1e helft code provider" src="https://github.com/user-attachments/assets/53214fee-c355-4875-888d-055f53a7475a" />
+<img width="auto" height="450" alt="2e helft code provider" src="https://github.com/user-attachments/assets/42cbc11b-2b34-4ced-8298-c19ac30dbfd2" />
 
 Maar ik kwam erachter dat ik eigenlijk helemaal niks snap van deze code begrijp omdat het ontzettend complex is. Ik heb toen toch maar besloten om het simpeler te doen, ookal gaat dat ten koste gaat van wat ik wil. Ik had aan Chatgpt gevraagd wat ik kan doen om de code makkelijker te maken en die heeft mij stap voor stap geholpen met een makkelijkere code op te stellen. Dit is de code die ik uiteindelijk heb gebruikt, deze is een stuk simpeler en begrijp ik beter:
 
