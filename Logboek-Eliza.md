@@ -285,10 +285,12 @@ Om mijn proces en individuele gedeelte te verbeteren heb ik de volgende feedback
 ### Ronald
 **Top:**
 Erg goed ingezet voor het project, je bent constant bezig geweest om te leren en te ondersteunen.
+
 **Tip:**
 Als je wegens omstandigheden niet aanwezig kunt zijn laat dit dan weten aan het team, dan kunnen we ons daarop afstemmen.
+
 ### Kevin
-**Top:  **
+**Top:**
 Veel discipline en doorzettingsvermogen zoals altijd. Heeft altijd een sterke drang om iets beter/mooier te maken dan het was. Ze neemt consistentie heel serieus en weet het ook af te dwingen m.b.t. tot het aanhouden van het ontwerp.
 
 **Tip:**
