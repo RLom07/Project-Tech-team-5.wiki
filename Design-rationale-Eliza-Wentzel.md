@@ -1,5 +1,37 @@
 # Orienteren & Begrijpen
+Aan het begin van het project heb ik meegewerkt aan het opstellen van de gebruikersbelangen. Later heb ik deze ook zelf onderbouwd en opnieuw bekeken of ze nog aansloten bij wat we uiteindelijk hebben gebouwd. Tijdens dit proces merkte ik dat plannen in het begin vaak nog veranderen, en dat het dus belangrijk is om dit later opnieuw te checken en aan te passen.
+
+Daarnaast heb ik onderzoek gedaan naar de technische mogelijkheden van de TMDB API. Ik heb gekeken welke data ik kond gebruiken voor de detailpagina, zoals filminformatie, cast, trailers en providers. Hierdoor kreeg ik een beter beeld van wat er technisch mogelijk is en kon ik gerichter keuzes maken voor de Hifi prototype in wat we wel en niet laten zien. Ik merkte dat dit mij hielp om realistischer te denken en niet te veel te willen in één keer.
+
+Ik heb aan deze competentie gewerkt door mij te verdiepen in zowel de gebruiker als de techniek achter ons project. Ik heb meegewerkt aan het opstellen van de gebruikersbelangen en deze later ook zelf onderbouwd. Daarbij heb ik ook opnieuw gekeken of deze nog aansloten bij wat we uiteindelijk gebouwd hebben. Ik merkte dat plannen in het begin vaak veranderen, en dat het dus belangrijk is om dit tussendoor opnieuw te controleren.
+
+Voor het technische gedeelte ben ik dieper ingegaan op de mogelijkheden van de TMDB API. Ik heb gekeken welke data ik kond gebruiken voor de detailpagina, zoals filminformatie, cast, trailers en providers. Hierdoor kreeg ik een beter beeld van wat er technisch mogelijk is en kon ik gerichter keuzes maken voor de Hifi prototype in wat we wel en niet laten zien. Dit hielp mij om realistischere keuzes te maken en niet te veel functionaliteit tegelijk te willen bouwen.
+
 
 # Verbeelden & Conceptualiseren
+Ik heb aan deze competentie gewerkt door het concept verder uit te werken en concreter te maken. Ik heb de job stories aangepast en aangevuld zodat ze beter aansloten bij de uiteindelijke functionaliteiten van de website. Hierdoor bleven ze relevant tijdens het hele proces.
+
+Samen met Kevin heb ik een moodboard gemaakt om een gezamenlijke stijl te bepalen. Dit hielp ons om sneller keuzes te maken en discussies te voorkomen, omdat we een duidelijke richting hadden. Vervolgens heb ik een sitemap gemaakt waarin ik alle pagina’s en routes heb uitgewerkt. Tijdens dit proces merkte ik hoe belangrijk het is om overzicht te houden, vooral bij een grotere website. Zonder dit raak je al snel kwijt hoe alles met elkaar samenhangt.
+
+Ook heb ik nagedacht over de inhoud van de detailpagina, zoals welke informatie we tonen (bijvoorbeeld providers, cast en filmgegevens). Hierbij heb ik gekeken naar wat belangrijk is voor de gebruiker en wat technisch mogelijk was met de API. Door deze keuzes vooraf te maken, werd het later makkelijker om de pagina uit te werken in code.
+
 # Prototype en Uitwerken
+Ik ben begonnen met het maken van schetsen op papier. Dit hielp mij om snel ideeën te testen zonder meteen vast te zitten aan code. Daarna heb ik een hi-fi prototype gemaakt, waarbij ik al meer rekening hield met hoe het uiteindelijk gebouwd zou worden. Hierdoor leerde ik om ontwerpen niet alleen mooi, maar ook haalbaar te maken.
+
+Tijdens het coderen heb ik de homepagina gebouwd en gekoppeld aan de TMDB API om populaire films te tonen. Daarna heb ik de detailpagina gemaakt, waarbij ik meerdere API-calls gebruikte voor extra informatie zoals cast, trailer en providers. Hier merkte ik dat backend logica soms ingewikkelder is dan verwacht, vooral bij het verwerken van data.
+
+Een goed voorbeeld hiervan was het werken met de providers. Eerst had ik een vrij complexe oplossing, maar deze begreep ik zelf eigenlijk helemaal niet goed. Uiteindelijk heb ik ervoor gekozen om het simpeler te maken. Hierdoor leerde ik dat het beter is om iets te bouwen wat je begrijpt, dan iets ingewikkelds dat je niet kunt uitleggen.
+
+Daarnaast heb ik gewerkt aan functionaliteiten zoals favorieten, watchlist en recent bekeken. Hierbij heb ik gebruik gemaakt van onze MongoDB en een toggle-systeem. Ook heb ik een login-flow gemaakt waarbij de gebruiker na het inloggen terugkomt op dezelfde pagina. Dit liet mij goed zien hoe belangrijk de flow van een gebruiker is en hoe frontend en backend hierin samenwerken.
+
+Tijdens deze fase liep ik ook tegen merge conflicts aan waarbij code verdween. Dit was even schrikken, maar doordat ik mijn werk had gedocumenteerd kon ik het terughalen. Hierdoor heb ik geleerd hoe belangrijk het is om je werk goed bij te houden en bewust met Git te werken.
+
+
 # Evalueren
+Ik heb aan deze competentie gewerkt door het project continu te evalueren en feedback te verwerken. We hebben regelmatig feedback gevraagd aan docenten en zelf getest of alles goed werkte. Hierbij merkten we dat we dingen soms te moeilijk maakten, en dat eenvoud vaak beter werkt. Door dit inzicht zijn we bewuster keuzes gaan maken en hebben we het ontwerp simpeler en duidelijker gehouden.
+
+Ik heb mij daarnaast beziggehouden met performance en accessibility. Door afbeeldingen te verkleinen en om te zetten naar AVIF en de video te optimaliseren, zag ik direct dat de performance flink verbeterde. Dit maakte voor mij duidelijk hoeveel impact kleine technische aanpassingen kunnen hebben. In een volgende keer zou ik hier vanaf het begin rekening mee houden, door afbeeldingen eerst te optimaliseren voordat ik ze in de webiste gebruik. Op die manier voorkom ik dat ik dit allemaal op het einde nog moet aanpassen. 
+
+Ook heb ik de accessibility verbeterd door alt-teksten, aria-attributen en kleine aanpassingen toe te voegen. Hierdoor werd de website niet alleen beter bruikbaar, maar ook technisch netter.
+
+Als ik nog een volgende versie zou maken, zou ik meer testen met echte gebruikers. Dit hebben we namelijk niet echt gedaan voordat we de website gingen bouwen. Tijdens dit project hebben we vooral zelf getest, maar door echte gebruikers te observeren kun je nog beter zien waar mensen vastlopen en wat er verbeterd kan worden.
