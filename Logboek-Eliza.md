@@ -305,6 +305,8 @@ Enorm goed gewerkt en fijn om je in mijn team te hebben! mooi hoe je voor zowel 
 **Tip:**
 Hetzelfde als bij kevin misschien meer updates geven over waar je staat met je huidige werk.
 
+Ik vond de feedback van mijn teamgenoten erg waardevol om te krijgen. Het is fijn om te horen wat goed gaat, maar ook waar ik nog in kan groeien. Vooral het stukje dat ik meer trots mag zijn op wat ik al heb bereikt neem ik mee. Ik merk dat ik vaak nog kijk naar wat er beter kan, terwijl er al veel staat waar ik tevreden over mag zijn. In volgende projecten wil ik hier bewuster bij stilstaan en meer waarderen wat ik al heb gemaakt.
+
 
 
 
