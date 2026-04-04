@@ -33,3 +33,15 @@ Ook heb ik de accessibility verbeterd door alt-teksten, aria-attributen en klein
 Als ik nog een volgende versie zou maken, zou ik meer testen met echte gebruikers. Dit hebben we namelijk niet echt gedaan voordat we de website gingen bouwen. Tijdens dit project hebben we vooral zelf getest, maar door echte gebruikers te observeren kun je nog beter zien waar mensen vastlopen en wat er verbeterd kan worden.
 
 Qua team vond ik dit een hele fijne samenwerking, misschien de beste die ik tot nu toe heb gehad. Daar ben ik heel blij mee. Ik heb van elk teamlid feedback gekregen die ik ook zeker zal onthouden en aan zal werken bij de volgende keer als ik een teamproject heb.
+
+# Samen ontwerpen
+Qua samenwerking vond ik dit een hele fijne groep, misschien wel de beste samenwerking die ik tot nu toe heb gehad. We konden goed overleggen, elkaar helpen en zaten vaak op één lijn. Dat maakte het werken aan het project een stuk fijner.
+
+Ik heb van mijn teamgenoten waardevolle feedback gekregen, waar ik veel aan heb. Ronald gaf aan dat mijn communicatie beter kon wanneer ik er niet was. Dit klopt, al was dit een uitzondering omdat mijn kat was overleden. Normaal communiceer ik dit wel altijd, maar dit moment heb ik dat niet goed gedaan. Hier wil ik in het vervolg weer beter op letten.
+
+Van Kevin kreeg ik terug dat ik veel discipline heb en altijd het beste resultaat wil neerzetten, maar dat ik soms te kritisch ben op wat nog ontbreekt. Dit herken ik en probeer ik al langere tijd aan te werken. Ik wil leren om ook tevreden te zijn met wat al goed gaat.
+
+Nathan gaf aan dat ik veel heb bijgedragen aan zowel front-end als back-end, maar dat ik iets vaker updates kan geven over mijn voortgang. Dit snap ik heel goed omdat dat ook helpt met de samenwerking. Hier zal ik rekening mee hoduen in de toekomst.
+
+Door deze feedback ben ik mij bewuster geworden van mijn rol binnen het team en waar ik mij nog in kan ontwikkelen.
+
