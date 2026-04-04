@@ -50,9 +50,9 @@ We hebben met zijn allen gewerkt aan het vormgeven van de website. Hierbij hebbe
 ## Hi-fi prototype
 Vervolgens heb ik een hi-fi prototype gemaakt van een deel van de homepage en de volledige detailpagina. Hierbij heb ik geleerd om mijn ideeën verder uit te werken naar een realistisch ontwerp en beter na te denken over hoe een gebruiker door de pagina navigeert en informatie leest. Daarnaast moest ik ook in gedachte houden dat dit uiteindelijk ook gecodeerd moet worden, dus het moest niet te ingewikkeld worden om het ons niet te moeilijk te maken.
 
-<img width="auto" height="500" alt="Home screen" src="https://github.com/user-attachments/assets/0bbfc87b-da0a-40ca-8bc3-82a1f2f2c9ff" />
+<img width="auto" height="700" alt="Home screen" src="https://github.com/user-attachments/assets/0bbfc87b-da0a-40ca-8bc3-82a1f2f2c9ff" />
 
-<img width="auto" height="500" alt="Detailpagina" src="https://github.com/user-attachments/assets/d0819990-a0ae-4e13-a761-a22fd6172a29" />
+<img width="auto" height="700" alt="Detailpagina" src="https://github.com/user-attachments/assets/d0819990-a0ae-4e13-a761-a22fd6172a29" />
 
 
 Daarnaast heb ik Nathan geholpen met het maken van de schermen voor de vragenlijst. Door samen te werken en mee te kijken naar zijn werk, heb ik geleerd hoe je ontwerpen beter op elkaar kunt laten aansluiten en hoe belangrijk het is om als team één duidelijke stijl en structuur aan te houden.
