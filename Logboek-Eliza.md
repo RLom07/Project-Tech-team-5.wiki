@@ -5,8 +5,8 @@ Voor deze competentie heb ik meegewerkt aan het opstellen van de gebruikersbelan
 ## technische mogelijkheden
 Daarnaast heb ik gekeken naar wat er technisch mogelijk is met de TMDB API. Via deze link: https://developer.themoviedb.org/reference/intro/getting-started heb ik uitgezocht welke data ik kon gebruiken van de TMDB api voor de detailpagina van de film zoals filminformatie, cast, trailers en waar je een film kunt kijken. Op basis daarvan heb ik keuzes gemaakt voor wat we op deze pagina laten zien. Uiteindelijk heb ik deze mogelijkheden ook toegepast, bijvoorbeeld door de streaming providers te tonen, de trailer in te laden en extra informatie zoals cast en rating weer te geven op de detailpagina.
 
-<img width="auto" height="120" alt="Populair movies" src="https://github.com/user-attachments/assets/d1447192-f315-4edb-9ec6-20399b2b3638" />
-<img width="auto" height="120" alt="Credits movies" src="https://github.com/user-attachments/assets/a3ad1d33-667d-4e1f-894c-72084c1e81c5" />
+<img width="850" height="auto" alt="Populair movies" src="https://github.com/user-attachments/assets/d1447192-f315-4edb-9ec6-20399b2b3638" />
+<img width="850" height="auto" alt="Credits movies" src="https://github.com/user-attachments/assets/a3ad1d33-667d-4e1f-894c-72084c1e81c5" />
 
 
 
@@ -18,11 +18,11 @@ Voor deze competentie heb ik niet zelf de job stories opgesteld, maar wel later 
 
 Daarnaast hebben we meerdere stappen ondernomen om ons concept verder uit te werken. Ik heb samen met Kevin een moodboard gemaakt om een gezamenlijke visuele richting te bepalen. Dit hielp ons om keuzes te maken in stijl en uitstraling.
 
-<img width="500" height="auto" alt="Moodboard" src="https://github.com/user-attachments/assets/6d8eafc4-53f6-4a5d-83f2-41ee5da1b498" />
+<img width="800" height="auto" alt="Moodboard" src="https://github.com/user-attachments/assets/6d8eafc4-53f6-4a5d-83f2-41ee5da1b498" />
 
 Vervolgens heb ik een sitemap gemaakt van de website. Hierin heb ik alle pagina’s en routes in kaart gebracht en gekeken hoe deze met elkaar verbonden zijn. Dit heb ik gedaan om overzicht te houden in het project en te voorkomen dat we belangrijke onderdelen zouden missen. Door dit visueel uit te werken werd de structuur van de website duidelijker.
 
-<img width="500" height="auto" alt="Sitemap" src="https://github.com/user-attachments/assets/afbd6e2b-0125-44f7-8942-2b9f273263b8" />
+<img width="850" height="auto" alt="Sitemap" src="https://github.com/user-attachments/assets/afbd6e2b-0125-44f7-8942-2b9f273263b8" />
 
 
 Ook heb ik meegedacht over hoe bepaalde onderdelen eruit moesten komen te zien, zoals de detailpagina en hoe informatie zoals providers en filmgegevens wordt weergegeven. Hierbij heb ik gekeken naar wat logisch is voor de gebruiker en hoe we dit duidelijk kunnen tonen. 
@@ -33,12 +33,12 @@ Door deze stappen te nemen hebben we het concept concreter gemaakt en gezorgd vo
 # Prototype & uitwerken
 Voor deze competentie heb ik verschillende onderdelen van het ontwerp uitgewerkt. Ik ben begonnen met het maken van schetsen op papier voor de homepage, de vragenlijst en de profielpagina. Dit hielp mij om sneller ideeën te visualiseren en na te denken over de indeling van de pagina’s voordat ik iets digitaal ging maken.
 
-<img width="300" height="auto" alt="lofi" src="https://github.com/user-attachments/assets/0833bd5f-b861-4ebe-a8c6-ca598d044bda" /> 
+<img width="850" height="auto" alt="lofi" src="https://github.com/user-attachments/assets/0833bd5f-b861-4ebe-a8c6-ca598d044bda" /> 
 
 ## stijlblad
 Ik heb het stijlblad gemaakt voor het team. Dit is een goede houvast voor ons allemaal om de juiste stijl aan te houden. Maar vooral belangrijk voor dat we allemaal de juiste spacing, grootte van lettertype, border-radius van knoppen etc. gebruiken. Het is namelijk lastig om als team precies dezelfde stijl aan te houden omdat iedereen zijn eigen manier van werken heeft. Hopelijk is het stijlblad hiervoor een goede ondersteuning zodat we later niet veel hoeven te veranderen.
 
-<img width="300" height="auto" alt="Stijlblad compressed" src="https://github.com/user-attachments/assets/179bd03c-28cd-4520-a79f-e9fbfde47464" />
+<img width="850" height="auto" alt="Stijlblad compressed" src="https://github.com/user-attachments/assets/179bd03c-28cd-4520-a79f-e9fbfde47464" />
 
 
 We hebben met zijn allen gewerkt aan het vormgeven van de website. Hierbij hebben we met zijn alle een beginnetje gemaakt, met hoe we de hero sectie van de home pagina willen opstellen. Toen we eenmaal tevreden waren met de stijl hiervan hebben Kevin en ik de homepagina volledig uitgewerkt. We hebben daarna weer met ons team gekeken of iedereen eens was met de styling en indeling en aanpassingen gemaakt waar nodig.
@@ -72,14 +72,14 @@ In de week van 16 maart heb ik de thuispagina volledig afgemaakt, ik heb ook de 
 De populariteit van de film berekend de API zelf. Ik gebruik hiervoor in de server.js de endpoint "/trending/movie/week", met een return data.results.slice(0,5). Zo pakt die de eerste 5 films die in die week het meest populair zijn.
 
 ### API code in server.js
-<img width="683" height="211" alt="populaire films server.js" src="https://github.com/user-attachments/assets/8f5c2d2f-a207-4e8f-9d77-5b42d366ac66" />
+<img width="850" height="auto" alt="populaire films server.js" src="https://github.com/user-attachments/assets/8f5c2d2f-a207-4e8f-9d77-5b42d366ac66" />
 
 ### styling
-<img width="400" height="auto" alt="populair movies" src="https://github.com/user-attachments/assets/c8e29d43-0221-435c-badd-3a1e7f421f6a" />
+<img width="850" height="auto" alt="populair movies" src="https://github.com/user-attachments/assets/c8e29d43-0221-435c-badd-3a1e7f421f6a" />
 
 ### Trustpilot
 Het trustpilot stukje van de pagina was erg lastig. Dit kwam door alle elementen die in dat stukje staan. 
-<img width="531" height="494" alt="hifi trustpilot" src="https://github.com/user-attachments/assets/1962192c-4a47-42d5-9efe-0df2b4bc7cea" />
+<img width="850" height="auto" alt="hifi trustpilot" src="https://github.com/user-attachments/assets/1962192c-4a47-42d5-9efe-0df2b4bc7cea" />
 
 <img width="auto" height="350" alt="1e helft trustpilot code" src="https://github.com/user-attachments/assets/a4edc31d-0feb-44c2-820a-d1ff6e1f22f2" />
 <img width="auto" height="350" alt="2e helft trustpilot code" src="https://github.com/user-attachments/assets/db371074-10ce-4fd0-8ec7-1179887543a6" />
@@ -97,10 +97,10 @@ Daarnaast laat de detail pagina de rating en populariteit, en de cast zien.
 Verder wil ik nog proberen om de trailer van de film erin te laden zodat de gebruiker een beter idee krijgt van de film en om te laten zien op welke platforms je de film kan bekijken. Voor de platforms moet ik een extra API op te roepen dus hier heb ik een nieuw stukje code voor nodig .
 
 ### API code in server.js
-<img width="783" height="454" alt="detail pagina server.js" src="https://github.com/user-attachments/assets/4e61a522-b8f5-4f18-93d0-34e36b63e234" />
+<img width="850" height="auto" alt="detail pagina server.js" src="https://github.com/user-attachments/assets/4e61a522-b8f5-4f18-93d0-34e36b63e234" />
 
 ### Styling
-<img width="783" height="auto" alt="movie info styling" src="https://github.com/user-attachments/assets/1d2a5f25-714f-464a-8889-508ae64785f5" />
+<img width="850" height="auto" alt="movie info styling" src="https://github.com/user-attachments/assets/1d2a5f25-714f-464a-8889-508ae64785f5" />
 
 ### Klein conflict
 We hadden na het mergen en pullen van onze branches een conflict waarbij een deel van onze groep niet meer de pagina op de browser kon openen. We wisten niet zo goed wat het probleem was. We dachten een probleem met het ophalen van de CSS. Ronald is gelijk in actie gekomen om het probleem op te zoeken, ondertussen konden we niet aan de slag totdat het opgelost was. Uiteindelijk bleek het een heel klein simpel foutje te zijn in de CSS, namelijk een open bracket. Makkelijk opgelost!
@@ -108,16 +108,16 @@ We hadden na het mergen en pullen van onze branches een conflict waarbij een dee
 ### Film providers inladen
 Op dit moment ben ik bezig met de back-end code te maken voor de providers die de film beheert. Dit is een veel grotere taak dan ik dacht. Er zitten namelijk providers tussen die niet zo boeiend zijn zoals de provider meJane. Die wil ik eigenlijk wegfilteren uit de lijst. Daarnaast worden providers dubbel getoont als ze zowel als huur al koop de film aanbieden, deze wil ik ook samenvoegen tot 1. Verder wil ik eigenlijk ook dat sommige platforms prioriteit krijgen zoals Netflix, dat de meeste gebruikers hebben. Dit is een flink stuk code dat ik niet zelf kan schrijven dus voor dit schakel ik de hukp van Chatgpt in om het werkend te krijgen zoals ik wil.
 Dankzij ChatGPT had ik een werkende code die precies deed wat ik wou:
-<img width="auto" height="350" alt="Screenshot 2026-03-26 at 11 08 21" src="https://github.com/user-attachments/assets/53214fee-c355-4875-888d-055f53a7475a" />
-<img width="auto" height="350" alt="Screenshot 2026-03-26 at 11 09 11" src="https://github.com/user-attachments/assets/42cbc11b-2b34-4ced-8298-c19ac30dbfd2" />
+<img width="auto" height="350" alt="1e helft code provider" src="https://github.com/user-attachments/assets/53214fee-c355-4875-888d-055f53a7475a" />
+<img width="auto" height="350" alt="2e helft code provider" src="https://github.com/user-attachments/assets/42cbc11b-2b34-4ced-8298-c19ac30dbfd2" />
 
 Maar ik kwam erachter dat ik eigenlijk helemaal niks snap van deze code begrijp omdat het ontzettend complex is. Ik heb toen toch maar besloten om het simpeler te doen, ookal gaat dat ten koste gaat van wat ik wil. Ik had aan Chatgpt gevraagd wat ik kan doen om de code makkelijker te maken en die heeft mij stap voor stap geholpen met een makkelijkere code op te stellen. Dit is de code die ik uiteindelijk heb gebruikt, deze is een stuk simpeler en begrijp ik beter:
 
-<img width="auto" height="350" alt="Screenshot 2026-03-26 at 11 12 44" src="https://github.com/user-attachments/assets/866663e7-a888-48b2-a0ea-5dcc067bda2b" />
+<img width="800" height="auto" alt="simpelere code provider" src="https://github.com/user-attachments/assets/866663e7-a888-48b2-a0ea-5dcc067bda2b" />
 
 In plaats van providers te combineren en uitgebreid te filteren, haal ik nu simpelweg alle providers op, geef ik prioriteit aan een aantal belangrijke streamingdiensten en toon ik de eerste drie resultaten.
  
-<img width="596" height="238" alt="provider styling" src="https://github.com/user-attachments/assets/75891600-bdd6-444c-a5b7-72be64e60f24" />
+<img width="850" height="auto" alt="provider styling" src="https://github.com/user-attachments/assets/75891600-bdd6-444c-a5b7-72be64e60f24" />
 
 
 ### Grote merge conflict
@@ -136,19 +136,19 @@ Ik had een paar eisen opgesteld voordat ik hier aan begon, een soort checklist:
 
 Om dit te realiseren ben ik begonnen met het maken van POST-routes voor zowel de watchlist als favorieten, waarmee de film-ID wordt opgeslagen in MongoDB. Daarna heb ik een controle toegevoegd in de detailpagina om te bepalen of een film al in de watchlist of favorieten staat, zodat de juiste knopstatus word weergegeven. Vervolgens heb ik dit gekoppeld aan de frontend met EJS, waarbij de knoptekst en styling dynamisch veranderen op basis van deze data.
 
-<img width="auto" height="200" alt="server.js check" src="https://github.com/user-attachments/assets/d00aa08a-35cf-4624-88f5-056f1e764645" /> 
-<img width="auto" height="200" alt="html check" src="https://github.com/user-attachments/assets/9867a829-a430-4774-9de0-349a07391ea3" />
+<img width="850" height="auto" alt="server.js check" src="https://github.com/user-attachments/assets/d00aa08a-35cf-4624-88f5-056f1e764645" /> 
+<img width="850" height="auto" alt="html check" src="https://github.com/user-attachments/assets/9867a829-a430-4774-9de0-349a07391ea3" />
 
 
 Daarna heb ik de login-check toegevoegd, zodat gebruikers die niet ingelogd zijn eerst worden doorgestuurd naar het inlogscherm, en daarna weer terugkomen op dezelfde detailpagina. 
 
-<img width="350" height="auto" alt="server login-check" src="https://github.com/user-attachments/assets/e3489ab9-d804-4887-959f-40e487d387d2" />
+<img width="850" height="auto" alt="server login-check" src="https://github.com/user-attachments/assets/e3489ab9-d804-4887-959f-40e487d387d2" />
 
 ChatGPT gaf aan dat het het beste was om een toggle-systeem te gebruiken om het opslaan en verwijderen te combineren, zodat dezelfde knop zowel kan toevoegen als verwijderen uit de lijst. Ik had eerst alleen een post hiervoor. 
 
 Volledige stukje code:
 
-<img width="400" height="auto" alt="post-route watchlist" src="https://github.com/user-attachments/assets/9c95597d-6ff2-4348-905b-77c91ee42ce4" />
+<img width="850" height="auto" alt="post-route watchlist" src="https://github.com/user-attachments/assets/9c95597d-6ff2-4348-905b-77c91ee42ce4" />
 
 
 ## Kleine bijdrages
@@ -166,9 +166,9 @@ Onze website heeft een performance score van 76, dit is nog wel oke maar kan zek
 <img width="350" height="auto" alt="performance" src="https://github.com/user-attachments/assets/bce7877e-7db2-45c0-9472-3dec038e6fd3" /> <br>
 <img width="350" height="auto" alt="Screenshot 2026-03-30 at 10 06 07" src="https://github.com/user-attachments/assets/d760f8b7-ef8c-4f13-b3cb-f23e99f69c2d" /> 
 
-<img width="350" height="auto" alt="insight" src="https://github.com/user-attachments/assets/b6ef752c-8a91-4a4a-86a5-352488a06b36" />
+<img width="850" height="auto" alt="insight" src="https://github.com/user-attachments/assets/b6ef752c-8a91-4a4a-86a5-352488a06b36" />
 
-<img width="350" height="auto" alt="diagnostic" src="https://github.com/user-attachments/assets/c5ec9cf2-9e40-47d1-b17d-a5d2d0540221" />
+<img width="850" height="auto" alt="diagnostic" src="https://github.com/user-attachments/assets/c5ec9cf2-9e40-47d1-b17d-a5d2d0540221" />
 
 Het eerste wat ik ga doen is onze eigen foto's zoals de social media foto's, logo etc. In de juiste formaat omzetten. Veel zijn groter dan ze eigenlijk hoeven te zijn.
 Daarna zal ik al onze eigen img omzetten naar een AVIF, dit werd ook aangeraden door Lighthouse om de performance te verbeteren.
@@ -178,7 +178,7 @@ Als laatst zal ik de taak op me nemen om de CSS op het eind na te checken en te 
 ### Improve image delivery
 Om de download tijd van de ingeladen img te verminderen zet ik ze dus over naar een AVIF. Hiervoor zal ik de website Convertio gebruiken. 
 
-<img width="350" height="auto" alt="Convertio" src="https://github.com/user-attachments/assets/4bd2075f-ef6b-4df3-9209-3e0f009be7b4" />
+<img width="850" height="auto" alt="Convertio" src="https://github.com/user-attachments/assets/4bd2075f-ef6b-4df3-9209-3e0f009be7b4" />
 
 Ik kwam erachter dat we best veel png's hebben met transparante achtergrond, dit werkt niet voor AVIF, dus deze vallen af. Hierdoor had ik eigenlijk nog maar iets van 4 img die ik kon converten. Tijdens dit proces kwam ik erachter dat de grote boosdoener vooral de achtergrond png is die word ingeladen op de website. Zodra ik deze had veranderd naar AVIF ging de performance score van 76 naar 90. dit is een heel groot verschil.
 
@@ -187,16 +187,16 @@ Als volgende zal ik de img's die groter zijn dan ze hoeven te zijn kleiner maken
 
 De icoontjes voor social media waren eerst 512px, terwijl ze op de website maar als 28px worden ingeladen. Ik heb ze in Photoshop zoveel mogelijk verkleind, maar niet teveel want anders werd het te pixelig. Daarna heb ik er een AVIF van gemaakt.
 
-<img width="350" height="auto" alt="foto compressie" src="https://github.com/user-attachments/assets/d030646d-e6b4-4ea8-9357-c6ae7b093a0c" />
+<img width="850" height="auto" alt="foto compressie" src="https://github.com/user-attachments/assets/d030646d-e6b4-4ea8-9357-c6ae7b093a0c" />
 
 Dit heb ik ook gedaan met de ingeladen API img's voor de films. In de img src heb ik dit aangepast door de width, die eerst op w750 stond, te veranderen naar w300.
 
-<img width="350" height="auto" alt="Screenshot 2026-03-30 at 13 00 24" src="https://github.com/user-attachments/assets/8521d4df-d7e9-4d68-b66c-d41122530727" />
+<img width="850" height="auto" alt="Screenshot 2026-03-30 at 13 00 24" src="https://github.com/user-attachments/assets/8521d4df-d7e9-4d68-b66c-d41122530727" />
 
 
 Ik zal de achtergrond video bij de hero op de index ook compressen. Op dit moment is die 30,4 MB, dit kan kleiner. Ik zal eerst de video resolutie en framrate verlagen en dan omzetten naar een webM. Ik heb dit gedaan met een extensie genaamd Handbrake. Ik heb hier de framrate verlaagd vna 64FPS naar 30FPS en nog een paar andere dingen. Hierdoor heb ik de video kunnen verkleinen naar 3,1 MB, zonder de kwaliteit veel slechter te maken.
 
-<img width="350" height="auto" alt="Handbrake" src="https://github.com/user-attachments/assets/baf1a3f4-d86e-4ea7-a762-81ecd0132029" />
+<img width="850" height="auto" alt="Handbrake" src="https://github.com/user-attachments/assets/baf1a3f4-d86e-4ea7-a762-81ecd0132029" />
 
 Al deze stappen zorgde er al voor dat we van een performance van 76 uiteindelijk zijn beland op een performance van 100!
 <img width="399" height="611" alt="performance 100" src="https://github.com/user-attachments/assets/9b536725-e5a4-4f96-9b37-6590f51cb618" />
@@ -204,10 +204,10 @@ Al deze stappen zorgde er al voor dat we van een performance van 76 uiteindelijk
 ## Accessibility
 Ik heb ook nog een beetje naar de accesibility van de hele website gekeken en de score een beetje proberen te verbeteren. We hadden eerst een score van rond de 85 
 
-<img width="350" height="auto" alt="Accessibility score 85" src="https://github.com/user-attachments/assets/35c37829-601c-4f1b-b60a-d9dfe735febf" />
+<img width="850" height="auto" alt="Accessibility score 85" src="https://github.com/user-attachments/assets/35c37829-601c-4f1b-b60a-d9dfe735febf" />
 
 Ik heb bij elke img gecontroleerd of er een goede alt tag opstaat en bij img's die niet nuttig waren een aria-hidden="true" toegevoegd. Verder heb ik bij sommige buttons een aria-label toegevoegd en een aira-pressed. Als laatst heb ik nog wat dingetjes aangepast waarvan lighthouse zei dat het beter kon. Ik heb de score omhoog kunnen brengen naar een 98!
-<img width="400" height="240" alt="Accessibility score 98" src="https://github.com/user-attachments/assets/9e23ac2e-344a-448b-bed9-a5f48b579a2e" />
+<img width="850" height="auto" alt="Accessibility score 98" src="https://github.com/user-attachments/assets/9e23ac2e-344a-448b-bed9-a5f48b579a2e" />
 
 ## Laatste debugging
 We hebben onze laatste push gedaan naar de main branch. Daarna hebben we nog een laatste check gedaan of alles goed gemerched was. Helaas kwam ik hier toch nog een paar foutjes tegen die er eerst niet waren.
@@ -218,11 +218,11 @@ Op de detailpagina werden de afbeeldingen in de footer niet geladen, terwijl dit
 
 Ik heb dit opgelost door absolute paden te gebruiken (/images/...). Hierdoor werken de afbeeldingen nu op elke pagina goed.
 
-<img width="600" height="auto" alt="detailpagina footer" src="https://github.com/user-attachments/assets/4cd64d4a-9f1b-4a2e-97b4-594a5243cf8e" />
+<img width="850" height="auto" alt="detailpagina footer" src="https://github.com/user-attachments/assets/4cd64d4a-9f1b-4a2e-97b4-594a5243cf8e" />
 
 Dit was volgensmij eerst niet zo. Ik heb gekeken naar mijn code en kwam erachter dat in de hmtl van de footer een foutje stond in de src van de img. 
 
-<img width="400" height="auto" alt="footer-img-fout" src="https://github.com/user-attachments/assets/edbb3be9-3785-47b4-b760-de8ec756c137" />
+<img width="850" height="auto" alt="footer-img-fout" src="https://github.com/user-attachments/assets/edbb3be9-3785-47b4-b760-de8ec756c137" />
 
 Er werden relatieve paden gebruikte (../images/...) en omdat de detailpagina een andere route heeft (/movie/:id), klopte dit pad niet meer.
 
@@ -231,13 +231,13 @@ Ik heb dit opgelost door absolute paden te gebruiken (/images/...). Hierdoor wer
 ### Header op detailpagina
 Ik kwam erachter dat ik nog iets kleins vergeten was bij de detailpagina header. Op de detailpagina werd de verkeerde header getoond. Ook als je niet ingelogd was, zag je knoppen die alleen voor ingelogde gebruikers bedoeld zijn.
 
-<img width="450" height="auto" alt="oude html code" src="https://github.com/user-attachments/assets/bf0026c1-cbf0-4c56-bba3-f837d3fd4c6b" />
-<img width="450" height="auto" alt="header-fout" src="https://github.com/user-attachments/assets/b175d3ed-b29e-476a-a4fc-8c06cc75db30" />
+<img width="850" height="auto" alt="oude html code" src="https://github.com/user-attachments/assets/bf0026c1-cbf0-4c56-bba3-f837d3fd4c6b" />
+<img width="850" height="auto" alt="header-fout" src="https://github.com/user-attachments/assets/b175d3ed-b29e-476a-a4fc-8c06cc75db30" />
 
 
 Dit heb ik opgelost door een check te doen of er een gebruiker is ingelogd. Op basis daarvan laad ik de juiste header in.
 
-<img width="450" height="auto" alt="header fix" src="https://github.com/user-attachments/assets/2b7ace1c-fe23-4ade-80e6-c2959c7a59c5" />
+<img width="850" height="auto" alt="header fix" src="https://github.com/user-attachments/assets/2b7ace1c-fe23-4ade-80e6-c2959c7a59c5" />
 
 
 
@@ -246,11 +246,11 @@ Nu ziet een ingelogde gebruiker de juiste header en een niet-ingelogde gebruiker
 Probleem redirect na inloggen detailpagina
 Ik had een redirect gemaakt waardoor je na het inloggen weer terugkomt op de detailpagina van de film waar je vandaan kwam. Tijdens het mergen is deze code al twee keer per ongeluk verwijderd, waardoor dit steeds niet meer werkte.
 
-<img width="450" height="auto" alt="code weggehaald" src="https://github.com/user-attachments/assets/501040f5-7ec1-499f-aaa6-7667b4ba8992" />
+<img width="850" height="auto" alt="code weggehaald" src="https://github.com/user-attachments/assets/501040f5-7ec1-499f-aaa6-7667b4ba8992" />
 
 Ik heb de code opnieuw toegevoegd, waardoor de gebruiker nu weer correct wordt teruggestuurd naar dezelfde pagina.
 
-<img width="450" height="auto" alt="Screenshot 2026-04-02 at 12 01 18" src="https://github.com/user-attachments/assets/ed12f48f-1941-4f04-b8cc-c69c93a57158" />
+<img width="850" height="auto" alt="Screenshot 2026-04-02 at 12 01 18" src="https://github.com/user-attachments/assets/ed12f48f-1941-4f04-b8cc-c69c93a57158" />
 
 ### background-dots niet meer gecentreerd
 Een klein styling puntje waar ik al hele tijd problemen mee heb. Ik heb achter dit info section "background-dots" staan om de puntejs te highlighten, deze worden ingeladen door een img in de html. Doordat Nathan de reviews heeft aangepast op de index, verplaatsen deze af en toe. Dat is geen probleem, maar moet wel weer gefixt worden. Ik heb dit al meerdere keren moeten doen. Ik heb deze nu ook weer aangepast en hopelijk blijft het nu gewoon goed staan.
