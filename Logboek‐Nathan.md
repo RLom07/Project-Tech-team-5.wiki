@@ -45,6 +45,16 @@ Tijdens de week van 9 maart heeft Kevin een API gevonden die passend is voor ons
 # feedback 19 maart
 Ik heb vandaag met Sonja gesproken over mijn functie binnen ons team. Ook heb ik laten zien waar ik op dit moment mee bezig ben. IK heb nu de volledige frontend van de pagina's af en ga vandaag beginnen aan de back-end. Sonja gaf als tip om gebruik te maken van de local storage met gebruik van frontend javascript om vervolgens de opgespaarde data te posten. 
 
+## Prototype en Uitwerken
+
+Tijdens het project heb ik mij vooral beziggehouden met het uitwerken en verbeteren van de matching functie en de review functie. Bij de matching functie is dat vooral frontend code geweest aangezien de backend code daarvan gegenereerd is. De progressie-bar van de vragenlijst heb ik gemaakt met frontend javascript. Voor de rest is de styling en simpele navigatie logica ook door mij uitgewerkt. 
+
+Bij de review functie is het zowel frontend al backend code wat ik geprogrammeerd heb. In het begin werkte deze functie nog met een simpele array, maar later heb ik deze gekoppeld aan de database zodat reviews echt opgeslagen en verwijderd konden worden via MongoDB. Daarna heb ik de deletefunctie verder uitgebreid door deze gebruiker-gebonden te maken, zodat gebruikers alleen hun eigen reviews konden verwijderen. Hiervoor heb ik gebruikgemaakt van de bestaande sessions in het project en de userId van de ingelogde gebruiker vergeleken met de userId van de review. Ook heb ik gewerkt aan het verbeteren van de veiligheid en kwaliteit van deze feature, bijvoorbeeld door input te sanitizen zodat gebruikers geen ongewenste code konden invoeren. Daarnaast heb ik ook meegewerkt aan onderdelen rondom profielbeheer en het verbeteren van bestaande pagina’s. Tijdens dit proces heb ik veel uitgezocht, getest en stap voor stap mijn logica verbeterd. Soms had ik daar hulp bij nodig van teamgenoten, docenten of online voorbeelden, maar juist daardoor begon ik steeds beter te begrijpen hoe alles samenwerkte en kon ik mijn eigen oplossingen bouwen.
+
+## Evalueren
+
+Tijdens dit project heb ik geleerd om stap voor stap een feature verder uit te bouwen en te verbeteren. Bij de reviewfunctie begon ik eerst met een eenvoudige versie in een array, waarna ik deze later heb gekoppeld aan de database en uiteindelijk gebruiker-gebonden heb gemaakt. Daardoor ben ik beter gaan begrijpen hoe frontend, backend, database en sessions met elkaar samenwerken. Ik merkte ook dat ik steeds beter werd in het logisch nadenken over beveiliging, bijvoorbeeld door te controleren of een gebruiker alleen zijn of haar eigen review mocht verwijderen. Daarnaast heb ik geleerd hoe belangrijk het is om input te valideren en te sanitizen. Wat ik nog lastig vond, was om in het begin zelf de juiste logica te bedenken, vooral bij backendcode en databasehandelingen. Door veel te testen, fouten op te lossen en hulp te vragen wanneer dat nodig was, kreeg ik daar steeds meer vertrouwen in. 
+
 
 # Technische analyse en proces (Matching functie)
 
@@ -591,9 +601,7 @@ Deze week stond voor mij eigenlijk vooral in het teken van het volledig programm
 
 Vandaag ben ik aan de slag gegaan met de breadcrumbs voor de vragenlijst. Het is namelijk belangrijk dat de gebruiker een goed overzicht krijgt van hoe ver hij is in de vragenlijst. Bron voor de breadcrumbs: https://www.youtube.com/watch?v=xzaJGUtaWa0.
 
-## Prototype en Uitwerken
-
-## Evalueren 
+ 
 
 ## User Interface Principes
 
