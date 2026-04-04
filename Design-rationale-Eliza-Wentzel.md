@@ -18,17 +18,19 @@ Tijdens het coderen heb ik de homepagina gebouwd en gekoppeld aan de TMDB API om
 
 Daarnaast heb ik gewerkt aan functionaliteiten zoals favorieten, watchlist en recent bekeken. Hierbij heb ik gebruik gemaakt van onze MongoDB en een toggle-systeem. Ook heb ik een login-flow gemaakt waarbij de gebruiker na het inloggen terugkomt op dezelfde pagina. Dit liet mij goed zien hoe belangrijk de flow van een gebruiker is en hoe frontend en backend hierin samenwerken.
 
+Ik heb mij daarnaast beziggehouden met performance en accessibility. Door afbeeldingen te verkleinen en om te zetten naar AVIF en de video te optimaliseren, zag ik direct dat de performance flink verbeterde. Dit maakte voor mij duidelijk hoeveel impact kleine technische aanpassingen kunnen hebben. In een volgende keer zou ik hier vanaf het begin rekening mee houden, door afbeeldingen eerst te optimaliseren voordat ik ze in de webiste gebruik. Op die manier voorkom ik dat ik dit allemaal op het einde nog moet aanpassen. 
+
+Ook heb ik de accessibility verbeterd door alt-teksten, aria-attributen en kleine aanpassingen toe te voegen. Hierdoor werd de website niet alleen beter bruikbaar, maar ook technisch netter.
+
 Tijdens deze fase liep ik ook tegen merge conflicts aan waarbij code verdween. Dit was even schrikken, maar doordat ik mijn werk had gedocumenteerd kon ik het terughalen. Hierdoor heb ik geleerd hoe belangrijk het is om je werk goed bij te houden en bewust met Git te werken.
 
 
 # Evalueren
 Ik heb aan deze competentie gewerkt door het project continu te evalueren en feedback te verwerken. We hebben regelmatig feedback gevraagd aan docenten en zelf getest of alles goed werkte. Hierbij merkten we dat we dingen soms te moeilijk maakten, en dat eenvoud vaak beter werkt. Door dit inzicht zijn we bewuster keuzes gaan maken en hebben we het ontwerp simpeler en duidelijker gehouden.
 
-Ik heb mij daarnaast beziggehouden met performance en accessibility. Door afbeeldingen te verkleinen en om te zetten naar AVIF en de video te optimaliseren, zag ik direct dat de performance flink verbeterde. Dit maakte voor mij duidelijk hoeveel impact kleine technische aanpassingen kunnen hebben. In een volgende keer zou ik hier vanaf het begin rekening mee houden, door afbeeldingen eerst te optimaliseren voordat ik ze in de webiste gebruik. Op die manier voorkom ik dat ik dit allemaal op het einde nog moet aanpassen. 
-
-Ook heb ik de accessibility verbeterd door alt-teksten, aria-attributen en kleine aanpassingen toe te voegen. Hierdoor werd de website niet alleen beter bruikbaar, maar ook technisch netter.
-
 Als ik nog een volgende versie zou maken, zou ik meer testen met echte gebruikers. Dit hebben we namelijk niet echt gedaan voordat we de website gingen bouwen. Tijdens dit project hebben we vooral zelf getest, maar door echte gebruikers te observeren kun je nog beter zien waar mensen vastlopen en wat er verbeterd kan worden.
+
+Daarnaast heb ik tijdens dit vak ook veel geleerd over mezelf. In het begin zag ik best op tegen het vak, vooral tijdens de eerste weken met losse JavaScript opdrachten. Dit vond ik lastig en daardoor begon ik te twijfelen of dit wel de juiste richting voor mij was. Toen we eenmaal aan het project gingen werken in groepjes, veranderde dat eigenlijk snel. Ik vond het veel leuker om aan een echte website te werken en zag beter waar alles voor gebruikt werd. Vooral de front-end kant vind ik leuk om te doen, zoals het maken en stylen van pagina’s. Tegelijk heb ik ook stappen gezet in de back-end. Ik snap het nog niet helemaal, maar ik merk wel dat ik beter begin te begrijpen hoe het werkt.
 
 
 # Samen ontwerpen
