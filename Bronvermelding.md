@@ -1,8 +1,6 @@
 Dit is een lijst van alle gebruikte bronnen
 
 ## Eliza
-### API ophalen
-https://developer.themoviedb.org/reference/intro/getting-started
 
 ### Back-end index pagina
 * **Populaire films uit API ophalen**, <br> bron - Chatgpt, prompt: "Kan je mij stap voor stap in detail uitleggen hoe ik de populaire films ophaal van de API, ik ben hier helemaal nieuw in namelijk, dus heb geen idee hoe ik dit moet doen."
@@ -16,3 +14,4 @@ https://developer.themoviedb.org/reference/intro/getting-started
 
 ### algemeen
 * **Debuggen van errors zoals undefined, session issues en routing problemen**, <br> bron - Chatgpt, prompt: "browser geeft een error: Cannot read properties of undefined (reading 'userId'), hoe los ik dit op?"
+* **API's ophalen**, bron - https://developer.themoviedb.org/reference/intro/getting-started
