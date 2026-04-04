@@ -11,7 +11,7 @@ Samen met Kevin heb ik een moodboard gemaakt om een duidelijke visuele richting 
 
 Ook heb ik nagedacht over de inhoud van de detailpagina, zoals welke informatie we tonen (bijvoorbeeld providers, cast en filmgegevens). Hierbij heb ik gekeken naar wat belangrijk is voor de gebruiker en wat technisch mogelijk was met de API. Door deze keuzes vooraf te maken, werd het later makkelijker om de pagina uit te werken in code.
 
-# Prototype en Uitwerken
+# Prototype & Uitwerken
 Ik ben begonnen met het maken van schetsen op papier. Dit hielp mij om snel ideeën te testen zonder meteen vast te zitten aan code. Daarna heb ik een hi-fi prototype gemaakt, waarbij ik al meer rekening hield met hoe het uiteindelijk gebouwd zou worden. Hierdoor leerde ik om ontwerpen niet alleen mooi, maar ook haalbaar te maken.
 
 Tijdens het coderen heb ik de homepagina gebouwd en gekoppeld aan de TMDB API om populaire films te tonen. Daarna heb ik de detailpagina gemaakt, waarbij ik meerdere API-calls gebruikte voor extra informatie zoals cast, trailer en providers. Hier merkte ik dat backend logica soms ingewikkelder is dan verwacht, vooral bij het verwerken van data.Een goed voorbeeld hiervan was het werken met de providers. Eerst had ik een vrij complexe oplossing, maar deze begreep ik zelf eigenlijk helemaal niet goed. Uiteindelijk heb ik ervoor gekozen om het simpeler te maken. Hierdoor leerde ik dat het beter is om iets te bouwen wat je begrijpt, dan iets ingewikkelds dat je niet kunt uitleggen.
