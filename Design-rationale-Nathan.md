@@ -1,5 +1,9 @@
 # Oriënteren en begrijpen
 
+Is de eerste en fundamentele competentie binnen de CMD-opleiding. Het houdt in dat de ontwerper de context van een ontwerpvraagstuk grondig onderzoekt, de behoeften van de gebruiker begrijpt en de belangen van belanghebbenden (stakeholders) in kaart brengt voordat er oplossingen worden bedacht. Dit hebben wij gedaan door middel van brainstorming, onderzoek naar de gebruikersbelangen en doelgroep en Job stories & Requirements uit te werken.
+
+Ook verder in het project ben ik bezig geweest met de competentie Oriënteren en begrijpen. Zo heb ik doorgaans verschillende technische analyse uitgevoerd die mij hebben geholpen in het beter begrijpen van de logica die ik nodig had voor de functie.
+
 # Verbeelden en conceptualiseren
 
 # Prototype en Uitwerken
