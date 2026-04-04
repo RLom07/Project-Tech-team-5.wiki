@@ -281,6 +281,8 @@ Om mijn proces en individuele gedeelte te verbeteren heb ik de volgende feedback
 * Job Stories voor eigen pagina’s aanvullen
 * Performance op me nemen voor competentie vakkundig en onderzoekend ontwerpen
 
+Deze feedback heb ik zo goed mogelijk verwerkt in mijn eigen wiki en in de gezamenlijke wiki. Hierdoor is mijn documentatie duidelijker geworden en sluit deze beter aan op wat we uiteindelijk hebben gemaakt. 
+
 ## Peer feedback
 ### Ronald
 **Top:**
