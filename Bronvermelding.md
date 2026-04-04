@@ -15,4 +15,4 @@ https://developer.themoviedb.org/reference/intro/getting-started
 * **Logo klikbaar maken en naar juiste pagina doorsturen**, <br> bron - Chatgpt, prompt: "hoe maak ik ons logo in de hoek klikbaar om je terug naar home te brengen? We hebben een ingelogde en niet igelogde index."
 
 ### algemeen
-**Debuggen van errors zoals undefined, session issues en routing problemen**, <br> bron - Chatgpt, prompt: "browser geeft een error: Cannot read properties of undefined (reading 'userId'), hoe los ik dit op?"
+* **Debuggen van errors zoals undefined, session issues en routing problemen**, <br> bron - Chatgpt, prompt: "browser geeft een error: Cannot read properties of undefined (reading 'userId'), hoe los ik dit op?"
