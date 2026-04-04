@@ -24,3 +24,4 @@ Daarna ben ik verder gegaan met profiel aanpassen en verwijderen. Vooral het ond
 Ik ben in deze competentie vooral gegroeid doordat ik veel beter ben geworden in het technisch uitwerken van een concept naar een echt werkend prototype. Ik heb niet alleen front-end gebouwd, maar vooral backend logica opgezet, database handelingen uitgevoerd en beveiliging toegepast in mijn code. Daarnaast heb ik geleerd om bij problemen langer door te zetten, gerichter onderzoek te doen en stap voor stap tot een oplossing te komen. Vooral bij de profiel functionaliteiten en security ben ik technisch enorm gegroeid ben tijdens dit project.
 
 # Evalueren
+Voor mij was dit project een zeer leerzaam avontuur, Tech was mijn eerste keuze omdat ik graag meer wilde leren over Node.JS. Dit omdat wanneer ik afstudeer ik Javascript, Node.js en React goed wil kunnen. 
