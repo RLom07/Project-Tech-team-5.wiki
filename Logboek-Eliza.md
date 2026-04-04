@@ -283,26 +283,24 @@ Om mijn proces en individuele gedeelte te verbeteren heb ik de volgende feedback
 
 ## Peer feedback
 ### Ronald
-[!IMPORTANT]
-[!TIP]
-
+**Top:**
+Erg goed ingezet voor het project, je bent constant bezig geweest om te leren en te ondersteunen.
+**Tip:**
+Als je wegens omstandigheden niet aanwezig kunt zijn laat dit dan weten aan het team, dan kunnen we ons daarop afstemmen.
 ### Kevin
-> [!IMPORTANT] 
+**Top:  **
 > Veel discipline en doorzettingsvermogen zoals altijd. Heeft altijd een sterke drang om iets beter/mooier te maken dan het was. Ze neemt consistentie heel serieus en weet het ook af te dwingen m.b.t. tot het aanhouden van het ontwerp.
 
-> [!TIP] 
+**Tip:**
 > Verwachtingen over de oplevering iets temperen. Ze moet meer trots zijn op hoe ver ze is gekomen, en minder focussen op wat er nog ontbreekt.
 
 ### Nathan
-> [!IMPORTANT] 
-
+**Top:**
 > Enorm goed gewerkt en fijn om je in mijn team te hebben! mooi hoe je voor zowel de front-end als back-end veel betekend hebt voor ons prototype.
 
-> [!TIP] 
+**Tip: **
 > Hetzelfde als bij kevin misschien meer updates geven over waar je staat met je huidige werk.
 
-
-> [!TIP]
 
 
 
