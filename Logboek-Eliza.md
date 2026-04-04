@@ -289,17 +289,17 @@ Erg goed ingezet voor het project, je bent constant bezig geweest om te leren en
 Als je wegens omstandigheden niet aanwezig kunt zijn laat dit dan weten aan het team, dan kunnen we ons daarop afstemmen.
 ### Kevin
 **Top:  **
-> Veel discipline en doorzettingsvermogen zoals altijd. Heeft altijd een sterke drang om iets beter/mooier te maken dan het was. Ze neemt consistentie heel serieus en weet het ook af te dwingen m.b.t. tot het aanhouden van het ontwerp.
+Veel discipline en doorzettingsvermogen zoals altijd. Heeft altijd een sterke drang om iets beter/mooier te maken dan het was. Ze neemt consistentie heel serieus en weet het ook af te dwingen m.b.t. tot het aanhouden van het ontwerp.
 
 **Tip:**
-> Verwachtingen over de oplevering iets temperen. Ze moet meer trots zijn op hoe ver ze is gekomen, en minder focussen op wat er nog ontbreekt.
+Verwachtingen over de oplevering iets temperen. Ze moet meer trots zijn op hoe ver ze is gekomen, en minder focussen op wat er nog ontbreekt.
 
 ### Nathan
 **Top:**
-> Enorm goed gewerkt en fijn om je in mijn team te hebben! mooi hoe je voor zowel de front-end als back-end veel betekend hebt voor ons prototype.
+Enorm goed gewerkt en fijn om je in mijn team te hebben! mooi hoe je voor zowel de front-end als back-end veel betekend hebt voor ons prototype.
 
-**Tip: **
-> Hetzelfde als bij kevin misschien meer updates geven over waar je staat met je huidige werk.
+**Tip:**
+Hetzelfde als bij kevin misschien meer updates geven over waar je staat met je huidige werk.
 
 
 
