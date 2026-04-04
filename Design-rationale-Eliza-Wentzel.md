@@ -1,1 +1,5 @@
-# Orienteren & begrijpen
+# Orienteren & Begrijpen
+
+# Verbeelden & Conceptualiseren
+# Prototype en Uitwerken
+# Evalueren
