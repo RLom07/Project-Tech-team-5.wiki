@@ -1,17 +1,13 @@
 # Orienteren & Begrijpen
-Aan het begin van het project heb ik meegewerkt aan het opstellen van de gebruikersbelangen. Later heb ik deze ook zelf onderbouwd en opnieuw bekeken of ze nog aansloten bij wat we uiteindelijk hebben gebouwd. Tijdens dit proces merkte ik dat plannen in het begin vaak nog veranderen, en dat het dus belangrijk is om dit later opnieuw te checken en aan te passen.
-
-Daarnaast heb ik onderzoek gedaan naar de technische mogelijkheden van de TMDB API. Ik heb gekeken welke data ik kond gebruiken voor de detailpagina, zoals filminformatie, cast, trailers en providers. Hierdoor kreeg ik een beter beeld van wat er technisch mogelijk is en kon ik gerichter keuzes maken voor de Hifi prototype in wat we wel en niet laten zien. Ik merkte dat dit mij hielp om realistischer te denken en niet te veel te willen in één keer.
-
 Ik heb aan deze competentie gewerkt door mij te verdiepen in zowel de gebruiker als de techniek achter ons project. Ik heb meegewerkt aan het opstellen van de gebruikersbelangen en deze later ook zelf onderbouwd. Daarbij heb ik ook opnieuw gekeken of deze nog aansloten bij wat we uiteindelijk gebouwd hebben. Ik merkte dat plannen in het begin vaak veranderen, en dat het dus belangrijk is om dit tussendoor opnieuw te controleren.
 
-Voor het technische gedeelte ben ik dieper ingegaan op de mogelijkheden van de TMDB API. Ik heb gekeken welke data ik kond gebruiken voor de detailpagina, zoals filminformatie, cast, trailers en providers. Hierdoor kreeg ik een beter beeld van wat er technisch mogelijk is en kon ik gerichter keuzes maken voor de Hifi prototype in wat we wel en niet laten zien. Dit hielp mij om realistischere keuzes te maken en niet te veel functionaliteit tegelijk te willen bouwen.
+Daarnaast heb ik onderzoek gedaan naar de technische mogelijkheden van de TMDB API. Ik heb gekeken welke data ik kond gebruiken voor de detailpagina, zoals filminformatie, cast, trailers en providers. Hierdoor kreeg ik een beter beeld van wat er technisch mogelijk is en kon ik gerichter keuzes maken voor de Hi-fi prototype in wat we wel en niet laten zien. Ik merkte dat dit mij hielp om realistischer te denken en niet te veel te willen in één keer.
 
 
 # Verbeelden & Conceptualiseren
 Ik heb aan deze competentie gewerkt door het concept verder uit te werken en concreter te maken. Ik heb de job stories aangepast en aangevuld zodat ze beter aansloten bij de uiteindelijke functionaliteiten van de website. Hierdoor bleven ze relevant tijdens het hele proces.
 
-Samen met Kevin heb ik een moodboard gemaakt om een gezamenlijke stijl te bepalen. Dit hielp ons om sneller keuzes te maken en discussies te voorkomen, omdat we een duidelijke richting hadden. Vervolgens heb ik een sitemap gemaakt waarin ik alle pagina’s en routes heb uitgewerkt. Tijdens dit proces merkte ik hoe belangrijk het is om overzicht te houden, vooral bij een grotere website. Zonder dit raak je al snel kwijt hoe alles met elkaar samenhangt.
+Samen met Kevin heb ik een moodboard gemaakt om een duidelijke visuele richting te bepalen. Hierbij hebben we gekeken naar inspiratie en welke stijl past bij onze applicatie. We wilden een ontwerp maken dat niet direct lijkt op andere platforms, maar toch herkenbaar en gebruiksvriendelijk blijft. De moodboard hielp ons om sneller keuzes te maken en discussies te voorkomen, omdat we een duidelijke richting hadden. Vervolgens heb ik een sitemap gemaakt waarin ik alle pagina’s en routes heb uitgewerkt. Tijdens dit proces merkte ik hoe belangrijk het is om overzicht te houden, vooral bij een grotere website. Zonder dit raak je al snel kwijt hoe alles met elkaar samenhangt.
 
 Ook heb ik nagedacht over de inhoud van de detailpagina, zoals welke informatie we tonen (bijvoorbeeld providers, cast en filmgegevens). Hierbij heb ik gekeken naar wat belangrijk is voor de gebruiker en wat technisch mogelijk was met de API. Door deze keuzes vooraf te maken, werd het later makkelijker om de pagina uit te werken in code.
 
@@ -35,3 +31,5 @@ Ik heb mij daarnaast beziggehouden met performance en accessibility. Door afbeel
 Ook heb ik de accessibility verbeterd door alt-teksten, aria-attributen en kleine aanpassingen toe te voegen. Hierdoor werd de website niet alleen beter bruikbaar, maar ook technisch netter.
 
 Als ik nog een volgende versie zou maken, zou ik meer testen met echte gebruikers. Dit hebben we namelijk niet echt gedaan voordat we de website gingen bouwen. Tijdens dit project hebben we vooral zelf getest, maar door echte gebruikers te observeren kun je nog beter zien waar mensen vastlopen en wat er verbeterd kan worden.
+
+Qua team vond ik dit een hele fijne samenwerking, misschien de beste die ik tot nu toe heb gehad. Daar ben ik heel blij mee. Ik heb van elk teamlid feedback gekregen die ik ook zeker zal onthouden en aan zal werken bij de volgende keer als ik een teamproject heb.
