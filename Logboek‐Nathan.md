@@ -1,5 +1,9 @@
 ## Eigen ontwikkeling
 
+![IMG_8932](https://github.com/user-attachments/assets/47cdbc18-baed-4977-b5b1-90abe586961b)
+
+![IMG_8932](https://github.com/user-attachments/assets/6c4060a7-0892-4604-82f2-872c85f6b822)
+
 # Oriënteren en begrijpen
 
 Is de eerste en fundamentele competentie binnen de CMD-opleiding. Het houdt in dat de ontwerper de context van een ontwerpvraagstuk grondig onderzoekt, de behoeften van de gebruiker begrijpt en de belangen van belanghebbenden (stakeholders) in kaart brengt voordat er oplossingen worden bedacht. Dit hebben wij gedaan door middel van brainstorming, onderzoek naar de gebruikersbelangen en doelgroep en Job stories & Requirements uit te werken. 
@@ -38,9 +42,6 @@ Tijdens de week van 9 maart heeft Kevin een API gevonden die passend is voor ons
 
 <img width="50%" height="auto" alt="Scherm­afbeelding 2026-03-17 om 11 21 01" src="https://github.com/user-attachments/assets/5b62a12a-8f04-4c2b-9e82-ca9bffd61688" />
 
-![IMG_8932](https://github.com/user-attachments/assets/47cdbc18-baed-4977-b5b1-90abe586961b)
-
-![IMG_8932](https://github.com/user-attachments/assets/6c4060a7-0892-4604-82f2-872c85f6b822)
 
 Ik heb uiteindelijk de vragen aangepast zodat deze goed aan sloten op onze API. Dit waren de vragen voordat ik ze had aangepast aan onze API:
 
