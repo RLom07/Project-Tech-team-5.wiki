@@ -4,6 +4,42 @@
 
 ![IMG_8932](https://github.com/user-attachments/assets/6c4060a7-0892-4604-82f2-872c85f6b822)
 
+# 03-02-2026:
+
+Deze week hebben wij de focus gelegd op het vastleggen van de Voortgang / stand van zaken, Samenwerking,Taakverdeling, Feedback en
+Competentie ontwikkeling. 
+
+# 03-04-2026: 
+
+Vandaag zijn we aan de slag gegaan met de lo-fi schermen om te zetten naar hi-fi schermen. Ik heb hierbij mijn eigen functie ontworpen: De matching. Het hele team heeft meegedacht aan de juiste vragen. En Eliza heeft meegeholpen met het ontwerp van de vragenlijst. Ik heb hieronder de ontworpen schermen geplaatst. 
+
+<img width="50%" height="auto" alt="vragenlijst" src="https://github.com/user-attachments/assets/2811e3ac-cdac-410e-9891-4e6d711d6cbf" />
+
+<img width="50%" height="auto" alt="vragenlijst1" src="https://github.com/user-attachments/assets/47a4989d-abdb-4048-90cc-aacd17a74810" />
+
+<img width="50%" height="auto" alt="vragenlijst2" src="https://github.com/user-attachments/assets/1f040d94-5f6c-4537-9fda-964d51da699b" />
+
+<img width="50%" height="auto" alt="vragenlijst3" src="https://github.com/user-attachments/assets/524d0511-0810-4082-9d66-c4f5944699e2" />
+
+<img width="50%" height="auto" alt="vragenlijst4" src="https://github.com/user-attachments/assets/bde4fe80-b113-42ea-9c9c-649d6c52bd5f" />
+
+<img width="50%" height="auto" alt="vragenlijst5" src="https://github.com/user-attachments/assets/a3a7ba83-04ef-48dc-b92e-49d694cc237d" />
+
+<img width="50%" height="auto" alt="matching" src="https://github.com/user-attachments/assets/43501656-379d-4049-936c-0b03e265285f" />
+
+<img width="50%" height="auto" alt="matching2" src="https://github.com/user-attachments/assets/9573b7c1-45d4-4ab0-b553-41bfc68ba79a" />
+
+<img width="50%" height="auto" alt="matchingfinal" src="https://github.com/user-attachments/assets/bd1462df-61f2-42ed-ae7a-990cd4fa18d6" />
+
+# 03-09-2026:
+
+Deze week stond voor mij eigenlijk vooral in het teken van het volledig programmeren van de frontend van de pagina. Ik ben begonnen met de vragenlijst en heb daarna de matching resultaten pagina gemaakt. 
+
+# 03-16-2026: 
+
+Vandaag ben ik aan de slag gegaan met de breadcrumbs voor de vragenlijst. Het is namelijk belangrijk dat de gebruiker een goed overzicht krijgt van hoe ver hij is in de vragenlijst. Bron voor de breadcrumbs: https://www.youtube.com/watch?v=xzaJGUtaWa0.
+
+
 # Oriënteren en begrijpen
 
 De competentie oriënteren en begrijpen draait eigenlijk om het in kaart brengen van gebruikersbelangen en onderzoek doen naar de context van het ontwerp probleem. Dit hebben wij gedaan door middel van brainstorming, onderzoek naar de gebruikersbelangen en de doelgroep, Job stories en Requirements uit te werken. Ik vind het altijd heel belangrijk om vanaf het begin van een project duidelijk in beeld te krijgen wat de gebruiker zijn behoeftes zijn. Ik heb namelijk in eerdere projecten gemerkt dat als je dit niet goed vast stelt vanaf het begin je er te weinig aandacht aan besteed en dan tijdens een gebruikerstest ziet wat er niet logisch is aan je concept. Ik heb tijdens dit project echt geleerd dat het belangrijk is om even de diepte in te gaan voordat je keuzes maakt. Zo had ik een idee voor een vraag voor in de vragenlijst(matching functie) die eigenlijk helemaal niet relevant was voor onze doelgroep. Door ons eerdere onderzoek werd dit al snel duidelijk en kon ik betere vragen voor de matching functie opstellen.
@@ -593,42 +629,6 @@ app.get("/review", (req, res) => {
 
 
 
-# 03-02-2026:
-
-Deze week hebben wij de focus gelegd op het vastleggen van de Voortgang / stand van zaken, Samenwerking,Taakverdeling, Feedback en
-Competentie ontwikkeling. 
-
-# 03-04-2026: 
-
-Vandaag zijn we aan de slag gegaan met de lo-fi schermen om te zetten naar hi-fi schermen. Ik heb hierbij mijn eigen functie ontworpen: De matching. Het hele team heeft meegedacht aan de juiste vragen. En Eliza heeft meegeholpen met het ontwerp van de vragenlijst. Ik heb hieronder de ontworpen schermen geplaatst. 
-
-<img width="50%" height="auto" alt="vragenlijst" src="https://github.com/user-attachments/assets/2811e3ac-cdac-410e-9891-4e6d711d6cbf" />
-
-<img width="50%" height="auto" alt="vragenlijst1" src="https://github.com/user-attachments/assets/47a4989d-abdb-4048-90cc-aacd17a74810" />
-
-<img width="50%" height="auto" alt="vragenlijst2" src="https://github.com/user-attachments/assets/1f040d94-5f6c-4537-9fda-964d51da699b" />
-
-<img width="50%" height="auto" alt="vragenlijst3" src="https://github.com/user-attachments/assets/524d0511-0810-4082-9d66-c4f5944699e2" />
-
-<img width="50%" height="auto" alt="vragenlijst4" src="https://github.com/user-attachments/assets/bde4fe80-b113-42ea-9c9c-649d6c52bd5f" />
-
-<img width="50%" height="auto" alt="vragenlijst5" src="https://github.com/user-attachments/assets/a3a7ba83-04ef-48dc-b92e-49d694cc237d" />
-
-<img width="50%" height="auto" alt="matching" src="https://github.com/user-attachments/assets/43501656-379d-4049-936c-0b03e265285f" />
-
-<img width="50%" height="auto" alt="matching2" src="https://github.com/user-attachments/assets/9573b7c1-45d4-4ab0-b553-41bfc68ba79a" />
-
-<img width="50%" height="auto" alt="matchingfinal" src="https://github.com/user-attachments/assets/bd1462df-61f2-42ed-ae7a-990cd4fa18d6" />
-
-# 03-09-2026:
-
-Deze week stond voor mij eigenlijk vooral in het teken van het volledig programmeren van de frontend van de pagina. Ik ben begonnen met de vragenlijst en heb daarna de matching resultaten pagina gemaakt. 
-
-# 03-16-2026: 
-
-Vandaag ben ik aan de slag gegaan met de breadcrumbs voor de vragenlijst. Het is namelijk belangrijk dat de gebruiker een goed overzicht krijgt van hoe ver hij is in de vragenlijst. Bron voor de breadcrumbs: https://www.youtube.com/watch?v=xzaJGUtaWa0.
-
- 
 
 ## User Interface Principes
 
