@@ -645,13 +645,14 @@ De visuele hiërarchie van Cinematch is zo ingericht dat je als gebruiker meteen
 
 Bij het ontwerp van Cinematch hebben we geprobeerd de interface zo eenvoudig mogelijk te houden. Dat zie je terug in de navigatie, de opbouw van de pagina’s en het beperkte aantal keuzes per stap. Vooral in de vragenlijst is dit belangrijk: de gebruiker krijgt steeds één duidelijke vraag te zien met overzichtelijke antwoordopties in plaats van een lang formulier. Daardoor blijft het proces laagdrempelig en voelt het niet overweldigend. Ook de knoppen zijn duidelijk gelabeld met bijvoorbeeld “Start”, “Volgende”, “Vorige” en “Bekijk details”, waardoor gebruikers weinig moeite hoeven te doen om te begrijpen wat hun volgende stap is. De eenvoud zit dus niet alleen in de vormgeving, maar ook in het opdelen van handelingen in kleine en begrijpelijke stappen.
 
+<img width="1000" height="auto" alt="Screenshot 2026-04-05 at 13-54-56 Vragenlijst - Vraag 1" src="https://github.com/user-attachments/assets/1f83b0ee-5832-489f-854d-e23ddc243296" />
+
+
 # Herkenbare interactie patronen
 
 We hebben bewust gekozen voor interactiepatronen die gebruikers al kennen van andere websites en applicaties. Voorbeelden hiervan zijn klikbare knoppen, formulierinvoer, navigatie bovenaan de pagina, terugknoppen, bewaaracties en overzichtelijke kaarten met filmbeelden. De vragenlijst gebruikt selecteerbare antwoordknoppen die reageren als een gebruiker een keuze maakt, wat voelt als een herkenbaar en intuïtief patroon. Op de detailpagina zijn acties zoals toevoegen aan favorieten, watchlist of recent bekeken ook vormgegeven als duidelijke interactieve knoppen met iconen. Daarnaast hebben we in de reviewsectie en profielinstellingen standaard patronen gebruikt zoals formulieren, bevestigingsacties en verwijderknoppen. Omdat deze patronen herkenbaar zijn, hoeft een gebruiker niet opnieuw te leren hoe de website werkt.
 
-# Feedback en gebruikerscontrole
-
-De user interface van Cinematch is ontworpen op basis van principes die zowel gebruiksvriendelijkheid als beleving ondersteunen. Door consistente styling, duidelijke visuele hiërarchie, persoonlijke elementen, eenvoudige navigatie en herkenbare interactiepatronen helpt de website gebruikers om snel en prettig een film te kiezen. Tegelijk zorgt de filmische vormgeving ervoor dat de site past bij het onderwerp en aantrekkelijk blijft om te gebruiken.
+<img width="400" height="auto" alt="Scherm­afbeelding 2026-04-05 om 13 56 18" src="https://github.com/user-attachments/assets/0635cd6f-68a0-4378-90f8-901c70ced8d0" />
 
 ## Evalueren
 
