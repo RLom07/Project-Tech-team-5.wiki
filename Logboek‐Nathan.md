@@ -28,12 +28,14 @@ Vandaag zijn wij als team aan de slag met het verder verbeelden van ons concept 
 
 <img width="50%" height="auto" alt="project-tech-profiel" src="https://github.com/user-attachments/assets/5870f711-5ef0-4b55-8ee3-774bdf599cbf" />
 
-# 03-02-2026:
+# Logboek fragmenten:
+
+03-02-2026:
 
 Deze week hebben wij de focus gelegd op het vastleggen van de Voortgang / stand van zaken, Samenwerking,Taakverdeling, Feedback en
 Competentie ontwikkeling. 
 
-# 03-04-2026: 
+03-04-2026: 
 
 Vandaag zijn we aan de slag gegaan met de lo-fi schermen om te zetten naar hi-fi schermen. Ik heb hierbij mijn eigen functie ontworpen: De matching. Het hele team heeft meegedacht aan de juiste vragen. En Eliza heeft meegeholpen met het ontwerp van de vragenlijst. Ik heb hieronder de ontworpen schermen geplaatst. 
 
@@ -55,11 +57,11 @@ Vandaag zijn we aan de slag gegaan met de lo-fi schermen om te zetten naar hi-fi
 
 <img width="50%" height="auto" alt="matchingfinal" src="https://github.com/user-attachments/assets/bd1462df-61f2-42ed-ae7a-990cd4fa18d6" />
 
-# 03-09-2026:
+03-09-2026:
 
 Deze week stond voor mij eigenlijk vooral in het teken van het volledig programmeren van de frontend van de pagina. Ik ben begonnen met de vragenlijst en heb daarna de matching resultaten pagina gemaakt. 
 
-# 03-16-2026: 
+03-16-2026: 
 
 Vandaag ben ik aan de slag gegaan met de breadcrumbs voor de vragenlijst. Het is namelijk belangrijk dat de gebruiker een goed overzicht krijgt van hoe ver hij is in de vragenlijst. Bron voor de breadcrumbs: https://www.youtube.com/watch?v=xzaJGUtaWa0.
 
