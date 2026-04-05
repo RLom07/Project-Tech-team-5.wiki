@@ -626,7 +626,7 @@ app.get("/review", (req, res) => {
 
 ## User Interface Principes
 
-Ik heb de taak op mij genomen om een aantal User Interface Principes op onze website te onderbouwen. Ik heb gekeken naar wat wij goed doen maar ook naar waar verbetering mogelijk is. Bij het ontwerpen van Cinematch hebben we bewust gekozen voor een interface die filmkeuze eenvoudig, aantrekkelijk en persoonlijk maakt. De website richt zich op gebruikers die snel een film willen vinden zonder lang te hoeven zoeken tussen streamingdiensten. Daarom hebben we in de user interface meerdere principes toegepast: consistentie, visuele hiërarchie, eenvoud, feedback, gebruikerscontrole en herkenbaarheid. 
+Ik heb de taak op mij genomen om een aantal User Interface Principes op onze website te onderbouwen. Ik heb gekeken naar wat wij goed doen maar ook naar waar verbetering mogelijk is. Bij het ontwerpen van Cinematch hebben we bewust gekozen voor een interface die filmkeuze eenvoudig, aantrekkelijk en persoonlijk maakt. De website richt zich op gebruikers die snel een film willen vinden zonder lang te hoeven zoeken tussen streamingdiensten. Daarom hebben we in de user interface meerdere principes toegepast: consistentie, visuele hiërarchie, eenvoud en herkenbare interactie patronen. 
 
 # Consistentie 
 We hebben gekozen voor een vaste visuele stijl met terugkerende kleuren, knoppen en typografie. De oranje call-to-action knoppen en donkere achtergrond zorgen voor een herkenbare stijl op alle pagina’s. Hierdoor leert de gebruiker snel hoe onze interface werkt. Ook komt de consistentie terug in de opbouw van de hero-sectie met deze structuur: grote titel, ondersteunende tekst en een duidelijke call-to-action. We werken natuurlijk in een groep van 4 verschillende ontwerpers waardoor je al snel verschillen kunt gaan zien in de interface. Om dit tegen te gaan hebben wij een duidelijk stijlblad ontworpen voor de website en hier ons allemaal aan gehouden. Wij vinden het heel belangrijk dat dat onze site als geheel word gezien en niet als losse pagina's. Op sommige pagina's kan je wel verschillen zien in spacing en uitlijning dus dit is een ding om in de toekomst beter op te letten. 
@@ -639,14 +639,11 @@ De visuele hiërarchie van Cinematch is zo ingericht dat je als gebruiker meteen
 
 <img width="1000" height="auto" alt="Screenshot 2026-04-05 at 13-53-23 Avatar Fire and Ash Cinematch" src="https://github.com/user-attachments/assets/81b388cd-ab72-4fa8-b483-da770ae08f17" />
 
-
-
 # Eenvoud
 
 Bij het ontwerp van Cinematch hebben we geprobeerd de interface zo eenvoudig mogelijk te houden. Dat zie je terug in de navigatie, de opbouw van de pagina’s en het beperkte aantal keuzes per stap. Vooral in de vragenlijst is dit belangrijk: de gebruiker krijgt steeds één duidelijke vraag te zien met overzichtelijke antwoordopties in plaats van een lang formulier. Daardoor blijft het proces laagdrempelig en voelt het niet overweldigend. Ook de knoppen zijn duidelijk gelabeld met bijvoorbeeld “Start”, “Volgende”, “Vorige” en “Bekijk details”, waardoor gebruikers weinig moeite hoeven te doen om te begrijpen wat hun volgende stap is. De eenvoud zit dus niet alleen in de vormgeving, maar ook in het opdelen van handelingen in kleine en begrijpelijke stappen.
 
 <img width="1000" height="auto" alt="Screenshot 2026-04-05 at 13-54-56 Vragenlijst - Vraag 1" src="https://github.com/user-attachments/assets/1f83b0ee-5832-489f-854d-e23ddc243296" />
-
 
 # Herkenbare interactie patronen
 
