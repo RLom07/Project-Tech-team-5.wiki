@@ -4,6 +4,30 @@
 
 ![IMG_8932](https://github.com/user-attachments/assets/6c4060a7-0892-4604-82f2-872c85f6b822)
 
+# Oriënteren en begrijpen
+
+De competentie oriënteren en begrijpen draait eigenlijk om het in kaart brengen van gebruikersbelangen en onderzoek doen naar de context van het ontwerp probleem. Dit hebben wij gedaan door middel van brainstorming, onderzoek naar de gebruikersbelangen en de doelgroep, Job stories en Requirements uit te werken. Ik vind het altijd heel belangrijk om vanaf het begin van een project duidelijk in beeld te krijgen wat de gebruiker zijn behoeftes zijn. Ik heb namelijk in eerdere projecten gemerkt dat als je dit niet goed vast stelt vanaf het begin je er te weinig aandacht aan besteed en dan tijdens een gebruikerstest ziet wat er niet logisch is aan je concept. Ik heb tijdens dit project echt geleerd dat het belangrijk is om even de diepte in te gaan voordat je keuzes maakt. Zo had ik een idee voor een vraag voor in de vragenlijst(matching functie) die eigenlijk helemaal niet relevant was voor onze doelgroep. Door ons eerdere onderzoek werd dit al snel duidelijk en kon ik betere vragen voor de matching functie opstellen.
+
+Ook verder in het project ben ik bezig geweest met de competentie Oriënteren en begrijpen. Zo heb ik doorgaans verschillende technische analyses uitgevoerd die mij hebben geholpen in het beter begrijpen van de logica die ik nodig had voor de review functie. Ik heb gemerkt dat je tijdens dit project eigenlijk constant onderzoek blijft doen en dus eigenlijk constant bezig bent met oriënteren en begrijpen. Het is namelijk zo dat je functie eigenlijk constant beter kan, dus wanneer je klaar bent met de ene stap is het je al opgevallen dat er iets anders is wat beter kan en hier moet je dan weer onderzoek voor doen.
+
+# Verbeelden en Conceptualiseren
+
+De competentie verbeelden en conceptualiseren draait eigenlijk om het vertalen van je onderzoek over de context van het ontwerp probleem en je gebruikersbelangen naar visuele en tastbare concepten. Wij als team vonden het erg belangrijk om met onze vormgeving een film gevoel over te brengen. Door de juiste kleuren combinaties en typografie hebben wij voor mijn gevoel dit ook echt goed kunnen realiseren. De vormgeving van de matching functie is erg belangrijk, je wilt namelijk de gebruiker al in een bepaalde stemming laten komen voordat hij/zij de film gaat kijken. Ik heb gekeken naar de behoeftes van de gebruiker en daarmee een passend ontwerp gemaakt die past bij onze huisstijl. Ook maken we gebruik van een bepaalde consistentie over onze hele website wat ervoor zorgt dat de gebruiker snel begrijpt hoe onze interface werkt.
+
+Vandaag zijn wij als team aan de slag met het verder verbeelden van ons concept en het visualiseren van de vormgeving van onze website. We hebben een gezamenlijk Figma bestand waarin wij als team te werk gaan. Ik heb 6 verschillende lo-fi schermen uitgewerkt om een goed beeld te kunnen creëren van hoe ons concept er uit zou zien. De schermen die ik heb gemaakt zijn hieronder te zien. Het doel van de lo-fi schermen is om ons concept snel om te zetten in een visuele structuur. Mijn taak was om de matching functie waar onze site om draait goed in beeld te brengen. Bij de lo-fi wireframes ligt de focus op de gebruiksvriendelijkheid (UX), logische opbouw en de gebruikersflow. Wat ook handig is aan deze wireframes is dat we goed gerichte feedback kunnen verzamelen van Sonja aanstaande donderdag.
+
+<img width="50%" height="auto" alt="project-tech-home" src="https://github.com/user-attachments/assets/f590ef22-cba2-4dcc-9f56-aac8ac283c44" />
+
+<img width="50%" height="auto" alt="project-tech-vragenlijst1" src="https://github.com/user-attachments/assets/ffe0c6a5-a105-49b3-9f72-2e4f58626069" />
+
+<img width="50%" height="auto" alt="project-tech-vragenlijst2" src="https://github.com/user-attachments/assets/cefd05f8-a185-4486-aa43-24987390a8d6" />
+
+<img width="50%" height="auto" alt="project-tech-vragenlijst3" src="https://github.com/user-attachments/assets/7adbba02-99a7-4a8e-a9bf-89ceed4abfdc" />
+
+<img width="50%" height="auto" alt="project-tech-detail" src="https://github.com/user-attachments/assets/a489e2e9-d047-4f60-a6e2-a4a72760655d" />
+
+<img width="50%" height="auto" alt="project-tech-profiel" src="https://github.com/user-attachments/assets/5870f711-5ef0-4b55-8ee3-774bdf599cbf" />
+
 # 03-02-2026:
 
 Deze week hebben wij de focus gelegd op het vastleggen van de Voortgang / stand van zaken, Samenwerking,Taakverdeling, Feedback en
@@ -38,33 +62,6 @@ Deze week stond voor mij eigenlijk vooral in het teken van het volledig programm
 # 03-16-2026: 
 
 Vandaag ben ik aan de slag gegaan met de breadcrumbs voor de vragenlijst. Het is namelijk belangrijk dat de gebruiker een goed overzicht krijgt van hoe ver hij is in de vragenlijst. Bron voor de breadcrumbs: https://www.youtube.com/watch?v=xzaJGUtaWa0.
-
-
-# Oriënteren en begrijpen
-
-De competentie oriënteren en begrijpen draait eigenlijk om het in kaart brengen van gebruikersbelangen en onderzoek doen naar de context van het ontwerp probleem. Dit hebben wij gedaan door middel van brainstorming, onderzoek naar de gebruikersbelangen en de doelgroep, Job stories en Requirements uit te werken. Ik vind het altijd heel belangrijk om vanaf het begin van een project duidelijk in beeld te krijgen wat de gebruiker zijn behoeftes zijn. Ik heb namelijk in eerdere projecten gemerkt dat als je dit niet goed vast stelt vanaf het begin je er te weinig aandacht aan besteed en dan tijdens een gebruikerstest ziet wat er niet logisch is aan je concept. Ik heb tijdens dit project echt geleerd dat het belangrijk is om even de diepte in te gaan voordat je keuzes maakt. Zo had ik een idee voor een vraag voor in de vragenlijst(matching functie) die eigenlijk helemaal niet relevant was voor onze doelgroep. Door ons eerdere onderzoek werd dit al snel duidelijk en kon ik betere vragen voor de matching functie opstellen.
-
-Ook verder in het project ben ik bezig geweest met de competentie Oriënteren en begrijpen. Zo heb ik doorgaans verschillende technische analyses uitgevoerd die mij hebben geholpen in het beter begrijpen van de logica die ik nodig had voor de review functie. Ik heb gemerkt dat je tijdens dit project eigenlijk constant onderzoek blijft doen en dus eigenlijk constant bezig bent met oriënteren en begrijpen. Het is namelijk zo dat je functie eigenlijk constant beter kan, dus wanneer je klaar bent met de ene stap is het je al opgevallen dat er iets anders is wat beter kan en hier moet je dan weer onderzoek voor doen.
-
-
-
-# Verbeelden en Conceptualiseren
-
-De competentie verbeelden en conceptualiseren draait eigenlijk om het vertalen van je onderzoek over de context van het ontwerp probleem en je gebruikersbelangen naar visuele en tastbare concepten. Wij als team vonden het erg belangrijk om met onze vormgeving een film gevoel over te brengen. Door de juiste kleuren combinaties en typografie hebben wij voor mijn gevoel dit ook echt goed kunnen realiseren. De vormgeving van de matching functie is erg belangrijk, je wilt namelijk de gebruiker al in een bepaalde stemming laten komen voordat hij/zij de film gaat kijken. Ik heb gekeken naar de behoeftes van de gebruiker en daarmee een passend ontwerp gemaakt die past bij onze huisstijl. Ook maken we gebruik van een bepaalde consistentie over onze hele website wat ervoor zorgt dat de gebruiker snel begrijpt hoe onze interface werkt.
-
-Vandaag zijn wij als team aan de slag met het verder verbeelden van ons concept en het visualiseren van de vormgeving van onze website. We hebben een gezamenlijk Figma bestand waarin wij als team te werk gaan. Ik heb 6 verschillende lo-fi schermen uitgewerkt om een goed beeld te kunnen creëren van hoe ons concept er uit zou zien. De schermen die ik heb gemaakt zijn hieronder te zien. Het doel van de lo-fi schermen is om ons concept snel om te zetten in een visuele structuur. Mijn taak was om de matching functie waar onze site om draait goed in beeld te brengen. Bij de lo-fi wireframes ligt de focus op de gebruiksvriendelijkheid (UX), logische opbouw en de gebruikersflow. Wat ook handig is aan deze wireframes is dat we goed gerichte feedback kunnen verzamelen van Sonja aanstaande donderdag.
-
-<img width="50%" height="auto" alt="project-tech-home" src="https://github.com/user-attachments/assets/f590ef22-cba2-4dcc-9f56-aac8ac283c44" />
-
-<img width="50%" height="auto" alt="project-tech-vragenlijst1" src="https://github.com/user-attachments/assets/ffe0c6a5-a105-49b3-9f72-2e4f58626069" />
-
-<img width="50%" height="auto" alt="project-tech-vragenlijst2" src="https://github.com/user-attachments/assets/cefd05f8-a185-4486-aa43-24987390a8d6" />
-
-<img width="50%" height="auto" alt="project-tech-vragenlijst3" src="https://github.com/user-attachments/assets/7adbba02-99a7-4a8e-a9bf-89ceed4abfdc" />
-
-<img width="50%" height="auto" alt="project-tech-detail" src="https://github.com/user-attachments/assets/a489e2e9-d047-4f60-a6e2-a4a72760655d" />
-
-<img width="50%" height="auto" alt="project-tech-profiel" src="https://github.com/user-attachments/assets/5870f711-5ef0-4b55-8ee3-774bdf599cbf" />
 
 Eerste feedback moment met Sonja (Week 3): 
 
