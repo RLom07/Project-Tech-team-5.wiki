@@ -8,7 +8,7 @@ Ook verder in het project ben ik bezig geweest met de competentie Oriënteren en
 
 # Verbeelden en Conceptualiseren
 
-Vandaag zijn wij als team aan de slag met het verder verbeelden van ons concept en het visualiseren van de vormgeving van onze website. We hebben een gezamenlijk Figma bestand waarin wij als team te werk gaan. Ik heb 6 verschillende lo-fi schermen uitgewerkt om een goed beeld te kunnen creëren van hoe ons concept er uit zou zien. De schermen die ik heb gemaakt zijn hieronder te zien. Het doel van de lo-fi schermen is om ons concept snel om te zetten in een visuele structuur. Mijn taak was om de matching functie waar onze site om draait goed in beeld te brengen. Bij de lo-fi wireframes ligt de focus op de gebruiksvriendelijkheid (UX), logische opbouw en de gebruikersflow. Wat ook handig is aan deze wireframes is dat we goed gerichte feedback kunnen verzamelen van Sonja Rauwhorst aanstaande donderdag.
+Vandaag zijn wij als team aan de slag met het verder verbeelden van ons concept en het visualiseren van de vormgeving van onze website. We hebben een gezamenlijk Figma bestand waarin wij als team te werk gaan. Ik heb 6 verschillende lo-fi schermen uitgewerkt om een goed beeld te kunnen creëren van hoe ons concept er uit zou zien. De schermen die ik heb gemaakt zijn hieronder te zien. Het doel van de lo-fi schermen is om ons concept snel om te zetten in een visuele structuur. Mijn taak was om de matching functie waar onze site om draait goed in beeld te brengen. Bij de lo-fi wireframes ligt de focus op de gebruiksvriendelijkheid (UX), logische opbouw en de gebruikersflow. Wat ook handig is aan deze wireframes is dat we goed gerichte feedback kunnen verzamelen van Sonja aanstaande donderdag.
 
 <img width="50%" height="auto" alt="project-tech-home" src="https://github.com/user-attachments/assets/f590ef22-cba2-4dcc-9f56-aac8ac283c44" />
 
@@ -41,6 +41,26 @@ Tijdens de week van 9 maart heeft Kevin een API gevonden die passend is voor ons
 ![IMG_8932](https://github.com/user-attachments/assets/47cdbc18-baed-4977-b5b1-90abe586961b)
 
 ![IMG_8932](https://github.com/user-attachments/assets/6c4060a7-0892-4604-82f2-872c85f6b822)
+
+Ik heb uiteindelijk de vragen aangepast zodat deze goed aan sloten op onze API. Dit waren de vragen voordat ik ze had aangepast aan onze API:
+
+1. Welk genre heb je zin in?
+2. Hoe lang mag de film duren?
+3. In welke stemming ben je?
+4. Zijn er onderwerpen die je wilt vermijden?
+5. Welke filmperiode spreekt je aan?
+6. Welke leeftijdscategorie?
+
+Dit zijn de vragen die wij wel goed kunnen matchen met onze API:
+
+1. Welk genre heb je zin in?
+2. Wat voor sfeer zoek je?
+3. Wat vind je belangrijk?
+4. Welke filmperiode spreekt je aan?
+5. Voor welke doelgroep zoek je een film?
+6. Welke taal heeft je voorkeur?
+
+
 
 # feedback 19 maart
 Ik heb vandaag met Sonja gesproken over mijn functie binnen ons team. Ook heb ik laten zien waar ik op dit moment mee bezig ben. IK heb nu de volledige frontend van de pagina's af en ga vandaag beginnen aan de back-end. Sonja gaf als tip om gebruik te maken van de local storage met gebruik van frontend javascript om vervolgens de opgespaarde data te posten. 
