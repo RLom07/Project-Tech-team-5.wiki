@@ -83,8 +83,8 @@ Daarnaast kijken zij vaak samen met vrienden of hun partner, waardoor het kiezen
 * **Wanneer ik** niet weet wat ik wil bekijken, **wil ik** door middel van een vragenlijst een film/serie kunnen uitkiezen **zodat ik** de juiste match met een film/serie kan vinden die op dat moment bij mij past.
 * **Wanneer ik** met een vriend niet weet wat we willen bekijken, **wil ik** gezamenlijk de vragenlijst kunnen invullen **zodat ik** samen met de andere persoon een match met de film/serie kunnen vinden die voor ons allebei bedoeld is.
 
-_* **Wanneer ik** een recensie over een film wil schrijven, **wil ik** dat kunnen doen op de website van Cinematch **zodat ik** mijn mening/ervaring kan delen met andere gebruikers of bezoekers van de website._
-_* **Wanneer ik** een film heel goed vond **wil ik** het kunnen scoren op de website van Cinematch **zodat ik** andere potentiele kijkers kan overtuigen om het te bekijken._
+* **Wanneer ik** een recensie over een film wil schrijven, **wil ik** dat kunnen doen op de website van Cinematch **zodat ik** mijn mening/ervaring kan delen met andere gebruikers of bezoekers van de website.
+* **Wanneer ik** een film heel goed vond **wil ik** het kunnen scoren op de website van Cinematch **zodat ik** andere potentiele kijkers kan overtuigen om het te bekijken.
 
 ### Requirements
 #### Must haves:
