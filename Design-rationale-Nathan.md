@@ -23,5 +23,15 @@ Ik ben er tijdens dit project achter gekomen dat de programmeer kant van de CMD 
 
 # Samen ontwerpen
 
+Ik vind dat het team waarin ik heb gewerkt tijdens dit project erg fijn was. Eigenlijk was iedereen in het team erg gemotiveerd en pakte iedereen zelfstandig taken op. Ik volgde aan het begin van het project ook nog een ander project waardoor het voor mij erg druk werd in de eerste drie weken. Mijn teamgenoten pakte dit heel goed op en bergrepen ook dat ik dan even wat minder kon doen. Niet alleen de werkcultuur was goed, maar de sfeer binnen het team was ook erg gezellig wat de samenwerking ook versterkte. De communicatie in het team verliep goed. Teamgenoten lieten bijna altijd weten of ze aanwezig zouden zijn bij de les. Ik vond ook de behulpzaamheid in het team erg fijn, als ik iets niet begreep kon ik dat altijd vragen en werd het serieus opgepakt. Dit is de feedback die ik van mijn teamgenoten heb ontvangen:
 
+Feedback van Ronald: Top: Enorm goed bijgedragen aan het project, ondanks alle dingen die je naast het project moest regelen zoals het regelen van dingen voor je nieuwe woning en het passie project zette jij je optimaal in en draaide je leuk en enthousiast mee in het team. Tip: De communicatie zou bij jou af en toe wat beter kunnen, vooral als het je niet lukt om bij de les te zijn of niet op tijd bij de les te zijn. Als je dit via app laat weten scheelt dat al enorm, dan weten je teamgenoten hoe en wat.
+
+Feedback van Eliza: Top: Werkt hard met mooi resultaat, zelfs terwijl je ander vak tegelijkertijd had Tip: Kan iets beter logboek van begin bijhouden.
+
+Feedback van Kevin: Top: Ondanks dat hij in het begin het heel erg druk had met de herkansing van het passieproject die overlapt met het project en niet 100% erbij was, weet hij zich nog steeds erg betrokken mee te doen met het project. Ik heb veel respect voor iemand die kan multi-tasken, vooral als het om projecten gaat die veel aandacht, moeite en tijd vereist.
+
+Tip: Bij het committen van zijn wijzigingen naar de main branch kan hij zijn commit messages een stuk uitgebreider en professioneler formuleren. Misschien ook meer aandacht besteden waar hij zijn waterfles kan positioneren. Er was veel water geknoeid op mijn laptop, dat kon grote gevolgen hebben.
+
+Ik zal in de toekomst meer letten op mijn communicatie richting teamgenoten. Eliza geeft als tip dat documenteren tijdens het project een stuk makkelijker is dan het hele logboek op het einde in elkaar zetten. Ik heb veel geprogrammeerd wat ik niet meer kan herinneren en dus ook niet goed kan documenteren. Kevin gaf ook nog een goede tip en dat is dat ik in mijn commit Messages beter een omschrijvende titel kan geven dan een titel als 'grote push'.  
 
